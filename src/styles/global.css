@@ -70,7 +70,16 @@
   html[data-tone='white'] { --tone-light: var(--color-white-light); --tone: var(--color-white-tone); }
 
   /* Bara ord som inte får plats i mobilen avstavas: från 10 tecken i de smalaste fönstren, annars från 18. */
-  h1 { @apply break-words [hyphenate-limit-chars:10] max-md:hyphens-auto min-[22.5rem]:[hyphenate-limit-chars:18]; }
+  h1 {
+    @apply break-words max-md:hyphens-auto;
+    hyphenate-limit-chars: 10;
+    @variant min-[22.5rem] {
+      hyphenate-limit-chars: 18;
+      /* Safari räknar tecken före och efter bindestrecket i stället. */
+      -webkit-hyphenate-limit-before: 8;
+      -webkit-hyphenate-limit-after: 7;
+    }
+  }
 
   body { @apply pb-(--cookieval) font-light text-ink antialiased; }
 
