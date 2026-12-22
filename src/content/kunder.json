@@ -1,0 +1,126 @@
+[
+  {
+    "id": "malmo-stadsteater",
+    "name": "Malmö Stadsteater",
+    "description": "En av Sveriges ledande dramatiska teatrar, med scener på Hippodromen och Intiman i Malmö.",
+    "industry": "Kultur",
+    "since": 2011
+  },
+  {
+    "id": "forskoleforum",
+    "name": "Förskoleforum",
+    "description": "Kunskapstjänst för förskollärare med artiklar, kurser och verktyg för pedagogiskt arbete.",
+    "since": 2019
+  },
+  {
+    "id": "visit-skane",
+    "name": "Visit Skåne",
+    "description": "Skånes regionala besöksnäringsorganisation som lyfter mat, natur, kultur och upplevelser i hela regionen.",
+    "since": 2018
+  },
+  {
+    "id": "lan-och-spar-bank",
+    "name": "Lån & Spar Bank",
+    "description": "Dansk bank med digital närvaro i Sverige. Helt nischad på privatpersoner, helt utan fysiska kontor.",
+    "industry": "Finans",
+    "since": 2021
+  },
+  {
+    "id": "business-region-skane",
+    "name": "Business Region Skåne",
+    "description": "Fem av Region Skånes verksamheter — Business Region, Invest in, Event in, Film i och Tourism in Skåne — på en gemensam plattform.",
+    "industry": "Offentlig sektor",
+    "since": 2018
+  },
+  {
+    "id": "nordiskt-samarbete",
+    "name": "Nordiskt Samarbete",
+    "description": "Samarbetsorgan för åtta nordiska och baltiska länder, med en webbplats som ska göra komplex politik begriplig.",
+    "industry": "Offentlig sektor",
+    "since": 2024
+  },
+  {
+    "id": "skanes-dansteater",
+    "name": "Skånes Dansteater",
+    "description": "Professionellt dansteaterkompani i Malmö med föreställningar för både vuxna och barn."
+  },
+  {
+    "id": "paxly",
+    "name": "Paxly",
+    "description": "Odd Hills eget bokningssystem — byggt för verksamheter där prissättning, tillval och användarroller gör vanliga lösningar för enkla.",
+    "industry": "Bokning",
+    "since": 2020
+  },
+  {
+    "id": "cellavision",
+    "name": "CellaVision",
+    "description": "Världsledande leverantör av digitala lösningar för blodmikroskopi.",
+    "industry": "Industri",
+    "since": 2022
+  },
+  {
+    "id": "mer-sweden",
+    "name": "Mer Sweden",
+    "description": "Europeisk laddkoncern för elbilar, ägd av Statkraft. Svenska organisationen har huvudkontor i Helsingborg.",
+    "industry": "Teknik",
+    "since": 2017
+  },
+  {
+    "id": "ess",
+    "name": "ESS",
+    "description": "En av Europas största tvärvetenskapliga forskningsanläggningar, belägen i Lund.",
+    "since": 2017
+  },
+  {
+    "id": "globe-technologies",
+    "name": "Globe Technologies",
+    "description": "Tillverkar och säljer batteridrivna elverktyg under flera varumärken, däribland Greenworks och Cramer.",
+    "industry": "Industri",
+    "since": 2022
+  },
+  {
+    "id": "kund-under-sekretess",
+    "name": "Kund under sekretess",
+    "description": "En del av våra uppdrag kan vi inte berätta om vid namn. Av sekretess- eller konkurrensskäl vill kunden inte visa upp lösningen utanför sin egen organisation. Men arbetssättet och lärdomarna delar vi gärna.",
+    "since": 2018
+  },
+  {
+    "id": "pro-bono-kunder",
+    "name": "Pro Bono kunder",
+    "description": "Alla har inte råd med en ny webbplats. Men många förtjänar det. Därför gör vi varje år ett pro bono projekt för en icke vinstdrivande organisation som förtjänar bättre förutsättningar digitalt och samtidigt ger vi plats åt praktikanter som vill växa.",
+    "industry": "Ideell verksamhet",
+    "since": 2018
+  },
+  {
+    "id": "stiftelsen-for-malmo-konstmuseum",
+    "name": "Stiftelsen för Malmö Konstmuseum",
+    "industry": "Kultur",
+    "since": 2010
+  },
+  {
+    "id": "film-i-skane",
+    "name": "Film i Skåne",
+    "industry": "Kultur",
+    "since": 2022
+  },
+  {
+    "id": "hub-park",
+    "name": "Hub Park",
+    "industry": "Bostad & fastighet",
+    "since": 2024
+  },
+  {
+    "id": "telavox",
+    "name": "Telavox",
+    "description": "Mjukvaruföretag inom telekom med verksamhet i nio länder, tidigt ute med molnbaserad växel och IP-telefoni.",
+    "industry": "Marknadsföring",
+    "since": 2023
+  },
+  {
+    "id": "skanegy",
+    "name": "Skånegy",
+    "description": "Den publika webben där elever i Skåne hittar information om gymnasieutbildningar och hur man söker in.",
+    "industry": "Lärande",
+    "since": 2019
+  }
+]

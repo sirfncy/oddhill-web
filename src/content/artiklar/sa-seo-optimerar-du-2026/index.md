@@ -2,6 +2,7 @@
 title: "Så SEO-optimerar du 2026"
 description: "SEO är fortfarande relevant. Men det har blivit svårare att gömma sig bakom gamla metoder."
 date: 2026-05-06
+categories: ["insikter","teknologi"]
 author: "Ola Frick"
 hero: "./long-f82231.webp"
 teaser: "./teaser-f037ec.webp"
@@ -30,9 +31,9 @@ Svara tydligt tidigt. Bygg sedan ut med exempel, erfarenhet, jämförelser och r
 
 Det räcker inte att veta vad någon söker på. Du behöver förstå varför.
 
-En person som söker “ny webbplats pris” vill inte ha en allmän text om digital närvaro. Den vill förstå kostnad, nivåer, fallgropar och vad som påverkar priset.
+En person som söker ”ny webbplats pris” vill inte ha en allmän text om digital närvaro. Den vill förstå kostnad, nivåer, fallgropar och vad som påverkar priset.
 
-En person som söker “bästa CMS för medlemsorganisation” vill kanske jämföra alternativ, men också förstå risker, integrationer och förvaltning.
+En person som söker ”bästa CMS för medlemsorganisation” vill kanske jämföra alternativ, men också förstå risker, integrationer och förvaltning.
 
 Det är sökintentionen som ska styra innehållet. Inte bara sökvolymen.
 
@@ -46,7 +47,7 @@ Det ersätter inte SEO. Det breddar SEO.
 
 Om SEO traditionellt handlat om att synas i Google, handlar GEO om att också bli en källa som AI-system kan tolka och lita på. Det ställer krav på tydliga svar, bra struktur, trovärdig avsändare, uppdaterat innehåll och verklig expertis.
 
-![](./frame-1-27ce2f.webp)
+![En skärm med webbstatistik och en hand som skriver i en kalender](./frame-1-27ce2f.webp)
 
 ### Det här kan du sluta fokusera på
 

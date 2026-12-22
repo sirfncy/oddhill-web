@@ -1,0 +1,44 @@
+---
+const sizes = { display: 'text-display tracking-tight', large: 'text-hero', small: 'text-heading' };
+interface Props {
+  title: string;
+  lede?: string;
+  eyebrow?: string;
+  /** Sökvägen hit. Den sista är sidan själv om den saknar länk. */
+  crumbs?: { label: string; href?: string }[];
+  size?: keyof typeof sizes;
+}
+const { title, lede, eyebrow, crumbs, size = 'large' } = Astro.props;
+const breadcrumbs = crumbs && {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [...crumbs.filter(({ href }) => href), { label: title }].map(({ label, href }: { label: string; href?: string }, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: label,
+    item: href && new URL(href, Astro.site),
+  })),
+};
+---
+
+<header class="relative px-gutter pt-section">
+  <div aria-hidden="true" class="absolute -top-[23vw] -right-[10vw] -z-1 size-[48vw] rounded-full bg-[radial-gradient(circle_at_38%_32%,#bad4d9,#6898a6)] opacity-48"></div>
+  {
+    crumbs && (
+      <nav aria-label="Brödsmulor" class="mb-6">
+        <ol class="flex flex-wrap gap-x-2">
+          {crumbs.map(({ label, href }) => (
+            <li class="not-last:after:ml-2 not-last:after:content-['|'/'']">
+              {href ? <a href={href} class="underline underline-offset-4">{label}</a> : <span aria-current="page">{label}</span>}
+            </li>
+          ))}
+        </ol>
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbs).replace(/</g, '\\u003c')} />
+      </nav>
+    )
+  }
+  {eyebrow && <p class="text-lead">{eyebrow}</p>}
+  <h1 class:list={['max-w-4xl font-bold text-balance', sizes[size]]}>{title}</h1>
+  {lede && <p class="mt-4 max-w-2xl text-lead text-ink/70">{lede}</p>}
+  <slot />
+</header>

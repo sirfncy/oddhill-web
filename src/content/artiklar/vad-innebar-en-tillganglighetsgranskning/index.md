@@ -3,6 +3,7 @@ title: "Vad innebär en tillgänglighetsgranskning – och vad kan du som kund f
 description: "Att säkerställa att din webbplats är tillgänglig för alla användare, inklusive personer med funktionsnedsättningar, är inte bara en etisk och affärsmässig fråga – det blir snart ett lagkrav. Den nya tillgänglighetslagen, som börjar gälla i juni 2025, kommer att omfatta e-handelsföretag och andra digitala tjänster. Men vad innebär en tillgänglighetsgranskning i praktiken? Hur går den till, vad resulterar den i och vad innebär det för dig som kund? I denna artikel går vi igenom hela processen och vad du kan förvänta dig av en tillgänglighetsrapport."
 excerpt: "Vill du att din webbplats ska vara tillgänglig för alla? En tillgänglighetsgranskning hjälper dig att identifiera och åtgärda hinder som kan påverka personer med synnedsättning, motoriska begränsningar eller kognitiva svårigheter."
 date: 2024-02-07
+categories: ["tillganglighet"]
 author: "Sebastian Larsson"
 hero: "./bilder-1-5x-6a026c.webp"
 teaser: "./bilder-1x-9f9ebb.webp"
@@ -36,7 +37,7 @@ När granskningen är klar sammanställs en detaljerad rapport. Den beskriver de
 
 <figure>
 
-![](./screenshot-2025-02-28-at-15-40-51-5f7ac6.png)
+![Odd Hills tidigare startsida med numrerade punkter, från logotypen genom menyn och vidare till knappen under rubriken](./screenshot-2025-02-28-at-15-40-51-5f7ac6.png)
 
 <figcaption>Numrerade markeringar visar i vilken ordning interaktiva element får fokus vid tangentbordsnavigering – en viktig aspekt av tillgänglighetstester.</figcaption>
 

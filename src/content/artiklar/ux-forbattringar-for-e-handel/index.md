@@ -1,8 +1,9 @@
 ---
 title: "UX-förbättringar för e-handel"
 description: "E-handel och UX är bästa kompisar, eller rättare sagt, de borde vara det. För det lönar sig att lägga mycket kärlek på UX. Statistiken talar sitt tydliga språk. Investeringar i genomtänkta UX-förbättringar betalar tillbaka sig flera gånger om. Vi har listat några saker vi tycker e-handlare bör titta på."
-excerpt: "De här är de viktigaste viktigaste sakerna vi tycker e-handlare bör kika på."
+excerpt: "De här är de viktigaste sakerna vi tycker e-handlare bör kika på."
 date: 2024-01-17
+categories: ["design-ux-ui"]
 author: "Anders Widell"
 hero: "./ux-och-e-handel-805142.jpg"
 teaser: "./ux-och-e-handel-small-5320e3.jpg"
@@ -26,11 +27,11 @@ I e-handel kan kunden inte klämma och känna på produkten som i en fysisk aff�
 
 ## Detaljerad produktinformation
 
-Torftig och sparsmakad produktinformation inger inget förtroende och gör kunden osäker och otrygg. Att erbjuda tydlig och lättläst produktinformation med specifikation, storlekstabeller och och liknande, är en lågt hängande frukt att plocka.
+Torftig och sparsmakad produktinformation inger inget förtroende och gör kunden osäker och otrygg. Att erbjuda tydlig och lättläst produktinformation med specifikation, storlekstabeller och liknande, är en lågt hängande frukt att plocka.
 
 ## Tydliga CTA:s
 
-CTA (Click To Action) är en viktig term inom marknadsföring och e-handel. Den typiska CTA:n är en knapp kunden kan klicka på för att komma vidare i köpprocessen, till exempel “Köp”, “Kundvagn” eller “Gå till kassan”. Det ska aldrig råda något tvivel för kunden vad hen behöver göra för att genomföra köpet. Det kan tyckas självklart, men otydliga CTA:s är ett av de vanligaste skälen till att en kund går bort sig eller fastnar i sin köpprocess.
+CTA (Click To Action) är en viktig term inom marknadsföring och e-handel. Den typiska CTA:n är en knapp kunden kan klicka på för att komma vidare i köpprocessen, till exempel ”Köp”, ”Kundvagn” eller ”Gå till kassan”. Det ska aldrig råda något tvivel för kunden vad hen behöver göra för att genomföra köpet. Det kan tyckas självklart, men otydliga CTA:s är ett av de vanligaste skälen till att en kund går bort sig eller fastnar i sin köpprocess.
 
 ## Strömlinjeformat check out-flöde
 
@@ -58,6 +59,6 @@ UX-förbättringar är inget man blir färdig med. Webben utvecklas ständigt oc
 
 ## Sammanfattning
 
-Att jobba med UX är viktigt i e-handel och förbättringar av den kan leda till ökad konvertering och kundlojalitet. Undersökningar visar att genomtänkta UX-förbättringar snabbt betalar tillbaka sig. En framgångsrik e-handlare är lyhörd för sina kunder och  jobbar löpande med UX.
+Att jobba med UX är viktigt i e-handel och förbättringar av den kan leda till ökad konvertering och kundlojalitet. Undersökningar visar att genomtänkta UX-förbättringar snabbt betalar tillbaka sig. En framgångsrik e-handlare är lyhörd för sina kunder och jobbar löpande med UX.
 
 </aside>

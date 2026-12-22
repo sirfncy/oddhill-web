@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Contact from '../components/Contact.astro';
+import PageHero from '../components/PageHero.astro';
+import { getClients } from '../data/content';
+
+const lede = 'Verksamheter vi jobbar med och har jobbat med, från kulturinstitutioner och offentlig sektor till SaaS-bolag och e-handel.';
+---
+
+<Layout title="Kunder | Odd Hill" description={lede}>
+  <PageHero title="Kunder" size="display" lede={lede} />
+  <ul class="grid gap-6 px-gutter pt-part sm:grid-cols-2 lg:grid-cols-3">
+    {
+      (await getClients()).map(({ id, data }) => (
+        <li class="reveal">
+          <a href={`/kund/${id}`} class="group flex h-full flex-col rounded-3xl border border-transparent bg-paper p-6 transition-colors hover:border-blue-accent hover:bg-white/60">
+            <h2 class="text-2xl font-semibold">{data.name}</h2>
+            {data.description && <p class="mt-2 text-ink/70">{data.description}</p>}
+            <span class="mt-auto pt-6">
+              <span class="flex justify-between border-t border-ink/10 pt-4 text-sm">Läs mer <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span></span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <Contact />
+</Layout>

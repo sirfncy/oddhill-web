@@ -3,8 +3,10 @@ title: "Del 4 – Med Clownrondens egna ord"
 description: "Hur blev det i slutändan? När sajten är levererad så pratar vi med Clownronden om resultatet och vad projektet faktiskt inneburit för dem, och om vad de upplevde som positivt och negativt och vad de tror att den nya webben kommer ge i långa loppet."
 excerpt: "I del 4 pratar vi med Clownronden om resultatet och vad projektet faktiskt inneburit för dem, och om vad de upplevde som positivt och negativt och vad de tror att den nya webben kommer ge i långa loppet."
 date: 2026-06-22
+categories: ["ovrigt","teknologi"]
 author: "Therese Vorbau"
 hero: "./gerda-51a4cd.jpg"
+heroAlt: "Gerda Boström från Clownronden"
 teaser: "./teaser-c8f609.webp"
 ---
 
@@ -18,11 +20,11 @@ teaser: "./teaser-c8f609.webp"
   
 **Vad var det viktigaste ni ville uppnå med den nya webbplatsen – och tycker du att vi lyckades med det?** Det absolut viktigaste var att skapa ett bra givarflöde. Vi ville göra det enkelt att ge en gåva på flera olika sätt, och samtidigt förklara varför Clownronden finns och varför man ska stötta oss. Sen ville vi presentera vår verksamhet på ett sätt som speglar både clownens lekfullhet och vår organisations seriositet. Den nya webben fångar precis det vi ville: värmen, leken och professionalismen i samma andetag. Jag tycker verkligen att vi har lyckats med den balansen.
 
-![](./macbook-air-m2-silver-flatten-0f408a.png)
+![Clownrondens nya webbplats på en dator, med frågan ”Hur vill du ge din gåva?” och fyra val](./macbook-air-m2-silver-flatten-0f408a.png)
 
 > Jag blev genuint imponerad över hur mycket hjärta och engagemang ni på Odd Hill lade i projektet.
 >
-> — Gerda Boström
+> Gerda Boström
 
 **Hur har reaktionerna varit från kollegor, givare eller samarbetspartners sedan lanseringen?** De jag har visat sidan för hittills har varit väldigt positiva. Många har sagt att det känns som ett stort lyft, att designen är snygg och professionell, och att gåvoflödet känns tryggt och enkelt.
 
@@ -32,7 +34,7 @@ Jag skulle säga att den speglar oss som organisation väldigt väl. Den visar b
 **På vilket sätt tror du att webbplatsen kan påverka hur folk ser på Clownronden framöver?**  
 Jag tror att den kommer att bidra mycket till hur vi uppfattas. Den signalerar professionalitet, men också värme och glädje. Vi har funnits i över 25 år, och det är viktigt att vår webbplats speglar att vi är en etablerad, seriös aktör, men samtidigt visar vår livfullhet och det mänskliga i det vi gör.
 
-![](./frame-4668-e33662.png)
+![Clownrondens nya webbplats i tre mobiler, med rubriken ”Sprid glädje på sjukhuset”, bilder på clowner och en knapp för att ge en gåva](./frame-4668-e33662.png)
 
 **Vad har du själv tagit med dig från projektet – något du lärt dig eller blivit inspirerad av?**  
 Jag känner mig väldigt inspirerad av ert engagemang. Det var nästan överraskande hur mycket ni brann för projektet. Det låter kanske som att jag hade låga förväntningar, men jag menar tvärtom, jag blev genuint imponerad över hur mycket hjärta och engagemang ni på Odd Hill lade i projektet. Det märktes att ni verkligen ville göra skillnad.

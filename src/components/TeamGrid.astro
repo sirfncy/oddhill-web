@@ -1,0 +1,34 @@
+---
+import { Image } from 'astro:assets';
+import mailIcon from '../assets/brand/ikon-mejl.webp';
+import { getTeam } from '../data/content';
+interface Props { title: string }
+---
+
+<section class="px-gutter pt-section">
+  <div class="reveal">
+    <p class="text-large">Teamet</p>
+    <h2 class="text-title font-medium">{Astro.props.title}</h2>
+    <p class="mt-4 max-w-3xl text-lead">
+      Vi är olika på många sätt, och det är en av våra styrkor, med nyfikenheten, hantverket, humorn och envisheten som krävs för att få digitala projekt att landa bra.
+    </p>
+  </div>
+  <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-6 lg:grid-cols-4">
+    {
+      (await getTeam()).map(({ data: { name, role, email, image } }) => (
+        <li class="reveal">
+          <div class="relative">
+            <Image src={image} alt="" width={440} class="aspect-3/4 w-full rounded-xl object-cover" />
+            {email && (
+              <a href={`mailto:${email}`} aria-label={`Mejla ${name}`} class="absolute right-2 bottom-2 rounded-lg bg-paper p-2.5 transition-colors hover:bg-blue-light">
+                <Image src={mailIcon} alt="" width={24} class="size-6" />
+              </a>
+            )}
+          </div>
+          <h3 class="mt-4 text-xl">{name}</h3>
+          <p>{role}</p>
+        </li>
+      ))
+    }
+  </ul>
+</section>

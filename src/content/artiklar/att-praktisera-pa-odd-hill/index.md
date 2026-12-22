@@ -3,6 +3,7 @@ title: "Att praktisera på Odd Hill"
 description: "Under hösten 2020 har Sally Erisman och två andra blivande frontend-utvecklare praktiserat hos oss på Odd Hill. Vi ville veta mer om vilka erfarenheter de kommer ta med sig, och bad därför Sally att berätta mer ingående om deras praktiktid hos oss."
 excerpt: "Jag och två andra blivande front-end-utvecklare har den här hösten haft möjligheten att praktisera på Odd Hill."
 date: 2020-12-21
+categories: ["teknologi"]
 hero: "./article-praktik-3794c3.png"
 teaser: "./article-praktik-3794c3.png"
 ---

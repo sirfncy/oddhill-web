@@ -3,26 +3,33 @@ interface Props { src: string; class?: string }
 const { src, class: className } = Astro.props;
 ---
 
+{/* Dekorativ animation som följer scrollen: första bilden när den kommer in i fönstret, sista när den lämnar det. */}
 <div data-lottie={src} aria-hidden="true" class={className}></div>
 
 <script>
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+
+  async function play(container: HTMLElement) {
+    const { default: lottie } = await import('lottie-web/build/player/lottie_light');
+    const animation = lottie.loadAnimation({ container, path: container.dataset.lottie, renderer: 'svg', loop: false, autoplay: false });
+    const update = () => {
+      const { top, height } = container.getBoundingClientRect();
+      const progress = still.matches ? 0 : (innerHeight - top) / (innerHeight + height);
+      animation.goToAndStop(Math.min(Math.max(progress, 0), 1) * (animation.totalFrames - 1), true);
+    };
+    animation.addEventListener('DOMLoaded', () => {
+      update();
+      addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+    });
+  }
+
   // Spelaren laddas först när animationen närmar sig fönstret.
   const observer = new IntersectionObserver(
     (entries) => {
       for (const { isIntersecting, target } of entries) {
         if (!isIntersecting) continue;
         observer.unobserve(target);
-        import('lottie-web/build/player/lottie_light').then(({ default: lottie }) => {
-          const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-          const animation = lottie.loadAnimation({
-            container: target,
-            path: (target as HTMLElement).dataset.lottie,
-            renderer: 'svg',
-            loop: !still,
-            autoplay: !still,
-          });
-          if (still) animation.addEventListener('DOMLoaded', () => animation.goToAndStop(animation.totalFrames / 2, true));
-        });
+        play(target as HTMLElement);
       }
     },
     { rootMargin: '300px' },

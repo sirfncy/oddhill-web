@@ -3,6 +3,7 @@ title: "Kravställning enligt Odd Hill"
 description: "Lösningsfokus är generellt sett en bra approach. Men när det gäller mjukvaruutveckling kan en sådan mindset vara kontraproduktiv. Den gör lätt att man springer förbi det kanske viktigaste momentet – kravställningen. Lösningen måste komma ur en behovsanalys, inte tvärtom. En gedigen kravställning är en nödvändig förutsättning för ett lyckat utvecklingsprojekt."
 excerpt: "När det gäller mjukvaruutveckling är det lätt att springa förbi det kanske viktigaste momentet – kravställningen. Lösningen måste komma ur en behovsanalys, inte tvärtom."
 date: 2021-03-01
+categories: ["projektledning-strategi"]
 author: "Anders Widell"
 hero: "./old-article-17-b410af.jpg"
 teaser: "./old-article-17-37e7c3.jpg"
@@ -10,7 +11,7 @@ teaser: "./old-article-17-37e7c3.jpg"
 
 Kravställning är en metod som blivit vanlig inom agil utveckling, den form vi använder i alla utvecklingsprojekt på Odd Hill. Kravspecifikation är en term som har flera år på nacken och som i regel förknippas med traditionell projektmetodik enligt vattenfallsmodellen. En sådan skulle kunna ses som en önskelista över allt ifrån nödvändiga krav till saker som skulle kunna var bra att ha med. Den tar ingen självklar hänsyn till om det går att göra eller hur svårt det är.
 
-Kravställningen på Odd Hill tar processen ett steg vidare. Vad är syftet med funktionen? Hur lång tid tar den att bygga? Finns det några problem med att att ha den med? Finns det rent av saker som saknas och behöver vara med?
+Kravställningen på Odd Hill tar processen ett steg vidare. Vad är syftet med funktionen? Hur lång tid tar den att bygga? Finns det några problem med att ha den med? Finns det rent av saker som saknas och behöver vara med?
 
 Det är viktigt att kravställningen utgår från målgruppen. Riktar den sig till utvecklare kan den vara mer teknisk. Är den till redaktörer så behöver den inte vara det.
 
@@ -30,13 +31,13 @@ Utöver vad som ska göras är det viktigt att reda ut hur det ska göras. Vad k
 
 En user story är ett format som används inom mjukvaruutveckling för att ge en enkel och lättförstådd beskrivning av en funktion, sedd ur användarens synvinkel. En typisk user story skulle kunna se ut så här:
 
-“Som en redaktör ska jag kunna lägga till en nyhet så att besökarna kan ta del av vad som händer på företaget.”
+”Som en redaktör ska jag kunna lägga till en nyhet så att besökarna kan ta del av vad som händer på företaget.”
 
 På ett väldigt enkelt och lättförståeligt sätt har man besvarat flera viktiga frågor. Vad är det man ska kunna göra, vem ska göra det, vem berörs och varför? Alla som läser formuleringen har nu en god överblick över funktionen. Man kan se den som en slags sammanfattning eller rent utav en lång rubrik.
 
 ## Acceptanskriterier specificerar en user story
 
-I nyhetsexemplet ovan finns det flera punkter som behöver tydliggöras. Det finns ingen given standard för vad en en nyhetsfunktion exakt ska innefatta i detalj. Det kan vara stor skillnad mellan att ta fram en grundläggande eller en avancerad funktionalitet för hantering av nyheter på en webbplats. Detta behöver specificeras i ett antal punkter som kallas acceptanskriterier. Lite förenklat skulle ett par sådana ungefärligen kunna se ut så här:
+I nyhetsexemplet ovan finns det flera punkter som behöver tydliggöras. Det finns ingen given standard för vad en nyhetsfunktion exakt ska innefatta i detalj. Det kan vara stor skillnad mellan att ta fram en grundläggande eller en avancerad funktionalitet för hantering av nyheter på en webbplats. Detta behöver specificeras i ett antal punkter som kallas acceptanskriterier. Lite förenklat skulle ett par sådana ungefärligen kunna se ut så här:
 
 -   Det ska gå att lägga till en rubrik
 -   Brödtexten ska kunna formateras

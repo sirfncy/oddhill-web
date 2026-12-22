@@ -3,12 +3,13 @@ title: "Krav på tillgänglighet för privata aktörer från 2025"
 description: "Från och med juni 2025 utökas lagen om digital tillgänglighet till att omfatta många fler privata aktörer än tidigare. Det betyder att om du driver ett företag som erbjuder digitala tjänster eller säljer produkter online, är det hög tid att se över om du omfattas av de nya kraven. Men vad innebär det här i praktiken? Låt oss bryta ner det."
 excerpt: "Sedan 2018 måste offentliga aktörers webbplatser och mobila applikationer vara tillgängliga. Nu höjs ribban."
 date: 2025-01-20
+categories: ["design-ux-ui","tillganglighet"]
 author: "Sebastian Larsson"
 hero: "./artikel-tillganglighetsdirektivet-b9988c.jpg"
 teaser: "./artikel-tillganglighetsdirektivet-small-593cd4.jpg"
 ---
 
-### En kort historik om lagen
+## En kort historik om lagen
 
 Lagen om digital tillgänglighet bygger på EU:s webbtillgänglighetsdirektiv som infördes 2016. Direktivet syftar till att göra digitala tjänster tillgängliga för alla, särskilt för personer med funktionsnedsättningar. I Sverige trädde lagen i kraft 2018 och gällde inledningsvis endast offentliga verksamheter. Syftet är att säkerställa att alla människor, oavsett funktionsförmåga, ska kunna ta del av digital information och tjänster på lika villkor.
 
@@ -18,7 +19,7 @@ På så sätt ger lagen både en tydlig ram för tillgänglighetsarbetet och ett
 
 När lagen infördes mötte många offentliga verksamheter stora utmaningar med att leva upp till kraven. En rapport från 2023 visade att mindre än 20 % av de granskade offentliga webbplatserna klarade testerna för digital tillgänglighet ([Kvalitetsmagasinet, 2023](https://kvalitetsmagasinet.se/digital-tillganglighet-i-det-offentliga-mindre-an-en-femtedel-klarar-testet/)). Trots det har utvecklingen gått framåt. Fler aktörer har börjat prioritera tillgänglighet, och förbättringarna är märkbara även om mycket återstår att göra. Utvidgningen från 2025 syftar till att säkerställa att även den privata sektorn bidrar till en mer inkluderande digital miljö.
 
-### Vem omfattas av de nya kraven?
+## Vem omfattas av de nya kraven?
 
 Från och med 2025 utökas lagen om digital tillgänglighet till att även omfatta en rad privata aktörer, utöver offentliga verksamheter. Lagen gäller företag som tillhandahåller digitala tjänster och som har fler än tio anställda _eller_ en årlig omsättning som överstiger 2 miljoner euro. Detta innebär att mindre företag, som enskilda webbutiker eller små verksamheter utan omfattande omsättning, inte berörs av lagen.
 
@@ -31,7 +32,7 @@ De typer av företag och tjänster som omfattas inkluderar:
 
 Observera att även små företag inom dessa kategorier kan omfattas om deras omsättning överstiger 2 miljoner euro, även om de har färre än tio anställda. Till exempel kan en liten taxifirma med sju anställda och en årlig omsättning på 3 miljoner euro behöva följa lagen.
 
-### Vad omfattar lagen?
+## Vad omfattar lagen?
 
 Lagen handlar om att göra digitala tjänster tillgängliga för alla, oavsett funktionsförmåga. Kort sagt innebär det att en webbplats eller app ska vara enkel att använda för alla människor, även de med nedsatt syn, hörsel eller rörelseförmåga.
 
@@ -44,7 +45,7 @@ Här är några vanliga exempel på vad lagen innebär:
 
 Målet med dessa krav är att skapa en digital miljö där ingen lämnas utanför.
 
-### Varför är det här viktigt?
+## Varför är det här viktigt?
 
 Det handlar om mer än att bara följa lagen. Tillgänglighet bidrar till en bättre digital värld och kan även vara en fördel för ditt företag. Här är några anledningar till varför det är klokt att satsa på tillgänglighet:
 
@@ -53,13 +54,13 @@ Det handlar om mer än att bara följa lagen. Tillgänglighet bidrar till en bä
 -   **Bättre synlighet på nätet:** Sökmotorer som Google gillar tillgängliga webbplatser. Om du gör din webbplats tillgänglig kan du förbättra din sökmotorrankning, vilket i sin tur kan leda till fler besökare.
 -   **Etiskt och inkluderande:** Att skapa en webbplats som alla kan använda är en del av att ta socialt ansvar. Det visar att ditt företag bryr sig om att inkludera alla i samhället.
 
-### När ska det vara klart?
+## När ska det vara klart?
 
 Lagen träder i kraft den 28 juni 2025, och det gäller för alla webbplatser som omfattas av den nya lagen. Detta betyder att oavsett om du arbetar med att lansera en ny webbplats eller om du har en redan existerande, måste den vara tillgänglig senast detta datum..
 
 Det kan verka långt bort, men att göra en webbplats eller app tillgänglig är ett projekt som kan ta tid. Börja nu, så har du gott om tid att hinna klart innan lagen börjar gälla.
 
-### Hur går du vidare?
+## Hur går du vidare?
 
 Det är där vi kommer in i bilden. Vi på Odd Hill har lång erfarenhet av att hjälpa företag med digital tillgänglighet. Vi kan granska din nuvarande webbplats eller app, ge konkreta förbättringsförslag och hjälpa dig med hela processen från analys till genomförande.
 
@@ -72,8 +73,7 @@ Det är där vi kommer in i bilden. Vi på Odd Hill har lång erfarenhet av att 
 ## Mer information:
 
 -   [Lagrådsremiss från Socialdepartementet](https://www.regeringen.se/rattsliga-dokument/lagradsremiss/2022/08/genomforande-av-tillganglighetsdirektivet/) (Regeringskansliet)
--   [EU:s Tillgänglighetsdirektiv](https://www.mfd.se/verktyg/lagar-och-regler-om-tillganglighet/eus-tillganglighetsdirektiv/) (Myndigheten för delaktighet)
--   [Tillgänglighetsdirektivet](https://digin.nu/krav-och-regler/tillganglighetsdirektivet/) (digin.nu)[](https://webbriktlinjer.se/lagkrav/webbdirektivet/)
--   [Webbtillgänglighetsdirektivet,](https://webbriktlinjer.se/lagkrav/webbdirektivet/) (Webbriktlinjer, DIGG)
+-   [EU:s Tillgänglighetsdirektiv](https://www.mfd.se/utgangspunkter/tillganglighet/eus-tillganglighetsdirektiv/) (Myndigheten för delaktighet)
+-   [Webbtillgänglighetsdirektivet](https://webbriktlinjer.se/lagkrav/webbdirektivet/) (Webbriktlinjer, DIGG)
 
 </aside>

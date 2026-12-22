@@ -3,12 +3,13 @@ title: "Cybersäkerhet – 7 saker att göra"
 description: "Cybersäkerhet är något det pratas om mycket just nu. Nästan dagligen hör vi larmrapporter om att sajter hackats eller att användaruppgifter läckt ut. Att ta tag i säkerheten på den egna webbplatsen blir lätt en överväldigande uppgift. Här är sju konkreta saker man kan göra."
 excerpt: "Cybersäkerhet blir lätt omfattande och överväldigande. Här är sju konkreta saker man bör ha på plats."
 date: 2022-03-16
+categories: ["ovrigt","projektledning-strategi"]
 author: "Anders Widell"
 hero: "./article-cyber-1fd7e7.jpg"
 teaser: "./article-cyber-1fd7e7.jpg"
 ---
 
-Alla som sätter upp en webbplats måste räkna med att den ganska snart blir scannad av bottar från den “mörka sidan”. Deras syfte är att hitta potentiella möjligheter att komma åt känslig information och data. Hur sannolikt det är att detta leder framtida angrepp, beror på hur sårbar sajten bedöms vara. Har man vidtagit de viktigaste åtgärderna för att skydda den, kommer eventuella hackare sannolikt rata webbplatsen för att istället ge sig på enklare byten.
+Alla som sätter upp en webbplats måste räkna med att den ganska snart blir scannad av bottar från den ”mörka sidan”. Deras syfte är att hitta potentiella möjligheter att komma åt känslig information och data. Hur sannolikt det är att detta leder framtida angrepp, beror på hur sårbar sajten bedöms vara. Har man vidtagit de viktigaste åtgärderna för att skydda den, kommer eventuella hackare sannolikt rata webbplatsen för att istället ge sig på enklare byten.
 
 Inget företag har råd att negligera eller ligga lågt med säkerheten på webbplatsen. Att inte göra allt man kan för att förhindra dataintrång kan bli mycket kostsamt. Inte bara kommer man att betala för skadorna man orsakat, utan även för att man i myndigheternas ögon inte skyddat personuppgifter eller annan känslig information som man är skyldig att göra.
 
@@ -32,7 +33,7 @@ Det finns flera mycket goda skäl till att säkerhetskopiera både system och da
 
 ## Koll på användarna
 
-Det är här är lite att likna vid nycklar och fastigheter. Behöver alla egen nyckel? Hur många nycklar finns i omlopp? Var finns de? Behöver alla ha tillgång till alla utrymmen. Samma tänkande kan appliceras på hanteringen av användare för olika system. En bra rutin är att avaktivera alla inaktiva användare och låta dem begära access igen om de behöver. Samma sak med “konstiga” användare som man inte känner igen.
+Det är här är lite att likna vid nycklar och fastigheter. Behöver alla egen nyckel? Hur många nycklar finns i omlopp? Var finns de? Behöver alla ha tillgång till alla utrymmen. Samma tänkande kan appliceras på hanteringen av användare för olika system. En bra rutin är att avaktivera alla inaktiva användare och låta dem begära access igen om de behöver. Samma sak med ”konstiga” användare som man inte känner igen.
 
 ## Kartläggning av system och ansvariga
 

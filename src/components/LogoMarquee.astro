@@ -14,22 +14,35 @@ const files = import.meta.glob<{ default: ImageMetadata }>('../assets/logos/*.pn
 const logos = Object.entries(names).map(([slug, name]) => ({ name, src: files[`../assets/logos/${slug}.png`].default }));
 ---
 
-<div class="group overflow-hidden motion-reduce:overflow-x-auto md:mx-frame">
+{/* Logotyperna rullar. Med minskad rörelse står de stilla på flera rader i stället. */}
+<div class="group relative overflow-hidden md:mx-frame">
   <div class="flex">
     {
       [false, true].map((copy) => (
         <ul
           aria-hidden={copy ? 'true' : undefined}
           class:list={[
-            'flex shrink-0 animate-marquee group-hover:[animation-play-state:paused] motion-reduce:animate-none',
+            'flex shrink-0 animate-marquee group-hover:[animation-play-state:paused] group-has-aria-pressed:[animation-play-state:paused] motion-reduce:shrink motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center',
             copy && 'motion-reduce:hidden',
           ]}
         >
           {logos.map(({ name, src }) => (
-            <li><Image src={src} alt={copy ? '' : name} width={400} class="size-[clamp(9.375rem,27.8vw,25rem)] max-w-none" /></li>
+            <li><Image src={src} alt={copy ? '' : name} width={400} class="size-40 max-w-none md:not-motion-reduce:size-[27.8vw]" /></li>
           ))}
         </ul>
       ))
     }
   </div>
+  <button type="button" data-pause aria-pressed="false" aria-label="Pausa logotyperna" class="absolute right-4 bottom-0 grid size-10 cursor-pointer place-items-center rounded-full bg-paper motion-reduce:hidden">
+    <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5" fill="currentColor">
+      <path d="M7 5h3v14H7zM14 5h3v14h-3z" class="group-has-aria-pressed:hidden"></path>
+      <path d="M8 5v14l11-7z" class="not-group-has-aria-pressed:hidden"></path>
+    </svg>
+  </button>
 </div>
+
+<script>
+  for (const button of document.querySelectorAll('[data-pause]')) {
+    button.addEventListener('click', () => (button.ariaPressed = String(button.ariaPressed !== 'true')));
+  }
+</script>

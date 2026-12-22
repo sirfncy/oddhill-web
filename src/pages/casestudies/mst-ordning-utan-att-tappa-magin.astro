@@ -1,0 +1,76 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+import Contact from '../../components/Contact.astro';
+import Cta from '../../components/Cta.astro';
+import PageHero from '../../components/PageHero.astro';
+import Quote from '../../components/Quote.astro';
+import SkillTags from '../../components/SkillTags.astro';
+import Story from '../../components/Story.astro';
+import hero from '../../assets/cases/malmo-stadsteater-laptop.png';
+import scen from '../../assets/cases/malmo-stadsteater-familj.webp';
+import ola from '../../assets/portratt/ola-gul.webp';
+
+const skills = ['ui-ux-design', 'informationsarkitektur', 'kommunikationsstrategi', 'tillganglighet'].map((id) => ({ collection: 'kompetens' as const, id }));
+---
+
+<Layout
+  title="Ordning utan att tappa magin – Case | Odd Hill"
+  description="Så skapade vi struktur på Malmö Stadsteaters webbplats utan att tappa känslan, från förstudie och informationsarkitektur till färdig design."
+  image={hero}
+  type="article"
+>
+  <article>
+    <PageHero
+      title="Ordning utan att tappa magin"
+      lede="Ett projekt bakom en teaterwebb börjar sällan med en knapp, en meny eller en snygg startsida. Det börjar med publiken. Med någon som letar efter en kväll att se fram emot, någon som bokar åt en hel grupp, någon som vill läsa på innan beslutet och någon som mest vill veta var scenen ligger och om det finns paus. Allt det där måste få plats i samma upplevelse."
+      crumbs={[{ label: 'Hem', href: '/' }, { label: 'Case Studies', href: '/casestudies' }, { label: 'Malmö Stadsteater', href: '/kund/malmo-stadsteater' }]}
+    />
+    <div class="px-gutter pt-part">
+      <Image src={hero} alt="Malmö Stadsteaters webbplats på en laptop" width={1216} loading="eager" fetchpriority="high" class="h-auto w-full rounded-3xl" />
+      <dl class="flex flex-wrap gap-x-part gap-y-6 pt-part">
+        <div><dt class="caption">Kund</dt><dd class="mt-2 text-2xl font-medium">Malmö Stadsteater</dd></div>
+        <div><dt class="caption">Bransch</dt><dd class="mt-2 text-2xl font-medium">Kultur, scenkonst och teater</dd></div>
+        <div><dt class="caption">Tjänster</dt><dd class="mt-4"><SkillTags skills={skills} /></dd></div>
+      </dl>
+    </div>
+
+    <Story side="right" title="Min utmaning" image={ola} name="Ola Frick" role="Designer & Brand Lead">
+      När vi började jobba med Malmö Stadsteater blev det snabbt tydligt att det inte bara handlade om att rita en ny webbplats, utan om att skapa ordning i en hel teatervärld. Föreställningar, scener, biljetter, arkiv, redaktionellt innehåll och olika sorters publik behövde få plats utan att allt började slåss om uppmärksamheten. Låt mig visa hur jag löste det.
+    </Story>
+
+    <div class="px-gutter pt-section">
+      <div class="prose">
+        <p>I samband med nyinvigningen av Hippodromen fick Odd Hill uppdraget att ta fram en ny webbplats som kunde bära både den nya visuella identiteten och publikens faktiska behov.</p>
+        <p>Vi började med en ordentlig förstudie. Inte för att göra en tjock PDF och känna oss duktiga, utan för att förstå vad människor verkligen försökte göra på webbplatsen. Vad de letade efter. Var de tappade bort sig. Vad de behövde veta innan de vågade boka.</p>
+        <h2>Det svåra var balansen.</h2>
+        <p>En teaterwebb måste vara tydlig. Köpknappen får inte leka kurragömma. Datum, scen, paus, pris och praktisk information måste gå att hitta utan pannveck. Men den får inte bli en steril bokningsmaskin heller. Malmö Stadsteater behövde en webbplats där köpflödet var enkelt, men där det fortfarande fanns plats för känsla, nyfikenhet och upptäckt. Lite som teatern själv. Du ska kunna hitta din plats i salongen, men också hinna känna att något börjar redan innan lamporna släcks.</p>
+        <h2>Jag började med att försöka förstå vägarna in.</h2>
+        <p>Inte bara sidorna. Inte bara menyn. Utan människorna. Andrej, som vill hitta något han fått tips om och förstå om det passar honom, flickvännen eller barnen. Juliet, som fixar teaterbesök åt andra och behöver känna sig trygg med att hon väljer rätt. De blev inte ”personas” som låg bredvid projektet. De blev ett sätt att testa mina designbeslut mot verkligheten.</p>
+        <p>Så jag började bygga struktur. Föreställningar behövde hänga ihop med scener. Scener behövde hänga ihop med praktisk information. Redaktionellt innehåll behövde kännas som en naturlig del av upplevelsen, inte som något som råkat hamna vid sidan av. Arkivet behövde få finnas med som en skatt, inte som ett förråd längst bak.</p>
+        <h2>Informationsarkitektur, navigation, wireframes och komponenter.</h2>
+        <p>Men egentligen handlade det om rytm. Vad behöver besökaren veta först? När är det rätt läge att inspirera? När ska vi bara vara tydliga och hålla käften?</p>
+        <p>Jag ville inte förenkla genom att plocka bort teaterns komplexitet. Jag ville ge den bättre vägar. En tydligare karta. Mer självklara kopplingar. Fler sätt att hitta in, beroende på om du är där för att köpa, planera, läsa, tipsa, boka åt andra eller bara följa nyfikenheten en liten bit till.</p>
+        <p>Det jag är mest stolt över är att helheten till slut kändes självklar. Struktur, visuellt uttryck och innehåll började dra åt samma håll. Och ja, att webbplatsen senare vann guld i Publishingpriset blev ett väldigt fint kvitto på att vi hade träffat något.</p>
+      </div>
+    </div>
+  </article>
+
+  <Quote
+    text="Odd Hill har varit vår webbyrå i snart tio år och är en pålitlig och engagerad partner. De har byggt upp en djup förståelse för vår verksamhet och har alltid visat både tålamod och mod att utmana oss. Tillsammans har vi skapat en levande webbplats som bara blivit bättre med åren"
+    source="Erik Roman, Kommunikatör, Malmö Stadsteater"
+    image={scen}
+    alt="Fyra skådespelare runt ett bord på scenen"
+  />
+
+  <Cta
+    title="Har ni också en webbplats där allt viktigt slåss om platsen?"
+    text={[
+      'Det är lätt att tro att lösningen alltid är att ta bort. Men ibland finns det inte för mycket innehåll, det har bara inte fått rätt väg in.',
+      'På Odd Hill hjälper vi er att skapa struktur i det som känns rörigt. Vi sorterar, prioriterar och bygger flöden som människor faktiskt kan följa, utan att göra upplevelsen platt. Bra design gör inte bara saker enklare. Den låter också det viktiga få leva.',
+    ]}
+    label="Ta första steget mot en tydligare webb"
+    href="/kontakta-oss"
+  />
+  <Contact />
+</Layout>

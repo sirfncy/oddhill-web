@@ -1,0 +1,112 @@
+---
+import { Image } from 'astro:assets';
+import mailIcon from '../assets/brand/ikon-mejl.webp';
+import phoneIcon from '../assets/brand/ikon-telefon.webp';
+import { contact } from '../data/site';
+interface Props {
+  /** Vem man mejlar och ringer enligt knapparna. */
+  who: string;
+  /** Formulärets bakgrund. */
+  panel?: string;
+}
+const { who, panel = 'bg-white/20' } = Astro.props;
+
+// Dit formuläret skickas (POST med JSON). Lokalt tar scripts/kontakt-lokalt.mjs emot det.
+// Utan adress visas en hänvisning till mejl i stället.
+const endpoint = import.meta.env.PUBLIC_CONTACT_ENDPOINT || (import.meta.env.DEV ? '/api/kontakt' : undefined);
+const fields = [
+  { Tag: 'input', label: 'Namn', name: 'namn', type: 'text', autocomplete: 'name', missing: 'Skriv ditt namn.' },
+  { Tag: 'input', label: 'E-post', name: 'epost', type: 'email', autocomplete: 'email', missing: 'Skriv din e-postadress, så att vi kan svara.', wrong: 'Kontrollera e-postadressen. Den ska se ut så här: namn@exempel.se.' },
+  { Tag: 'input', label: 'Telefon', name: 'telefon', type: 'tel', autocomplete: 'tel' },
+  { Tag: 'textarea', label: 'Meddelande', name: 'meddelande', rows: 5, missing: 'Skriv vad det gäller.' },
+] as const;
+const button = 'flex items-center justify-center gap-2 rounded-3xl border border-blue-accent bg-paper p-6 transition-colors hover:bg-white/60';
+---
+
+<div class="grid gap-4 text-lead sm:grid-cols-2">
+  <a href={`mailto:${contact.email}`} class={button}>
+    Mejla {who}<Image src={mailIcon} alt="" width={24} class="size-6" />
+  </a>
+  <a href={`tel:${contact.phone}`} class={button}>
+    Ring {who}<Image src={phoneIcon} alt="" width={24} class="size-6" />
+  </a>
+</div>
+<form data-contact data-endpoint={endpoint} aria-label="Kontaktformulär" class:list={['mt-4 rounded-3xl p-6 text-body', panel]}>
+  <p class="mb-4 text-base">Fält med * måste fyllas i.</p>
+  {
+    fields.map(({ Tag, label, ...field }) => {
+      const { missing, wrong, ...attributes }: { missing?: string; wrong?: string; name: string } = field;
+      const id = `kontakt-${field.name}`;
+      return (
+        <div class="mb-4">
+          <label for={id}>{label}{missing && <span aria-hidden="true">*</span>}</label>
+          <Tag
+            {...attributes}
+            id={id}
+            required={!!missing}
+            maxlength={Tag === 'textarea' ? 5000 : 256}
+            data-missing={missing}
+            data-wrong={wrong}
+            aria-describedby={missing && `${id}-fel`}
+            class="mt-2 block w-full rounded-lg border border-ink/60 bg-paper px-4 py-2 text-base aria-invalid:border-2 aria-invalid:border-ink"
+          />
+          {missing && <p id={`${id}-fel`} class="text-base font-medium not-empty:mt-2"></p>}
+        </div>
+      );
+    })
+  }
+  <button type="submit" class:list={[button, 'w-full cursor-pointer text-lead aria-disabled:opacity-60']}>Skicka meddelande</button>
+  <p data-status role="status" class="not-empty:mt-4"></p>
+  <p class="mt-4 text-base">Vi använder uppgifterna för att svara dig. Läs mer i vår <a href="/integritetspolicy" class="underline underline-offset-4">integritetspolicy</a>.</p>
+</form>
+
+<script>
+  type Field = HTMLInputElement | HTMLTextAreaElement;
+
+  for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact]')) {
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const button = form.querySelector('button')!;
+    const fields = [...form.querySelectorAll<Field>('[required]')];
+    // Våra egna felmeddelanden står på svenska vid fältet, till skillnad från webbläsarens.
+    form.noValidate = true;
+
+    const check = (field: Field) => {
+      const { valid, valueMissing } = field.validity;
+      field.toggleAttribute('aria-invalid', false);
+      if (!valid) field.setAttribute('aria-invalid', 'true');
+      document.getElementById(`${field.id}-fel`)!.textContent = valid ? '' : ((valueMissing ? field.dataset.missing : field.dataset.wrong) ?? '');
+      return valid;
+    };
+    // Felet försvinner så fort det är rättat.
+    for (const field of fields) field.addEventListener('input', () => field.hasAttribute('aria-invalid') && check(field));
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.ariaDisabled) return;
+      const wrong = fields.filter((field) => !check(field));
+      status.textContent = '';
+      if (wrong.length) return wrong[0].focus();
+      const { endpoint } = form.dataset;
+      if (!endpoint) {
+        status.textContent = 'Formuläret är inte kopplat ännu, så inget skickades. Mejla oss gärna i stället.';
+        return;
+      }
+      button.ariaDisabled = 'true';
+      status.textContent = 'Skickar…';
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        });
+        if (!response.ok) throw new Error(String(response.status));
+        form.reset();
+        status.textContent = 'Tack för att du hörde av dig. Vi återkommer så snart vi kan.';
+      } catch {
+        status.textContent = 'Något gick fel, så meddelandet skickades inte. Försök gärna igen eller mejla oss.';
+      } finally {
+        button.ariaDisabled = null;
+      }
+    });
+  }
+</script>

@@ -1,14 +1,14 @@
 ---
 import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
-interface Props { image: ImageMetadata; alt: string; source: string }
-const { image, alt, source } = Astro.props;
+interface Props { text: string; source: string; image: ImageMetadata; alt: string }
+const { text, source, image, alt } = Astro.props;
 ---
 
-<section class="grid items-center gap-8 px-5 py-8 md:grid-cols-2 md:gap-[2.7vw] md:px-frame">
-  <Image src={image} alt={alt} width={634} class="mx-auto h-auto w-full max-w-[44rem]" />
-  <figure class="md:pr-[10vw]">
-    <blockquote class="text-quote italic"><slot /></blockquote>
-    <figcaption class="mt-6 text-lg before:mb-4 before:block before:h-px before:w-28 before:bg-ink">{source}</figcaption>
+<section class="grid items-center gap-part px-gutter pt-section md:grid-cols-2 md:px-frame">
+  <Image src={image} alt={alt} width={640} class="reveal mx-auto h-auto w-full" />
+  <figure class="reveal md:pr-gutter">
+    <blockquote class="text-large italic">”{text}”</blockquote>
+    <figcaption class="line-above mt-6 text-lg">{source}</figcaption>
   </figure>
 </section>

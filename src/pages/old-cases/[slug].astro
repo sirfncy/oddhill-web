@@ -1,0 +1,57 @@
+---
+import { render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+import Card from '../../components/Card.astro';
+import Contact from '../../components/Contact.astro';
+import { getOldCases, nextThree } from '../../data/content';
+
+export async function getStaticPaths() {
+  const cases = await getOldCases();
+  return cases.map((entry) => ({ params: { slug: entry.id }, props: { entry, related: nextThree(cases, entry) } }));
+}
+
+const { entry, related } = Astro.props;
+const { title, client, description, year, hero, heroAlt } = entry.data;
+const { Content } = await render(entry);
+---
+
+<Layout title={`${title} | Odd Hill`} description={description} image={hero} type="article" shape>
+  <article>
+    <header class="px-gutter py-section">
+      <p>{title} | {year}</p>
+      <h1 class="mt-2 text-title font-semibold">{client}</h1>
+      <p class="mt-4 max-w-3xl text-lead">{description}</p>
+    </header>
+    <div class="md:px-frame"><Image src={hero} alt={heroAlt} width={1332} loading="eager" fetchpriority="high" class="h-auto w-full" /></div>
+    <div class="px-gutter pt-part">
+      <div class="prose"><Content /></div>
+    </div>
+  </article>
+
+  <section class="px-gutter pt-section">
+    <h2 class="text-subheading font-medium">Relaterade case</h2>
+    <ul class="mt-6 grid gap-part md:grid-cols-3">
+      {related.map(({ id, data }) => <li class="reveal"><Card href={`/old-cases/${id}`} title={data.title} meta={data.client} text={data.description} image={data.hero} /></li>)}
+    </ul>
+  </section>
+
+  <Contact />
+</Layout>
+
+<script>
+  // Filmerna saknar ljud och spelas bara när de syns.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const { target, isIntersecting } of entries) {
+          const video = target as HTMLVideoElement;
+          if (isIntersecting) video.play().catch(() => {});
+          else video.pause();
+        }
+      },
+      { threshold: 0.25 },
+    );
+    for (const video of document.querySelectorAll('.prose video')) observer.observe(video);
+  }
+</script>

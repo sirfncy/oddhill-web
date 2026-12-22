@@ -3,6 +3,7 @@ title: "Vad är Drupal?"
 description: "Drupal är ett CMS (publiceringsverktyg) i öppen källkod. Med drygt en miljon sajter är det ett av de mest populära publiceringsverktygen i världen. Dess flexibilitet och kraftfullhet gör Drupal särskilt väl lämpat för stora webbplatser med många administratörer och mycket innehåll."
 excerpt: "Med drygt en miljon sajter är Drupal ett av de mest populära publiceringsverktygen i världen."
 date: 2021-08-11
+categories: ["teknologi"]
 author: "Anders Widell"
 hero: "./drupal-1-1f2030.jpg"
 teaser: "./drupal-1-1f2030.jpg"

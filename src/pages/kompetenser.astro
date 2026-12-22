@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Contact from '../components/Contact.astro';
+import PageHero from '../components/PageHero.astro';
+import SkillTags from '../components/SkillTags.astro';
+import { getSkills } from '../data/content';
+
+const lede = 'Allt vi kan hjälpa till med, från förstudie och design till utveckling, drift och support.';
+---
+
+<Layout title="Kompetenser | Odd Hill" description={lede} noindex>
+  <PageHero title="Kompetenser" size="display" lede={lede} crumbs={[{ label: 'Hem', href: '/' }, { label: 'Kompetenser' }]} />
+  <section class="px-gutter pt-part"><SkillTags skills={await getSkills()} size="large" /></section>
+  <Contact />
+</Layout>

@@ -3,6 +3,7 @@ title: "Vad är scrum?"
 description: "Scrum är en agil metod som främst används vid utveckling och underhåll av komplexa system med många okända variabler. Poängen är att kunna hantera scenarion där kravställningen behöver förändras under projektets gång. Förändringshantering är en viktig del av scrum."
 excerpt: "Scrum är en agil metod som främst används vid utveckling och underhåll av komplexa system med många okända variabler."
 date: 2022-01-07
+categories: ["projektledning-strategi"]
 author: "Anders Widell"
 hero: "./article-scrum-c5f9cf.png"
 teaser: "./article-scrum-c5f9cf.png"
@@ -22,10 +23,10 @@ Ett av de stora problemen med att utveckla mer komplexa och svårförutsägbara 
 
 ## Scrum i ett nötskal
 
-1.  Produktägaren beställer funktioner eller lösningar i en produkt-backlog.
-2.  Utvecklingsteamet förvandlar ett prioriterat urval av arbetet till en delleverans (ett inkrement av värde) under en tidsbegränsad sprint.
-3.  Utvecklingsteamet och dess intressenter inspekterar resultatet och lägger till de förändringar som ska göras under nästa sprint.
-4.  Cykeln upprepas
+1. Produktägaren beställer funktioner eller lösningar i en produkt-backlog.
+2. Utvecklingsteamet förvandlar ett prioriterat urval av arbetet till en delleverans (ett inkrement av värde) under en tidsbegränsad sprint.
+3. Utvecklingsteamet och dess intressenter inspekterar resultatet och lägger till de förändringar som ska göras under nästa sprint.
+4. Cykeln upprepas
 
 ## Scrum gillar förändringar
 
@@ -55,7 +56,7 @@ Produktägaren sammanställer behov och önskemål om vad produkten ska omfatta 
 
 ### Utvecklingsteam (scrum team)
 
-För att bygga och leverera den beställda funktionaliteten finns ett utvecklingsteam med flera personer som är ömsesidigt ansvariga för att sprintens mål uppfylls. Tillsammans har de de kompetenser som krävs och väljer själva hur de ska organisera sig för att utföra arbetet.
+För att bygga och leverera den beställda funktionaliteten finns ett utvecklingsteam med flera personer som är ömsesidigt ansvariga för att sprintens mål uppfylls. Tillsammans har de kompetenser som krävs och väljer själva hur de ska organisera sig för att utföra arbetet.
 
 ### Scrum master
 
@@ -93,7 +94,7 @@ Inkrement kan sägas vara ett av flera steg mot en färdig produkt, en version a
 -   Hiearki av beslutstagare.
 -   Kräver att kunden engagerar sig löpande.
 -   Mycket hänger på att estimaten och det är en utmaning att sätta tillförlitliga estimat.
--   Kan leda till så kallad “scope creep”, det vill säga att projektet växer genom icke auktoriserade tillägg, saker man inte kommit överens om.
+-   Kan leda till så kallad ”scope creep”, det vill säga att projektet växer genom icke auktoriserade tillägg, saker man inte kommit överens om.
 -   Kräver erfarenhet och engagemang hos teamets medlemmar för att fungera optimalt.
 -   Projektets slutliga deadline har en risk att hamna i skymundan, när teamet fokuserar på att nå individuella deadlines och att slutföra sprintar. Detta kan skapa förseningar.
 -   Svårt att applicera på stora team.

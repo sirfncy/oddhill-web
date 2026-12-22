@@ -1,0 +1,16 @@
+---
+import { Image } from 'astro:assets';
+import blue from '../assets/brand/form-bla.webp';
+import green from '../assets/brand/form-gron.webp';
+import yellow from '../assets/brand/form-gul.webp';
+interface Props { tone?: 'blue' | 'yellow' | 'green'; class?: string }
+const { tone = 'blue', class: className = 'md:w-[56vw]' } = Astro.props;
+---
+
+<Image
+  src={{ blue, green, yellow }[tone]}
+  alt=""
+  width={1300}
+  loading="eager"
+  class:list={['absolute top-0 left-0 -z-10 h-auto w-[90vw] mix-blend-darken', tone === 'green' ? 'opacity-61' : 'opacity-39', className]}
+/>

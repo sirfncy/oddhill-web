@@ -23,6 +23,9 @@ export const company = {
   facebook: 'https://www.facebook.com/oddhill/',
 };
 
+/** Mätning. Laddas bara på den riktiga sajten, och bara om besökaren har sagt ja. */
+export const tracking = { host: 'oddhill.se', google: 'G-FNRLXKCGW0', linkedin: '9815722' };
+
 export const contact = {
   name: 'Eva Kronfält Thorvinger',
   firstName: 'Eva',

@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CaseRow from '../components/CaseRow.astro';
+import Contact from '../components/Contact.astro';
+import Cta from '../components/Cta.astro';
+import PageHero from '../components/PageHero.astro';
+import { getCases } from '../data/content';
+
+const lede = 'Bakom varje case finns en verksamhet med sina behov, en uppgift att lösa och människor som gjort det tillsammans. Här berättar våra medarbetare om några av dem.';
+---
+
+<Layout title="Cases | Odd Hill" description={lede}>
+  <PageHero eyebrow="Några okrångliga samarbeten" title="Cases" size="display" lede={lede} />
+  <section class="px-gutter">
+    {(await getCases()).map((entry) => <CaseRow entry={entry} heading="h2" />)}
+  </section>
+  <Cta
+    title="Känner ni igen er i något av det här?"
+    text={['Berätta vad ni vill lösa, så säger vi ärligt om vi är rätt byrå för det.']}
+    label="Prata med oss"
+    href="/kontakta-oss"
+  />
+  <Contact />
+</Layout>

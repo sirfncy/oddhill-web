@@ -3,6 +3,7 @@ title: "Vad betyder MVP och vad är dess fördelar?"
 description: "Den digitala utvecklingen går i rasande takt. Att vara först på plan med en ny produkt kan vara avgörande för att den ska bli framgångsrik. Men att snabbt ta fram den och samtidigt säkerställa att den går hem hos användarna, är en utmaning. Det är här MVP:n kommer in i bilden."
 excerpt: "MVP är en förkortning för Minimum Viable Product. Det är ett viktigt koncept inom mjukvaruutveckling."
 date: 2023-09-07
+categories: ["projektledning-strategi","teknologi"]
 author: "Anders Widell"
 hero: "./bilder-2x-131e30.webp"
 teaser: "./bildertease-e0af61.webp"
@@ -14,13 +15,13 @@ Man kan se det lite som en smart och kostnadseffektiv genväg. Det snabbaste och
 
 > An MVP is the version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least amount of effort.
 >
-> — Eric Ries, entreprenör, bloggare and författare av "The Lean Startup".
+> Eric Ries, entreprenör, bloggare and författare av "The Lean Startup".
 
 ## Fördelarna med en MVP
 
 ### Testa ett koncept
 
-Med en MVP kan man validera att idéer eller hypoteser  genom att så snabbt som möjligt kunna testa en fungerande version av en mjukvara på tilltänkta användare.
+Med en MVP kan man validera att idéer eller hypoteser genom att så snabbt som möjligt kunna testa en fungerande version av en mjukvara på tilltänkta användare.
 
 ### Reducera risker
 
@@ -28,13 +29,13 @@ Genom att börja med ett minimalt antal egenskaper kan utvecklingstiden och kost
 
 ### Tidig feedback
 
-Man kan se MVP:n som tidigast möjliga relevanta användartest. Ofta är det så kallade “early adopters” som först börjar använda produkten. Från dem får man ovärderlig feedback och användarstatistik som kan användas för att förbättra och bygga på produkten.
+Man kan se MVP:n som tidigast möjliga relevanta användartest. Ofta är det så kallade ”early adopters” som först börjar använda produkten. Från dem får man ovärderlig feedback och användarstatistik som kan användas för att förbättra och bygga på produkten.
 
 ### Kostnadseffektivitet
 
 Mjukvaruutveckling är resurskrävande. Genom att först testa en MVP på den tilltänkta marknaden kan man inte bara ta reda på om det är vettigt att satsa fullt ut på produkten. Man får dessutom reda på viktiga egenskaper och funktioner man bör ha med i vidare satsningar.
 
-### Förkortar “Time to market”
+### Förkortar ”Time to market”
 
 Som vi var inne på i början är hastighet en viktig faktor. Den pågående digitaliseringen innebär att nya affärsmöjligheter uppstår hela tiden. Den som kan utnyttja dem först har mycket att vinna. MVP:n gör det möjligt att snabbt och förhållandevis billigt ta stora marknadsandelar. Något som är väldigt kostsamt på en mogen marknad.
 
@@ -53,6 +54,6 @@ Som vi var inne på i början är hastighet en viktig faktor. Den pågående dig
 
 ## Sammanfattning
 
-Så snart en MVP har lanserats och börjat användas kan data och insikter samlas in. Dessa kan användas för att iterera fram en mogen produkt som möter alla målgruppens behov. Det innebär att utvecklingsteamet stegvis lägger till egenskaper och funktioner samt förbättrar produkten,  baserat på löpande feedback från en allt större skara av användare.
+Så snart en MVP har lanserats och börjat användas kan data och insikter samlas in. Dessa kan användas för att iterera fram en mogen produkt som möter alla målgruppens behov. Det innebär att utvecklingsteamet stegvis lägger till egenskaper och funktioner samt förbättrar produkten, baserat på löpande feedback från en allt större skara av användare.
 
 </aside>

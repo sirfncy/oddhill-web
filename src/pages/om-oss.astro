@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Collage from '../components/Collage.astro';
+import Contact from '../components/Contact.astro';
+import Intro from '../components/Intro.astro';
+import Story from '../components/Story.astro';
+import TeamGrid from '../components/TeamGrid.astro';
+import kontor from '../assets/kontor/kollage-1.webp';
+import samarbete from '../assets/kontor/kollage-2.webp';
+import therese from '../assets/portratt/therese.webp';
+
+const values = [
+  {
+    title: 'Ansvar hela vägen',
+    text: 'Vi gillar att hålla ihop det vi tar oss an. Från första tanke till lansering, vidareutveckling och förvaltning.',
+  },
+  {
+    title: 'Nära dialog',
+    text: 'Ni har nära kontakt med oss genom hela arbetet. Det gör det lättare att fatta bra beslut längs vägen och fånga upp det som förändras.',
+  },
+  {
+    title: 'Tydlig riktning',
+    text: 'Vi hjälper till att sätta riktning tidigt, så att teamet kan fokusera på rätt saker i rätt ordning.',
+  },
+];
+---
+
+<Layout
+  title="Om oss | Odd Hill"
+  description="Odd Hill är en webbyrå i Malmö. Sedan 2009 bygger vi webbplatser, system och hållbara digitala lösningar i nära samarbete med våra kunder."
+  tone="green"
+  shape
+>
+  <Intro eyebrow="Om oss" title={'Vi älskar svårt.\nKrångligt kan vi vara utan.'}>
+    <p class="text-ink/70">
+      Vissa problem är svåra. Det är okej. Det svåra kräver erfarenhet, nyfikenhet och att man vrider på problemet en gång till. Men det får aldrig bli krångligt. Det svåra får ligga i uppgiften, inte i samarbetet.
+    </p>
+  </Intro>
+
+  <Collage
+    image={kontor}
+    alt="Tre bilder från kontoret: kollegor med datorer runt ett bord, kod på en skärm och en leende kollega med en laptop i famnen."
+  >
+    <h2 class="text-subheading font-medium">Det här är Odd Hill</h2>
+    <p class="mt-6">Odd Hill är en digital byrå i Malmö som har funnits sedan 2009.</p>
+    <p class="mt-6">
+      Vi skulle kunna säga att vi bygger webbplatser. Men egentligen handlar det om att skapa värde och affärer genom att använda möjligheterna med webb och digitalisering på ett smart och säkert sätt.
+    </p>
+    <p class="mt-6">
+      Vi hjälper verksamheter att bygga webbplatser, system och digitala lösningar som är trygga, användbara och hållbara över tid. Vi tror på nära samarbete, tydlig riktning och ett arbetssätt där nyfikenhet, öppenhet och kompetens får jobba ihop på riktigt.
+    </p>
+    <h2 class="mt-part text-large font-normal">En del av Sjöbergska</h2>
+    <p class="mt-4">
+      Odd Hill är en del av Sjöbergska Huset, en företagsgrupp med expertis inom webb, kommunikation och digital tillväxt. Tillsammans levererar vi helhetslösningar inom strategi, marknadsföring och digital utveckling – och ser till att du alltid får rätt expertis vid rätt tillfälle.
+    </p>
+  </Collage>
+
+  <Story side="right" title="Nyfikenhet skapar rätt förutsättningar i projekt" image={therese} name="Therese Vorbau" role="Projektledare">
+    Min roll handlar ofta om att vara nyfiken och sätta mig in i kundens perspektiv. För att förstå hur behovet ser ut, vad målet är och samla in rätt underlag till vårt team. Utifrån nyfikenheten och rätt frågor får teamet rätt förutsättningar att ta bra beslut längs vägen. Det finns hela tiden nya lösningar att hitta och smartare sätt att få rätt saker att hända.
+  </Story>
+
+  <Collage
+    image={samarbete}
+    alt="Tre bilder från kontoret: kollegor i samtal bland växter, en laptop med Odd Hills logotyp på skärmen och en kollega som arbetar koncentrerat."
+  >
+    <p>
+      Bra samarbete handlar inte om fler möten eller fler dokument. Det handlar om att förstå uppdraget ordentligt, hålla ihop processen och göra det lätt att veta vad som händer, varför det händer och vad som kommer sen.
+    </p>
+    <div class="mt-part space-y-part border-l-3 border-green pl-6">
+      {
+        values.map(({ title, text }) => (
+          <div>
+            <h2 class="text-lead font-normal">{title}</h2>
+            <p class="mt-2">{text}</p>
+          </div>
+        ))
+      }
+    </div>
+  </Collage>
+
+  <TeamGrid title="Det är vi som är Odd Hill" />
+  <Contact tone="green" />
+</Layout>

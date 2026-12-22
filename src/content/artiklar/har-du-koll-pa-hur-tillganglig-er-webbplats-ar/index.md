@@ -3,6 +3,7 @@ title: "Har du koll på hur tillgänglig er webbplats är?"
 description: "Att som administratör eller redaktör för en sajt själv hålla reda på alla bestämmelser kring tillgänglighet kan kännas som en övermäktig uppgift. Men du kan själv göra en enkel granskning för att få en bättre uppfattning av vilka brister som finns."
 excerpt: "I några enkla steg kan du själv få en uppfattning om vilka brister som finns."
 date: 2021-05-27
+categories: ["design-ux-ui","tillganglighet"]
 author: "Sebastian Larsson"
 hero: "./article-accsss3-bd4192.png"
 teaser: "./article-accsss3-bd4192.png"
@@ -26,7 +27,7 @@ Se över så att alla bilder på webbplatsen har alt-texter. Alt-texten används
 
 ### Länkar
 
-Länktexten ska tydligt förklara vart länken leder. Försök att skriva länktexter som kan förstås utan någon kontext. Undvik länktexter som “Läs mer” eller “Gå till sidan”.
+Länktexten ska tydligt förklara vart länken leder. Försök att skriva länktexter som kan förstås utan någon kontext. Undvik länktexter som ”Läs mer” eller ”Gå till sidan”.
 
 ## Tangentbordsnavigering
 

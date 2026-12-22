@@ -13,6 +13,9 @@ yarn-error.log*
 pnpm-debug.log*
 
 
+# testförfrågningar från kontaktformuläret
+lokala-forfragningar.txt
+
 # environment variables
 .env
 .env.production

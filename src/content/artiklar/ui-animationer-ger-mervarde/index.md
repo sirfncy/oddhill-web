@@ -3,6 +3,7 @@ title: "UI-animationer ger mervärde"
 description: "Vi spenderar mycket tid på att justera och finslipa vår digitala produkt, där animationer oftast blir en omständig eftertanke när designen väl ska appliceras – om den ens kommer till. För att få en digital produkt som levererar på helheten anser vi att UI-animationer är ett måste. Men är det värt att lägga pengar på mervärdet det skapar? Let’s find out."
 excerpt: "För att få en digital produkt som levererar på helheten anser vi att UI-animationer är ett måste. Men är det värt att lägga pengar på mervärdet det skapar?"
 date: 2020-05-18
+categories: ["design-ux-ui"]
 author: "Emil Seres"
 hero: "./old-article-11-9eda3e.jpg"
 teaser: "./old-article-11-9eda3e.jpg"

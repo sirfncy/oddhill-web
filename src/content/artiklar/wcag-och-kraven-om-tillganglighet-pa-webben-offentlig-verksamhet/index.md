@@ -2,6 +2,7 @@
 title: "WCAG och kraven om tillgänglighet på webben för offentlig verksamhet"
 description: "Det digitala rummet utvecklas mer och mer vilket i sin tur leder till fler tekniska såväl som funktionella och strukturella utmaningar."
 date: 2020-02-04
+categories: ["design-ux-ui","tillganglighet"]
 hero: "./article-accessiblity-8b3d13.png"
 teaser: "./article-accessiblity-8b3d13.png"
 ---
@@ -31,7 +32,7 @@ Nästa steg är webbapplikationer som behöver tillgänglighetsanpassat senast 2
 
 ## Myndigheten för digital förvaltning, DIGG
 
-[DIGG](https://www.digg.se/) är en myndighet som startade upp den 1 september 2018. Deras uppdrag ligger i att tänka nytt och att stödja den digitala utvecklingen för att göra den offentliga förvaltningen mer effektiv och ändamålsenlig. De har samlat de vanligaste frågorna och svaren om riktlinjerna för offentlig verksamhet [här](https://www.digg.se/digital-tillganglighet/om-lagen/).
+[DIGG](https://www.digg.se/) är en myndighet som startade upp den 1 september 2018. Deras uppdrag ligger i att tänka nytt och att stödja den digitala utvecklingen för att göra den offentliga förvaltningen mer effektiv och ändamålsenlig. De har samlat de vanligaste frågorna och svaren om riktlinjerna för offentlig verksamhet [här](https://www.digg.se/analys-och-uppfoljning/lagen-om-tillganglighet-till-digital-offentlig-service-dos-lagen).
 
 ## Tillgänglighetsredogörelse
 

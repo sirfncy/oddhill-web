@@ -3,6 +3,7 @@ title: "Att skriva tillgängliga texter"
 description: "När det gäller digital tillgänglighet läggs mycket fokus på hur innehåll ska visas och struktureras. Textstorlek, färgkontrast och navigering är viktiga delar. Men lika viktigt är det att säkerställa att innehållet är skrivet på ett tillgängligt sätt."
 excerpt: "Tillgänglig text ska kunna läsas av alla, oavsett funktionsnedsättning. Det tjänar alla på. Vi har samlat de viktigaste riktlinjerna."
 date: 2023-10-19
+categories: ["design-ux-ui","tillganglighet"]
 author: "Anders Widell"
 hero: "./artikel-ai-tillganglighet-0d5b1e.jpg"
 teaser: "./artikel-ai-tillganglighet-teaser-1113e2.jpg"
@@ -30,7 +31,7 @@ När du själv tycker att texten är enkel och tydlig kan du som regel ta det en
 
 ## Tänk igenom textupplägget
 
-Lägg upp texten så att den får en bra struktur (disposition). Det ger läsaren en bra överblick och känsla. Utveckla ämnet så att resonemanget följer en röd tråd som kan kan följas på ett logiskt och lättförståeligt sätt. Det är viktigt att saker kommer i rätt ordning och lagom stora “munsbitar”.
+Lägg upp texten så att den får en bra struktur (disposition). Det ger läsaren en bra överblick och känsla. Utveckla ämnet så att resonemanget följer en röd tråd som kan följas på ett logiskt och lättförståeligt sätt. Det är viktigt att saker kommer i rätt ordning och lagom stora ”munsbitar”.
 
 -   Ha en kort inledning som orienterar användaren om vad texten kommer att handla om
 -   Använd rubrik och underrubriker så att texten blir lättare att överblicka.
@@ -46,9 +47,9 @@ Strukturen kan ses lite som en rad med stenar man ska kliva på för att komma �
 
 Inte alla användare använder mus eller touchpad för att klicka på länkar. Det finns åtminstone tre sätt till:
 
-1.  Tangentbordsnavigering (hoppar från länk till länk med tab-tangenten)
-2.  Skärmläsare (läser upp innehållet för en person med synnedsättning)
-3.  Tapping (mobilsurfning)
+1. Tangentbordsnavigering (hoppar från länk till länk med tab-tangenten)
+2. Skärmläsare (läser upp innehållet för en person med synnedsättning)
+3. Tapping (mobilsurfning)
 
 Här är några konkreta tips till hur man skriver tillgängliga textlänkar:
 
@@ -59,7 +60,7 @@ Här är några konkreta tips till hur man skriver tillgängliga textlänkar:
 -   Länkar som leder till handling bör inledas med ett verb. Jämför registrera dig för vårt nyhetsbrev med mer information om textlänkar.
 
 **Tips!**  
-Om man tänker sig att all text “slocknar” och inte kan ses längre, förutom länktexterna. Är länkarna fortfarande tydliga och relevanta? Är de lätta att hitta för användare som vill gå tillbaka till dem efter att ha läst klart sidan?
+Om man tänker sig att all text ”slocknar” och inte kan ses längre, förutom länktexterna. Är länkarna fortfarande tydliga och relevanta? Är de lätta att hitta för användare som vill gå tillbaka till dem efter att ha läst klart sidan?
 
 ## Relevanta bildbeskrivningar
 

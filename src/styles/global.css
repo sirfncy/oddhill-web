@@ -9,30 +9,42 @@
   --color-blue-deep: #86b1bc;
   --color-yellow-light: #f4e6b9;
   --color-yellow: #f2dca1;
+  --color-yellow-deep: #e9d08a;
   --color-green-light: #a5cfc5;
   --color-green: #90c5b9;
-  --color-white-light: #f4f4f2;
-  --color-white-tone: #dcdcda;
+  --color-white-light: #ccd0d1;
+  --color-white-tone: #e5e0e0;
+  --color-navy: #385b76;
 
-  /* Flytande storlekar. Maxvärdet är storleken vid 1440 px. */
+  /*
+   * Avstånd. Mellan sektioner: section. Mellan delar i en sektion: part.
+   * Inuti en del: 2, 4 eller 6 (8, 16 och 24 px).
+   */
+  --spacing-section: clamp(5rem, 8.3vw, 7.5rem);
+  --spacing-part: clamp(2rem, 3.3vw, 3rem);
+  /* Sidmarginal: 20 px i mobilen, 112 px vid 1440. */
+  --spacing-gutter: max(1.25rem, 8.6vw - 0.75rem);
+  /* Från fönsterkanten till de lodräta ramlinjerna. */
+  --spacing-frame: 3.8vw;
+  --spacing-header: clamp(3.5rem, 4vw, 4.5rem);
+
+  /* Textstorlekar. Minsta värdet gäller i mobilen, det största från ungefär 1440 px. */
   --text-display: clamp(3rem, 7.78vw, 7rem);
   --text-display--line-height: 1.1;
+  --text-hero: clamp(2.75rem, 6.5vw, 5.875rem);
+  --text-hero--line-height: 1.1;
   --text-title: clamp(2.25rem, 5.56vw, 5rem);
   --text-title--line-height: 1.2;
   --text-heading: clamp(2.125rem, 4.44vw, 4rem);
-  --text-heading--line-height: 1.15;
-  --text-subheading: clamp(1.625rem, 3vw, 2.7rem);
-  --text-subheading--line-height: 1.35;
-  --text-quote: clamp(1.25rem, 2.1vw, 1.9rem);
-  --text-quote--line-height: 1.6;
-  --text-lead: clamp(1.125rem, 1.78vw, 1.6rem);
-  --text-lead--line-height: 1.55;
+  --text-heading--line-height: 1.2;
+  --text-subheading: clamp(1.625rem, 2.9vw, 2.625rem);
+  --text-subheading--line-height: 1.3;
+  --text-large: clamp(1.375rem, 2.2vw, 2rem);
+  --text-large--line-height: 1.4;
+  --text-lead: clamp(1.25rem, 1.84vw, 1.65rem);
+  --text-lead--line-height: 1.5;
   --text-body: clamp(1.0625rem, 1.5vw, 1.35rem);
   --text-body--line-height: 1.6;
-
-  /* Avståndet från fönsterkanten till de lodräta ramlinjerna. */
-  --spacing-frame: 3.8vw;
-  --spacing-header: clamp(3.5rem, 4vw, 4.5rem);
 
   --animate-marquee: marquee 60s linear infinite;
   @keyframes marquee {
@@ -46,29 +58,34 @@
 
 @layer base {
   html {
-    scroll-padding-top: calc(var(--spacing-header) + 2rem);
+    /* Det som får fokus ska inte hamna bakom sidhuvudet eller cookiefrågan. */
+    scroll-padding-block: calc(var(--spacing-header) + 2rem) calc(var(--cookieval, 0rem) + 2rem);
     /* Spänner över hela sidans höjd, så tonen ljusnar mot mitten när man scrollar. */
     background: var(--tone) radial-gradient(circle farthest-corner, var(--tone-light), var(--tone));
   }
   html,
   html[data-tone='blue'] { --tone-light: var(--color-blue-light); --tone: var(--color-blue); }
-  html[data-tone='yellow'] { --tone-light: var(--color-yellow-light); --tone: var(--color-yellow); }
-  html[data-tone='green'] { --tone-light: var(--color-green-light); --tone: var(--color-green); }
+  html[data-tone='yellow'] { --tone-light: var(--color-yellow-light); --tone: var(--color-yellow); --bar-light: var(--color-yellow-deep); --bar: var(--color-yellow-light); }
+  html[data-tone='green'] { --tone-light: var(--color-green-light); --tone: var(--color-green); --bar: var(--color-green-light); }
   html[data-tone='white'] { --tone-light: var(--color-white-light); --tone: var(--color-white-tone); }
 
-  body { @apply font-light text-ink antialiased; }
+  /* Bara ord som inte får plats i mobilen avstavas: från 10 tecken i de smalaste fönstren, annars från 18. */
+  h1 { @apply break-words [hyphenate-limit-chars:10] max-md:hyphens-auto min-[22.5rem]:[hyphenate-limit-chars:18]; }
 
-  /* Korn och ramlinjer ligger fast bakom innehållet på alla sidor. */
-  body::before,
-  body::after { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
-  body::before,
+  body { @apply pb-(--cookieval) font-light text-ink antialiased; }
+
+  /* Korn och ramlinjer ligger fast bakom innehållet på alla sidor och i menyn. */
+  :is(body, dialog)::before,
+  :is(body, dialog)::after,
+  .grain::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+  :is(body, dialog)::before,
   .grain::before {
     background: url('../assets/brand/grain.webp');
     mix-blend-mode: overlay;
     filter: contrast(2);
   }
-  .grain::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
-  body::after { @apply mx-frame hidden border-x border-ink/50 md:block; }
+  .grain::before { position: absolute; }
+  :is(body, dialog)::after { @apply mx-frame hidden border-x border-ink/50 md:block; }
 
   :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 4px; }
 
@@ -77,31 +94,121 @@
   }
 }
 
-/* Brödtext från Markdown. */
 @layer components {
-  .prose {
-    @apply text-body;
-    > * + * { @apply mt-6; }
-    h2 { @apply mt-12 text-[clamp(1.625rem,2.78vw,2.5rem)] leading-[1.3] font-medium; }
-    h3 { @apply mt-10 text-[clamp(1.25rem,1.9vw,1.7rem)] leading-normal font-normal tracking-tight; }
-    h4 { @apply mt-8 font-medium; }
-    > :first-child { @apply mt-0; }
-    :is(h2, h3, h4) + * { @apply mt-4; }
+  /* Länkar på rad med ringar emellan. I mobilen står de under varandra utan ringar. */
+  .ringed > li + li::before { content: ''; @apply mx-4 mb-1 hidden size-1.5 rounded-full border border-ink/60 md:inline-block; }
+
+  /* Text från Markdown. */
+  .prose,
+  .labelled {
+    @apply text-body wrap-anywhere;
     a { @apply underline underline-offset-4 hover:decoration-2; }
     strong { @apply font-medium; }
-    ul { @apply list-disc pl-8; }
-    ol { @apply list-decimal pl-8; }
     li + li { @apply mt-4; }
+  }
+
+  .prose {
+    @apply mx-auto max-w-3xl;
+    > * + *,
+    aside > * + * { @apply mt-6; }
+    > * + :is(h2, h3, figure, blockquote, aside),
+    > :is(figure, blockquote, aside) + * { @apply mt-part; }
+    :is(h2, h3, h4) + * { @apply mt-4; }
+    h2 { @apply text-subheading font-medium; }
+    h3 { @apply text-lead font-normal; }
+    h4 { @apply font-medium; }
+    ul, ol { @apply border-l-3 border-blue-deep pl-8; }
+    ul { @apply list-disc; }
+    ol { @apply list-decimal; }
     img { @apply mx-auto h-auto max-w-full rounded-xl; }
-    figure { @apply my-10; }
-    figcaption { @apply mt-3 text-base; }
-    blockquote { @apply my-12 border-l border-ink pl-8 text-quote; }
-    blockquote p + p { @apply mt-4 text-base; }
-    aside { @apply my-12 rounded-[2rem] bg-white/20 p-8; }
-    aside > * + * { @apply mt-4; }
+    video { @apply w-full rounded-xl; }
+    figcaption { @apply mt-4 text-base; }
+    blockquote { @apply text-subheading italic; }
+    /* Vem som säger det. */
+    blockquote p + p { @apply line-above mt-6 text-lg not-italic; }
+    /* Breddas från textspalten ut till sidmarginalen. */
+    > :is(figure, blockquote, aside, p:has(> img)) { margin-inline: calc((100% - 100vw) / 2 + var(--spacing-gutter)); }
+    > :is(figure, blockquote, aside, p:has(> img, > video)) { @apply reveal; }
+    aside { @apply rounded-3xl bg-white/20 p-6 md:p-8; }
+  }
+
+  /* Case och tjänster: rubrikerna blir etiketter i vänsterkanten med texten till höger. */
+  .labelled {
+    @apply grid gap-x-part md:grid-cols-[2fr_3fr];
+    > * { @apply mt-6 md:col-start-2; }
+    > h2 { @apply caption mt-section self-start border-b border-blue-accent pb-2 md:col-start-1; }
+    > h2 + * { @apply md:mt-section; }
+    /* Kapitlen under den här rubriken skiljs åt med linjer över hela bredden. */
+    > #så-löste-jag-det,
+    > hr { @apply border-blue-deep md:col-span-full; }
+    > hr { @apply mt-part border-t; }
+    > :is(hr, #så-löste-jag-det) + * { @apply mt-part; }
+    img { @apply aspect-video w-full rounded-3xl object-cover; }
+    > :is(h2, p:has(> img), details) { @apply reveal; }
+    > ul { @apply list-disc border-l-3 border-blue-deep pl-8; }
+    details { @apply border-b border-ink/30; }
+    details + details { @apply mt-0; }
+    summary { @apply flex cursor-pointer list-none items-baseline justify-between gap-6 py-4 font-medium after:text-large after:font-light after:content-['+']; }
+    details[open] summary { @apply after:content-['–']; }
+    details p { @apply mb-6; }
   }
 }
 
-@utility shell {
-  @apply mx-auto w-full px-5 md:px-[5.8vw];
+/* Liten spärrad etikett över eller bredvid ett avsnitt. */
+@utility caption {
+  @apply text-[0.8125rem] leading-normal font-normal tracking-[0.3em] uppercase;
+}
+
+@utility tag {
+  @apply inline-block rounded-full border border-ink/70 px-4 py-1.5 text-sm wrap-anywhere transition-colors hover:bg-paper aria-[current]:bg-paper;
+}
+
+/* Stor etikett: kompetenser på startsidan och tekniker under tjänster. */
+@utility pill {
+  @apply block rounded-3xl bg-blue-accent px-4 py-2 text-lead wrap-anywhere md:px-8 md:py-4;
+}
+
+/* Kort linje ovanför texten. Den ritas från vänster när den scrollas in. */
+@utility line-above {
+  @apply before:reveal before:mb-6 before:block before:h-px before:w-28 before:origin-left before:bg-ink before:[--reveal-scale:0_1] before:[--reveal-y:0];
+}
+
+/*
+ * Innehåll växer fram när det scrollas in. Rörelsen är ren CSS och följer scrollen.
+ * Utan stöd i webbläsaren, eller om besökaren vill ha mindre rörelse, syns allt direkt.
+ * Riktning och storlek ändras med --reveal-x, --reveal-y och --reveal-scale.
+ * 0px gör att rörelsen inte påverkas av scroll-padding. var() behövs också: annars slår komprimeringen ihop
+ * raden med animation, och då slutar allt att röra sig på den publicerade sajten.
+ */
+@utility reveal {
+  @media screen and (prefers-reduced-motion: no-preference) {
+    animation: reveal 1ms ease-out both;
+    animation-timeline: var(--timeline, view(0px));
+    animation-range: entry var(--reveal-delay, 0rem) entry calc(var(--reveal-delay, 0rem) + 16rem);
+    /* Det som ligger bredvid varandra kommer ett i taget. */
+    &:nth-child(3n + 2) { --reveal-delay: 2rem; }
+    &:nth-child(3n) { --reveal-delay: 4rem; }
+    /* Den som tabbar fram ska se det som har fokus. */
+    &:focus-within { animation: none; }
+  }
+}
+
+/* En kolumn som rör sig lite långsammare än resten av sidan. */
+@utility drift {
+  @media screen and (prefers-reduced-motion: no-preference) {
+    animation: drift 1ms linear both;
+    animation-timeline: var(--timeline, view(0px));
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    translate: var(--reveal-x, 0) var(--reveal-y, 4rem);
+    scale: var(--reveal-scale, 0.96);
+  }
+}
+@keyframes drift {
+  from { translate: 0 4rem; }
+  to { translate: 0 -4rem; }
 }

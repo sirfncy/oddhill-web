@@ -3,6 +3,7 @@ title: "Årskrönika: 10 trender på webben under 2010-talet"
 description: "Nu går ännu ett år till ända och med det lämnar vi också ett helt decennium bakom oss. Mycket har hänt på webben de senaste 10-åren. Här kommer ett axplock av de 10 trender vi sett komma, ibland gå men ofta bestå."
 excerpt: "Här kommer ett axplock av de 10 trender vi sett komma, ibland gå men ofta bestå."
 date: 2020-01-07
+categories: ["ovrigt"]
 hero: "./old-article-10-1b0504.jpg"
 teaser: "./old-article-10-1cf669.jpg"
 ---
@@ -33,7 +34,7 @@ Med marketing automation kan vi halvera våra marknadsavdelningar och marknadsf�
 
 Nja. Men ännu har vi inte sett vart marketing automation faktiskt kan ta oss.
 
-## 5\. Har du koll på din CRO, CTA, CPC, CPM , CPA, CPI och PPC?
+## 5\. Har du koll på din CRO, CTA, CPC, CPM, CPA, CPI och PPC?
 
 2005 lanserades Google Analytics och under 2010-talet växte det sig riktigt starkt. Detta satte stor press på våra marknadsförare. Nu skulle all marknadsbudget bevisat kunna leda till fler kunder, fler affärer och större return on investment. Nu kunde man på allvar ställa sin digitala marknadsföring mot traditionell print för att avgöra var man skulle satsa sina slantar.
 

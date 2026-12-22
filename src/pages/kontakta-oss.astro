@@ -1,0 +1,43 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Intro from '../components/Intro.astro';
+import kontor1 from '../assets/kontor/kontor-1.webp';
+import kontor2 from '../assets/kontor/kontor-2.webp';
+import kontor3 from '../assets/kontor/kontor-3.webp';
+import kontor4 from '../assets/kontor/kontor-4.webp';
+import kontor5 from '../assets/kontor/kontor-5.webp';
+
+const photos = [
+  { src: kontor1, alt: 'En bärbar dator med Odd Hills logotyp på skärmen' },
+  { src: kontor2, alt: 'En skärm full med kod' },
+  { src: kontor3, alt: 'Två kollegor lyssnar på ett möte' },
+  { src: kontor4, alt: 'Tre kollegor fikar i solen' },
+  { src: kontor5, alt: 'Fyra kollegor samtalar på kontoret' },
+];
+---
+
+<Layout
+  title="Kontakta oss | Odd Hill"
+  description="Har ni ett projekt som behöver byggas eller förbättras? Kontakta Odd Hill så återkommer vi snabbt och hjälper er hitta rätt nästa steg."
+  shape
+>
+  <Intro title="Kontakt">
+    <p>
+      Har ni något ni vill bygga, förbättra eller bara bolla en idé?<br />
+      Hör av er, så återkommer vi snabbt och hjälper er att hitta nästa steg.<br />
+      Du hittar oss på Humlegatan 4 i Malmö.
+    </p>
+  </Intro>
+  <div class="px-gutter pt-part">
+    <div class="mx-auto max-w-3xl"><ContactForm who="oss" panel="bg-blue-deep/40" /></div>
+  </div>
+  <div class="mt-section hidden justify-center gap-4 overflow-hidden md:flex">
+    {
+      photos.map(({ src, alt }) => (
+        <Image src={src} alt={alt} width={750} class="aspect-2/1 w-2/5 shrink-0 object-cover" />
+      ))
+    }
+  </div>
+</Layout>

@@ -3,6 +3,7 @@ title: "Universal Analytics upphör snart att gälla – länge leve Google Anal
 description: "Den 1 juli 2023 upphör Universal Analytics, det som länge varit den gällande versionen av Analytics. Och tronföljaren finns redan på plats. Med Google Analytics 4 vill Google erbjuda marknaden ett modernt sätt att mäta och förstå kundbeteenden."
 excerpt: "Den 1 juli 2023 upphör Universal Analytics och Google Analytics 4, nästa generationens Analytics tar över stafettpinnen."
 date: 2022-09-14
+categories: ["ovrigt","teknologi"]
 author: "Anders Widell"
 hero: "./article-googleanalytics-8a6855.jpg"
 teaser: "./article-googleanalytics-26f64c.jpg"

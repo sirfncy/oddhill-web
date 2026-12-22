@@ -3,12 +3,13 @@ title: "Så förbättrar du din SEO"
 description: "SEO står för Search Engine Optimization, eller sökmotoroptimering som det heter på svenska. Dess syfte är att anpassa en webbplats och dess innehåll för att ranka högt på sökmotorerna för specifika nyckelord eller fraser."
 excerpt: "SEO har många lager och är mer komplext än man tror. Här är det viktigaste du behöver veta för att klättra i sökresultaten."
 date: 2023-08-17
+categories: ["ovrigt","teknologi"]
 author: "Anders Widell"
 hero: "./seo-artikel-0dac5f.webp"
 teaser: "./seo-artikel-c877f2.webp"
 ---
 
-Det här är säkert ingen nyhet för många. Men vad det innebär rent konkret är inte lika klart, eller vem som ska göra det arbetet och hur det går till. SEO består av flera lager och kan göras på olika ambitionsnivå beroende på webbplatsens syfte och målgrupp.  
+Det här är säkert ingen nyhet för många. Men vad det innebär rent konkret är inte lika klart, eller vem som ska göra det arbetet och hur det går till. SEO består av flera lager och kan göras på olika ambitionsnivå beroende på webbplatsens syfte och målgrupp.  
 
 Det är viktigt att komma ihåg att SEO inte är en självklarhet. Att ranka högt på sökmotorer är inte lika viktigt för alla webbplatser. Mycket innehåll på webben är avsiktligt dolt för sökmotorerna. Samtidigt finns många webbsidor som helt och hållet är skapade för att ranka på ett specifikt sökord.
 
@@ -22,13 +23,13 @@ Sist men inte minst och inte att förglömma. Det bör finnas ett verktyg för a
 
 SEO brukar delas in i tre områden:
 
-1.  Teknisk SEO
-2.  Onpage SEO
-3.  Offpage SEO
+1. Teknisk SEO
+2. Onpage SEO
+3. Offpage SEO
 
 ## 1\. Teknisk SEO
 
-För att en webbsida ska kunna visas sökresultaten behöver sökmotorerna hitta, crawla och indexera dem. Det görs av så kallade “spindlar”, en slags bottar som ständigt är ute och samlar in information om de webbsidor de stöter på. Teknisk SEO är enkelt uttryckt den process som säkerställer att alla de tekniska förutsättningarna finns på plats som krävs för att de ska kunna göra detta på ett bra sätt.
+För att en webbsida ska kunna visas sökresultaten behöver sökmotorerna hitta, crawla och indexera dem. Det görs av så kallade ”spindlar”, en slags bottar som ständigt är ute och samlar in information om de webbsidor de stöter på. Teknisk SEO är enkelt uttryckt den process som säkerställer att alla de tekniska förutsättningarna finns på plats som krävs för att de ska kunna göra detta på ett bra sätt.
 
 Direkt ur boxen har de flesta CMS (publiceringsverktyg) det grundläggande på plats för att detta ska kunna fungera. Har man specifika önskemål eller gör man anpassningar av CMS:et kommer man behöva teknisk SEO. Det kan vara allt från enkla åtgärder till lite mer komplicerade. Arbetet utförs som regel av utvecklare.
 
@@ -68,14 +69,14 @@ Offpage SEO är en viktig parameter om man vill lyckas med sitt SEO-arbete. Anle
 
 Offpage SEO om aktiviteter som görs utanför sajten för att förbättra dess ranking. Exempel på sådana aktiviteter är:
 
--   Link building  – att få andra att länka till till webbplatsen
+-   Link building  – att få andra att länka till webbplatsen
 -   Guest posting – att låta kända eller inflytelserika personer posta innehåll på webbplatsen
 -   Marknadsföring via sociala medier
 
 ## Några tips
 
 -   Bra och relevant innehåll för de sökord man fokuserar på är A och O. SEO-arbetet ska syfta till att få sökmotorerna att se och förstå detta.
--   Mycket organisk trafik i sig är inte målet. Ingen idé att fylla “butiken” med folk om ingen handlar eller gör det man vill att de ska göra. Fokus på kvalitet är rätt mindset.
+-   Mycket organisk trafik i sig är inte målet. Ingen idé att fylla ”butiken” med folk om ingen handlar eller gör det man vill att de ska göra. Fokus på kvalitet är rätt mindset.
 -   Håll dig ajour med vad som händer inom SEO. Spelplanen förändras hela tiden och det gäller att ha koll.
 -   Hur mycket tid och pengar man lägger på SEO bör alltid vägas mot hur stor chans man har att lyckas och vad man rimligen kan förväntas få ut av det.
 

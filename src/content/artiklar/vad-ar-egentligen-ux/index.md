@@ -3,6 +3,7 @@ title: "Vad är egentligen UX?"
 description: "UX i sin kärna handlar om vad kunden eller användaren känner. Hur kan man göra användarens interaktion så enkel och effektiv som möjligt? UX-design är ett begrepp som många hört talas om, men kanske inte riktigt förstått vad det innebär. Men vad är UX-design och varför det är viktigt? Här ska vi försöka tydliggöra begreppet."
 excerpt: "Design är en kommunikationshandling, därför är det av högsta vikt att ha en djup förståelse för den person som designern kommunicerar med."
 date: 2020-11-06
+categories: ["design-ux-ui"]
 author: "Ola Frick"
 hero: "./article-ux-4757b6.jpg"
 teaser: "./article-ux-4757b6.jpg"
@@ -22,7 +23,7 @@ UX är ett begrepp myntat av författaren & professorn Don Norman. Enligt Norman
 
 > Design is really an act of communication, which means having a deep understanding of the person with whom the designer is communicating.
 >
-> — Don Norman
+> Don Norman
 
 ## Hur ser UX-processen ut för Odd Hill?
 

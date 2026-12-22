@@ -3,6 +3,7 @@ title: "Användartester - och varför Google Analytics inte talar hela sanningen
 description: "Användartester är något som sällan görs. Men varför är det så egentligen? Och varför borde man arbeta mer med att testa av sina produkter eller tjänster direkt mot användarna? Att genomföra tester behöver faktiskt inte vara speciellt svårt och ni har massor att vinna på att göra det."
 excerpt: "Varför borde man arbeta mer med att testa av sina produkter eller tjänster direkt mot användarna?"
 date: 2020-03-18
+categories: ["design-ux-ui"]
 hero: "./article-usertest-86dc0f.png"
 teaser: "./article-usertest-86dc0f.png"
 ---
@@ -23,9 +24,9 @@ För enkelhetens skull ska vi använda oss av ett fiktivt företag som livnär s
 -   Vilka webbläsare fungerar bra och dåligt?
 -   Med mera…
 
-Men om vi väljer att titta på de två första punkterna, “hur många slutför registreringen” och “hur lång tid tar registreringen”. Vad är det vi inte får reda på här? Vi kan se att vi har en fantastisk konverteringsgrad på 80% som väljer att slutföra registreringen. Vi har alltså tappat 20% på vägen. Hade man tappat alla 20 i ett steg hade man troligtvis tittat närmare på vad som inte fungerar just där. Men de 20% kan också vara fördelade jämnt över de olika stegen i registreringen. Säg att man tappar 5% i varje steg. De flesta lägger inte ner någon energi på att optimera ett steg med få % i tapp. Men ett totalt tapp på 20% är en ganska stor andel av omsättningen. Tänk om man kunde få veta mer om varför de användarna valde att inte registrera sig?
+Men om vi väljer att titta på de två första punkterna, ”hur många slutför registreringen” och ”hur lång tid tar registreringen”. Vad är det vi inte får reda på här? Vi kan se att vi har en fantastisk konverteringsgrad på 80% som väljer att slutföra registreringen. Vi har alltså tappat 20% på vägen. Hade man tappat alla 20 i ett steg hade man troligtvis tittat närmare på vad som inte fungerar just där. Men de 20% kan också vara fördelade jämnt över de olika stegen i registreringen. Säg att man tappar 5% i varje steg. De flesta lägger inte ner någon energi på att optimera ett steg med få % i tapp. Men ett totalt tapp på 20% är en ganska stor andel av omsättningen. Tänk om man kunde få veta mer om varför de användarna valde att inte registrera sig?
 
-I nästa punkt “hur lång tid tar registreringen” kan vi med vårt fiktiva företag säga att en registrering i normala fall borde ta 2 min att genomföra. Det förrädiska i att mäta alla över en kam som du gör i Google analytics är att om du slår ihop alla de som kunde fylla i registreringen utan problem med de som hade problem och tog längre tid på sig blir medelvärdet av registreringstiden förmodligen fortfarande ganska låg. Du kanske helt enkelt inte reagerar på att medeltiden visar 3 min, det är ju fortfarande ungefär så lång tid som det tar att fylla i formuläret? Men det du inte kan se är att 8 stycken fyllde i formuläret på 2 minuter medan det för två av användarna tog 10 minuter att göra det. 20% av dina registrerande besökare upplever alltså stora problem med registreringen, något som säkert är både irriterande för dem och skapar badwill för er. Eller i värsta fall kanske slutar med att de inte registrerar sig alls.
+I nästa punkt ”hur lång tid tar registreringen” kan vi med vårt fiktiva företag säga att en registrering i normala fall borde ta 2 min att genomföra. Det förrädiska i att mäta alla över en kam som du gör i Google analytics är att om du slår ihop alla de som kunde fylla i registreringen utan problem med de som hade problem och tog längre tid på sig blir medelvärdet av registreringstiden förmodligen fortfarande ganska låg. Du kanske helt enkelt inte reagerar på att medeltiden visar 3 min, det är ju fortfarande ungefär så lång tid som det tar att fylla i formuläret? Men det du inte kan se är att 8 stycken fyllde i formuläret på 2 minuter medan det för två av användarna tog 10 minuter att göra det. 20% av dina registrerande besökare upplever alltså stora problem med registreringen, något som säkert är både irriterande för dem och skapar badwill för er. Eller i värsta fall kanske slutar med att de inte registrerar sig alls.
 
 Tänk om det fanns ett enkelt sätt att fånga upp problem hos era användare som ni kan agera på och därmed både öka användarvänlighet och skapa positiva känslor förknippat med ert varumärke? Det är här användartester kommer in i bilden.
 
@@ -39,10 +40,10 @@ Det alternativ som ger absolut mest är att genomföra individuella användartes
 
 För bäst resultat bör ni sätta ihop ett testprotokoll. I detta ska ni bygga det ni vill testa steg för steg som ett manus eller instruktion som ni själva har som stöd när användaren testar. Om vi tar exemplet med formuläret igen så skulle början på ett sådant manus kunna se ut så här:
 
-1.  Be användaren att klicka på “registrera dig”
-2.  Be användaren att fylla i sina uppgifter
-3.  Be användaren att gå till nästa steg
-4.  Och så vidare...
+1. Be användaren att klicka på ”registrera dig”
+2. Be användaren att fylla i sina uppgifter
+3. Be användaren att gå till nästa steg
+4. Och så vidare...
 
 När ni har planerat era tester är det dags att hitta lämpliga användare till testerna. Vem som är bäst lämpad att använda i sådana här tester beror lite på er verksamhet. Ni bör sikta på att genomföra användartesterna med i alla fall fem personer. Det allra bästa är så klart om ni har möjlighet att välja ut era testpersoner från er kundstock. Få gärna en bredd på era användare så att ni ber både vana och ovana besökare om det är en produkt/tjänst som är tänkt att gå publikt. Är det en produkt/tjänst som ska användas av era mest lojala kunder kanske det sannolikt är bättre att använda personer som redan använder era tjänster frekvent.
 

@@ -1,19 +1,10 @@
 ---
-import { getCollection } from 'astro:content';
-import Layout from '../../layouts/Layout.astro';
-import ArticleCard from '../../components/ArticleCard.astro';
-
-const articles = (await getCollection('artiklar')).sort((a, b) => +b.data.date - +a.data.date);
-const intro = 'Här delar vi tankar, insikter och erfarenheter från arbetet med design, UX, teknik och digitala projekt.';
+import ArticleList from '../../layouts/ArticleList.astro';
+import { getArticles } from '../../data/content';
 ---
 
-<Layout title="Artiklar | Odd Hill" description={intro} tone="yellow">
-  <div class="px-5 pt-24 pb-16 text-center md:pt-28">
-    <p class="text-lead">Intressant läsning</p>
-    <h1 class="text-[clamp(3rem,6.1vw,5.5rem)] leading-tight font-semibold tracking-tight">Artiklar</h1>
-    <p class="mx-auto mt-4 max-w-[52rem] text-lead text-ink/70">{intro}</p>
-  </div>
-  <ul class="grid gap-x-10 gap-y-16 px-5 md:grid-cols-2 md:px-[7.8vw]">
-    {articles.map((article) => <li><ArticleCard article={article} /></li>)}
-  </ul>
-</Layout>
+<ArticleList
+  title="Artiklar"
+  intro="Här delar vi tankar, insikter och erfarenheter från arbetet med design, UX, teknik och digitala projekt."
+  articles={await getArticles()}
+/>

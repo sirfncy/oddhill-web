@@ -1,8 +1,9 @@
 ---
 title: "Fast pris eller agilt arbetssätt?"
 description: "Fast pris för webbprojektet känns ofta tryggt för kunden initialt. Men det finns ingen garanti för att man kommer att bli nöjd med resultatet. Med ett agilt arbetssätt jobbar alla tillsammans, även kunden. Då ligger garantin istället i att slutresultatet kommer att bli bra."
-excerpt: "Fast pris känns tryggt men det finns ingen garanti för att man blir nöjd. Med en “agil budget” ligger garantin istället i att slutresultatet kommer att bli bra."
+excerpt: "Fast pris känns tryggt men det finns ingen garanti för att man blir nöjd. Med en ”agil budget” ligger garantin istället i att slutresultatet kommer att bli bra."
 date: 2022-05-10
+categories: ["ovrigt","projektledning-strategi"]
 author: "Anders Widell"
 hero: "./agil-a1fcaf.jpg"
 teaser: "./agil-a1fcaf.jpg"
@@ -26,7 +27,7 @@ Det ligger i beställarens intresse att fastprisestkmat också bygger på timmar
 
 ## Agilt arbetssätt skall inte likställas med löpande timräkning
 
-Det kan kännas skrämmande att gå in i ett projekt där inte allt på på förhand är tydligt specificerat. Det kan lätt upplevas som att gå på löpande timräkning och man oroar sig för att timmarna ska skena iväg. Men poängen med det agila arbetssättet är att man säkerställer att timmarna används på ett optimalt sätt. Både leverantören och beställaren är med och prioriterar vad som ska göras så att mesta möjliga värde och bästa möjliga resultat uppnås.
+Det kan kännas skrämmande att gå in i ett projekt där inte allt på förhand är tydligt specificerat. Det kan lätt upplevas som att gå på löpande timräkning och man oroar sig för att timmarna ska skena iväg. Men poängen med det agila arbetssättet är att man säkerställer att timmarna används på ett optimalt sätt. Både leverantören och beställaren är med och prioriterar vad som ska göras så att mesta möjliga värde och bästa möjliga resultat uppnås.
 
 ## Agil approach kräver agilt mindset
 

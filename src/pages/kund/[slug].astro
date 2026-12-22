@@ -1,0 +1,37 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import CaseRow from '../../components/CaseRow.astro';
+import Contact from '../../components/Contact.astro';
+import PageHero from '../../components/PageHero.astro';
+import { getCases, getClients } from '../../data/content';
+
+export async function getStaticPaths() {
+  const cases = await getCases();
+  return (await getClients()).map((client) => ({
+    params: { slug: client.id },
+    props: { client, cases: cases.filter(({ data }) => data.client.id === client.id) },
+  }));
+}
+
+const { client, cases } = Astro.props;
+const { name, description, industry, since } = client.data;
+const facts = [['Bransch', industry], ['Samarbete sedan', since]].filter(([, value]) => value);
+---
+
+<Layout title={`${name} | Odd Hill`} description={description ?? `Case och uppdrag som Odd Hill har gjort tillsammans med ${name}.`}>
+  <PageHero title={name} lede={description} crumbs={[{ label: 'Hem', href: '/' }, { label: 'Kunder', href: '/kunder' }, { label: name }]}>
+    {
+      facts.length > 0 && (
+        <dl class="mt-part flex flex-wrap gap-x-part gap-y-6">
+          {facts.map(([label, value]) => <div><dt class="caption">{label}</dt><dd class="mt-2 text-2xl font-medium">{value}</dd></div>)}
+        </dl>
+      )
+    }
+  </PageHero>
+  <section class="px-gutter pt-section">
+    <h2 class="caption">Vad vi gjort tillsammans</h2>
+    {cases.map((entry) => <CaseRow entry={entry} year hideClient />)}
+    {!cases.length && <p class="mt-6 text-body">Tyvärr finns det inget case ännu för denna kund.</p>}
+  </section>
+  <Contact />
+</Layout>

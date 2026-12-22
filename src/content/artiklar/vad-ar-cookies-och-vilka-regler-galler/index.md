@@ -3,6 +3,7 @@ title: "Vad är cookies och vilka regler gäller?"
 description: "Det kan upplevas som ett intrång när webbplatser begär att få spara kakor på din dator. Men sanningen är att du behöver dem för att kunna använda webben på ett vettigt sätt. Men vad är en cookie egentligen, vilka typer finns det och framför allt, vilka regler är det som gäller? Här reder vi reder ut begreppen åt dig."
 excerpt: "Kakor på Internet kan upplevas som ett intrång. Men sanningen är att du behöver dem för att kunna använda webben på ett vettigt sätt."
 date: 2021-01-22
+categories: ["ovrigt","teknologi"]
 hero: "./old-article-08-87d783.jpg"
 teaser: "./old-article-08-87d783.jpg"
 ---
@@ -11,9 +12,9 @@ Som du säkert redan vet så är en cookie en textfil som webbplatsen sparar på
   
 Enkelt uttryckt så används kakor på internet till tre saker:
 
-1.  Hantera ett pågående besök (session management) så att webbplatsen kan identifiera dig som besökare och de val du gör under, till exempel språkval.
-2.  Analysera dig som användare (tracking) utifrån ditt beteende och vilken teknik du använder (enhet, browser, operativsystem och så vidare).
-3.  Spåra och analysera dig som användare för att kunna marknadsföra och föreslå relevanta produkter, erbjudanden eller budskap.
+1. Hantera ett pågående besök (session management) så att webbplatsen kan identifiera dig som besökare och de val du gör under, till exempel språkval.
+2. Analysera dig som användare (tracking) utifrån ditt beteende och vilken teknik du använder (enhet, browser, operativsystem och så vidare).
+3. Spåra och analysera dig som användare för att kunna marknadsföra och föreslå relevanta produkter, erbjudanden eller budskap.
 
 ## Huvudtyperna av cookies
 
@@ -28,7 +29,7 @@ Enkelt uttryckt så används kakor på internet till tre saker:
 
 ## Är cookies farliga?
 
-En cookie i sig är inte farlig. De kan inte skada din dator eller mobil. Men kakor kan användas i syften som kan upplevas kränkande för ens integritet. I de fallen handlar det ofta om om tredjepartskakor. Till skillnad från förstaparts-kakor som enbart hanterar information om dig i relation till den webbplats du besöker, skickar tredjeparts-kakorna information vidare till en annan webbplats.  
+En cookie i sig är inte farlig. De kan inte skada din dator eller mobil. Men kakor kan användas i syften som kan upplevas kränkande för ens integritet. I de fallen handlar det ofta om tredjepartskakor. Till skillnad från förstaparts-kakor som enbart hanterar information om dig i relation till den webbplats du besöker, skickar tredjeparts-kakorna information vidare till en annan webbplats.  
   
 Det som gör detta känsligt sett ur ett integritetsperspektiv är att det möjliggör för tredje part att kartlägga användarnas surfvanor. Med den här informationen kan annonsering och information skräddarsys. Hur problematiskt det här är beror på användaren och hur seriös den tredje parten är. Att se relevanta annonser och information skulle kunna upplevas som positivt, men att bli vilseledd och manipulerad, förmodligen inte.  
   
@@ -53,7 +54,7 @@ Inom EU regleras kakor även i [dataskyddsförordningen](https://www.imy.se/laga
 
 ## Cookielösningar för Drupal och Wordpress
 
-Beroende på CMS (publiceringsverktyg), finns det som regel moduler eller plugins för hanteringen av cookies så att användarna kan ge sitt medgivande och göra inställningar. På Odd Hill brukar vi använda oss av modulerna [EU Cookie Compliance](https://www.drupal.org/project/eu_cookie_compliance) för våra Drupal-sidor och Complianz GDPR/CCPA för Wordpress. Bägge är bra lösningar som har alla alla relevanta basfunktioner och har bra anpassningsmöjligheter.
+Beroende på CMS (publiceringsverktyg), finns det som regel moduler eller plugins för hanteringen av cookies så att användarna kan ge sitt medgivande och göra inställningar. På Odd Hill brukar vi använda oss av modulerna [EU Cookie Compliance](https://www.drupal.org/project/eu_cookie_compliance) för våra Drupal-sidor och Complianz GDPR/CCPA för Wordpress. Bägge är bra lösningar som har alla relevanta basfunktioner och har bra anpassningsmöjligheter.
 
 ## Behöver du hjälp med cookies på din webbplats?
 

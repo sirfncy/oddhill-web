@@ -3,6 +3,7 @@ title: "7 sätt AI kan användas för att öka den digitala tillgängligheten"
 description: "AI har fått stort genomslag, framför allt inom innehållsproduktion, för att högre kostnadseffektivitet. Men artificiell intelligens kan även användas för att öka den digitala tillgängligheten. Och hjälpen är välkommen."
 excerpt: "AI har fått stort genomslag inom innehållsproduktion. Men artificiell intelligens kan även användas för att öka den digitala tillgängligheten. Och hjälpen är välkommen."
 date: 2023-10-24
+categories: ["design-ux-ui","teknologi","tillganglighet"]
 author: "Anders Widell"
 hero: "./artikel-ai-och-tillganglighet-badb8b.jpg"
 teaser: "./artikel-ai-och-tillganglighet-small-da5746.jpg"
@@ -10,7 +11,7 @@ teaser: "./artikel-ai-och-tillganglighet-small-da5746.jpg"
 
 Det finns många olika funktionsnedsättningar. Nedsatt syn, motorik och kognitiv förmåga, för att nämna några. De har alla sina egna utmaningar för individen ifråga. Det gör att det här med digital tillgänglighet är ett väldigt komplext område som måste angripas på flera plan.
 
-Att jobba metodiskt med digital tillgänglighetsanpassning kräver mycket tid och resurser. AI kan processa stora mängder data på kort tid med hög precision. Det finns flera områden där detta skulle vara till stor hjälp. De som jobbar med tillgänglighet skulle slippa många tidskrävande sysslor som kräver stor nogrannhet. På så sätt skulle de kunna fokusera på sådant som kräver en människa.
+Att jobba metodiskt med digital tillgänglighetsanpassning kräver mycket tid och resurser. AI kan processa stora mängder data på kort tid med hög precision. Det finns flera områden där detta skulle vara till stor hjälp. De som jobbar med tillgänglighet skulle slippa många tidskrävande sysslor som kräver stor nogrannhet. På så sätt skulle de kunna fokusera på sådant som kräver en människa.
 
 > Det finns saker som AI inte klarar. De kan till exempel göra inte bedömningar där det krävs personlig erfarenhet och känslor. Inte heller kan de fullt ut förstå hur funktionsnedsatta användare upplever det.
 

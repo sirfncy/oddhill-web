@@ -1,0 +1,61 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import CaseTile from '../../components/CaseTile.astro';
+import Contact from '../../components/Contact.astro';
+import Intro from '../../components/Intro.astro';
+import Quote from '../../components/Quote.astro';
+import brs from '../../assets/cases/business-region-skane.webp';
+import dansteater from '../../assets/cases/skanes-dansteater.webp';
+import forskoleforum from '../../assets/cases/forskoleforum.webp';
+import lsb from '../../assets/cases/lan-och-spar-bank-kort.webp';
+import lsbQuote from '../../assets/cases/lan-och-spar-bank-citat-gul.avif';
+import nordiskt from '../../assets/cases/nordiskt-samarbete.webp';
+import paxly from '../../assets/cases/paxly-kassa.webp';
+import stadsteater from '../../assets/cases/malmo-stadsteater.webp';
+import visitSkane from '../../assets/cases/visit-skane.webp';
+
+const columns = [
+  [
+    { title: 'Förskoleforum', tag: 'Utbildning', href: '/old-cases/forskoleforum-vidareutveckling-med-malgrupp-i-fokus', image: forskoleforum },
+    { title: 'Nordiskt Samarbete', tag: 'Hållbarhet', href: '/old-cases/nordiskt-samarbete', image: nordiskt },
+    { title: 'Malmö Stadsteater', tag: 'Kultur', href: '/old-cases/konsten-att-forsta-publiken', image: stadsteater },
+    { title: 'Business Region Skåne', tag: 'Turism', href: '/old-cases/business-region-skane-tillganglighetsanpassad-webbplats', image: brs },
+  ],
+  [
+    { title: 'Visit Skåne', tag: 'Turism', href: '/old-cases/visit-skane-prisvinnande-med-atmosfar-och-kansla', image: visitSkane },
+    { title: 'Skånes Dansteater', tag: 'Kultur', href: '/kund/skanes-dansteater', image: dansteater },
+    { title: 'Lån & Spar Bank', tag: 'Finans', href: '/kund/lan-och-spar-bank', image: lsb },
+    { title: 'Paxly', tag: 'Bokning', href: '/kund/paxly', image: paxly },
+  ],
+];
+---
+
+<Layout
+  title="Case studies | Odd Hill"
+  description="Utforska webbplatser och digitala lösningar vi har format, utvecklat och förbättrat tillsammans med våra kunder, från utbildning till kultur och turism."
+  tone="yellow"
+  shape
+>
+  <Intro eyebrow="Detta har vi gjort" title="Case Studies">
+    <p>Här är ett urval av webbplatser och digitala lösningar vi har varit med och format, utvecklat och förbättrat tillsammans med våra kunder.</p>
+  </Intro>
+
+  <section class="grid gap-4 px-gutter pt-part md:grid-cols-2">
+    {
+      columns.map((column, i) => (
+        <ul class:list={['grid content-start gap-4', i === 1 && 'md:drift md:pt-section']}>
+          {column.map((tile) => <li class="reveal"><CaseTile {...tile} heading="h2" /></li>)}
+        </ul>
+      ))
+    }
+  </section>
+
+  <Quote
+    text="Medarbetarna på Odd Hill upplevs idag mer som kollegor än som en extern leverantör. Det händer att Odd Hill identifierat behov och lösningar innan vi själva har formulerat dem"
+    source="Sofia Lamberg Skenhall, Affärsutvecklare, Lån & Spar Bank"
+    image={lsbQuote}
+    alt="Lån & Spar Banks webbplats på en laptop"
+  />
+
+  <Contact tone="yellow" />
+</Layout>

@@ -4,6 +4,7 @@ import { satteri } from '@astrojs/markdown-satteri';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { localContact } from './scripts/kontakt-lokalt.mjs';
 
 // Sätts bara när sajten byggs till en undermapp, som förhandsvisningen på GitHub Pages.
 const base = process.env.BASE_PATH?.replace(/\/$/, '') || undefined;
@@ -16,7 +17,7 @@ const prefixLinks = {
   name: 'prefix-links',
   hooks: {
     'astro:build:done': async ({ dir }) => {
-      const link = new RegExp(`(<a [^>]*?href="|<link [^>]*?href="|<meta http-equiv="refresh"[^>]*?url=)(?=/(?!/))(?!${base}(?:/|"))`, 'g');
+      const link = new RegExp(`(<a [^>]*?href="|<link [^>]*?href="|<video [^>]*?src="|<meta http-equiv="refresh"[^>]*?url=)(?=/(?!/))(?!${base}(?:/|"))`, 'g');
       for (const file of await readdir(dir, { recursive: true })) {
         if (!file.endsWith('.html')) continue;
         const html = await readFile(new URL(file, dir), 'utf8');
@@ -46,6 +47,10 @@ export default defineConfig({
       fallbacks: ['sans-serif'],
     },
   ],
-  integrations: base ? [prefixLinks] : [sitemap()],
+  integrations: [
+    localContact,
+    // Sidor med noindex ska inte stå i sajtkartan.
+    base ? prefixLinks : sitemap({ filter: (page) => !/\/(kompetens(er|\/.+)|page-coming)$/.test(page) }),
+  ],
   vite: { plugins: [tailwindcss()] },
 });

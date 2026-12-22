@@ -3,6 +3,7 @@ title: "Så blir du en bättre beställare av webblösningar"
 description: "Det är allmänt känt att en hög andel IT-projekt fallerar. Kanske har man insett att man behöver en ny webblösning och har storslagna idéer om hur denna ska lösa verksamhetens problem och i slutändan leda till effektivare arbetsprocesser, en högre försäljning eller mer leads. Man investerar en ganska stor summa pengar och när den nya webbplatsen lanseras lutar man sig tillbaka och väntar på att få skörda frukten. Men resultatet lyser med sin frånvaro. Många IT-projekt fallerar inte på grund av leverantören utan på grund av bristande beställarkompetens. Hur kan du bli en bättre beställare?"
 excerpt: "En hög andel av alla digitala projekt fallerar. Hur kan du bli en bättre beställare?"
 date: 2020-02-21
+categories: ["projektledning-strategi"]
 hero: "./old-article-15-36823e.jpg"
 teaser: "./old-article-15-36823e.jpg"
 ---
@@ -14,7 +15,7 @@ teaser: "./old-article-15-36823e.jpg"
 För att kunna driva alla former av projekt framgångsrikt krävs det en förankring hos ledningen. Då kan ett business case vara till god hjälp. Ett business case tar bland annat upp:
 
 -   Vilket **syfte** har projektet? Man vet ofta var någonstans i organisationen eller affärsmodellen som det skaver men det är viktigt att förstå vilka problem som leder till skavet. Det är också viktigt att man löser rätt problem, gå till källan
--   Vilka är **målen** med det nya projektet, på kort och på lång sikt? Alla mål ska vara SMARTa mål, dvs specifika (specific) , mätbara (measurable), uppnåbara (achievable), relevanta (relevant) och tidsbestämda (time-bound).
+-   Vilka är **målen** med det nya projektet, på kort och på lång sikt? Alla mål ska vara SMARTa mål, dvs specifika (specific), mätbara (measurable), uppnåbara (achievable), relevanta (relevant) och tidsbestämda (time-bound).
 -   Vad är projektets **affärsnytta**?
 -   Hur kommer projektet leda till en förbättring i slutändan och hur kan projektet få ekonomisk bäring?
 

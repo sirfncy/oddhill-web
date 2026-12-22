@@ -3,6 +3,7 @@ title: "Så skriver du ett business case"
 description: "Ett business case är en skriftlig och oftast muntlig argumentation för varför ett projekt eller en investering bör genomföras. Underlaget skall ligga till grund för att ledning eller styrelse ska kunna fatta ett beslut om investeringen. Ett business case ska ha ett enkelt och affärsmässigt språk då beslutsfattare sällan har detaljkunskap i ämnet. Därför är det viktigt att tydligt lyfta fram affärsnyttan med den satsning du söker. Målet för dig som skriver business caset är att tydligt förklara värdet av den investering du ber om."
 excerpt: "Med ett business case lägger du grunden för din kommande digitala lösning."
 date: 2020-02-26
+categories: ["projektledning-strategi"]
 hero: "./article-businesscase-4693b0.jpg"
 teaser: "./article-businesscase-4693b0.jpg"
 ---
@@ -31,7 +32,7 @@ De flesta investeringar för med sig andra positiva effekter än bara direkta in
 
 När du listat alla intäkter är det dags att titta på vilka kostnader som ditt business case kommer att generera. Börja med att lista de direkta kostnaderna tex inköp eller konsulttid. Därefter kan du titta på vilken tid som kommer att krävas av din organisation för att genomföra investeringen. Tid som läggs på ditt case är ju förlorad tid som kunde lagts på annat så denna förlust måste räknas in som en kostnad i ditt case. Slutligen tittar du på med eventuella andra indirekta kostnader som ditt business case bör lyfta.
 
-Det är viktigt att du också redovisar hur du tänkt när du har räknat i din kalkyl. Om du tex kommer att öka din varumärkeskännedom räcker det inte med att sätta en siffra bredvid denna post. Du måste redovisa hur du tänkt till exempel “Vi vet att x% av de som känner till oss köper våra tjänster/produkter. Därför leder en ökning på x% i varumärkeskännedom till en ökning på x kronor därför att varje kund i snitt köper för x kronor av oss per år.”
+Det är viktigt att du också redovisar hur du tänkt när du har räknat i din kalkyl. Om du tex kommer att öka din varumärkeskännedom räcker det inte med att sätta en siffra bredvid denna post. Du måste redovisa hur du tänkt till exempel ”Vi vet att x% av de som känner till oss köper våra tjänster/produkter. Därför leder en ökning på x% i varumärkeskännedom till en ökning på x kronor därför att varje kund i snitt köper för x kronor av oss per år.”
 
 Du vill självklart bygga ett väldigt starkt business case så att chansen för att du ska få ett positivt besked ökar. Men var realistisk och trovärdig i dina uträkningar. Ingen tjänar på att business caset byggs på en lyckokalkyl.
 
@@ -39,9 +40,9 @@ Du vill självklart bygga ett väldigt starkt business case så att chansen för
 
 ### Mätbarhet
 
-Du behöver beskriva hur du tänker att effekterna av ditt business case ska kunna mätas. Du vill därför att dina mål är SMARTa, dvs specifika, mätbara, uppnåbara, relevanta och tidsbundna. Ett SMART mål kan till exempel vara “Vi ska öka försäljningen av produkter inom produktsegment X med 10% senast den 1 mars 2022.” När du har dina mål på plats är det enklare att veta hur du ska kunna mäta dem.
+Du behöver beskriva hur du tänker att effekterna av ditt business case ska kunna mätas. Du vill därför att dina mål är SMARTa, dvs specifika, mätbara, uppnåbara, relevanta och tidsbundna. Ett SMART mål kan till exempel vara ”Vi ska öka försäljningen av produkter inom produktsegment X med 10% senast den 1 mars 2022.” När du har dina mål på plats är det enklare att veta hur du ska kunna mäta dem.
 
-Du måste veta ditt utgångsläge för att veta om du uppnått era mål. Kanske är målet “Vi ska öka vår kundnöjdhet med 20% senast 1 mars 2022.” För att kunna mäta detta måste du veta vilken kundnöjdhet ni har nu. Om ni saknar detta kan ni förslagsvis skicka ut en enkätfråga för att mäta NKI (nöjd-kund-index). Då får era kunder svara på en enkel fråga om hur stor sannolikhet det är att de rekommenderar er till andra. När ni genomfört initiativet från business caset och det är dags att mäta utfallet kan samma enkätfråga skickas igen. Tänk på att för att resultatet ska vara så tillförlitligt som möjligt bör frågan utformas exakt likadant vid varje tillfälle och innehålla samma graderingsskala till exempel 1-5 där 1 är högst osannolikt och 5 är mycket sannolikt.
+Du måste veta ditt utgångsläge för att veta om du uppnått era mål. Kanske är målet ”Vi ska öka vår kundnöjdhet med 20% senast 1 mars 2022.” För att kunna mäta detta måste du veta vilken kundnöjdhet ni har nu. Om ni saknar detta kan ni förslagsvis skicka ut en enkätfråga för att mäta NKI (nöjd-kund-index). Då får era kunder svara på en enkel fråga om hur stor sannolikhet det är att de rekommenderar er till andra. När ni genomfört initiativet från business caset och det är dags att mäta utfallet kan samma enkätfråga skickas igen. Tänk på att för att resultatet ska vara så tillförlitligt som möjligt bör frågan utformas exakt likadant vid varje tillfälle och innehålla samma graderingsskala till exempel 1-5 där 1 är högst osannolikt och 5 är mycket sannolikt.
 
 ### Riskanalys
 

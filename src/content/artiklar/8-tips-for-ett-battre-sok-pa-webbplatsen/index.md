@@ -1,8 +1,9 @@
 ---
 title: "8 tips för ett bättre sök på webbplatsen"
-description: "Undersökningar visar att många besökare använder sökfunktionen på en webbplats för att navigera på den. De är också 2-3 gånger mer benägna att konvertera. Och 15% går direkt till sökrutan när de kommer till en hemsida. I förhållande till vad det ger, är sajtsöket en tämligen enkel “UX-frukt” att plocka. Det kan dessutom ge värdefulla insikter om vad användarna söker på webbplatsen."
-excerpt: "I förhållande till vad det ger, är sajtsöket en tämligen enkel “UX-frukt” att plocka. Det kan dessutom ge värdefulla insikter om vad användarna söker på webbplatsen."
+description: "Undersökningar visar att många besökare använder sökfunktionen på en webbplats för att navigera på den. De är också 2-3 gånger mer benägna att konvertera. Och 15% går direkt till sökrutan när de kommer till en hemsida. I förhållande till vad det ger, är sajtsöket en tämligen enkel ”UX-frukt” att plocka. Det kan dessutom ge värdefulla insikter om vad användarna söker på webbplatsen."
+excerpt: "I förhållande till vad det ger, är sajtsöket en tämligen enkel ”UX-frukt” att plocka. Det kan dessutom ge värdefulla insikter om vad användarna söker på webbplatsen."
 date: 2023-05-23
+categories: ["design-ux-ui"]
 author: "Anders Widell"
 hero: "./sok-1-8fda9c.jpg"
 teaser: "./sok-1-preview-9e576f.jpg"
@@ -14,7 +15,7 @@ Vi har samlat det vi tycker är de 8 viktigaste sakerna att ha koll på om man v
 
 ## 1\. Gör sökrutan användarvänlig
 
-För många användare är sökrutan som en “entrédörr” in till allt vad webbplatsen har att erbjuda. Den bör utformas därefter.
+För många användare är sökrutan som en ”entrédörr” in till allt vad webbplatsen har att erbjuda. Den bör utformas därefter.
 
 -   Placera sökrutan så att den är tydlig och lätt att hitta.
 -   Låt den konsekvent ligga på samma plats överallt på sajten
@@ -25,7 +26,7 @@ För många användare är sökrutan som en “entrédörr” in till allt vad w
 
 När användarna interagerar med sajtsöket genererar de värdefull data som du kan använda för att förbättra konvertering och användarupplevelse. E-handelsplatser kan identifiera de mest populära produkterna och se nya trender som uppstår i sökningen och sedan konfigurera sökfunktionen därefter.
 
-Insikterna kan också hjälpa e-handelsplatser framhäva populära produkter och göra dem enklare att hitta, eller tipsa om andra intressanta produkter, tillbehör eller erbjudanden. Innehållstunga webbplatser kan identifiera och täppa till “innehållsluckor”.
+Insikterna kan också hjälpa e-handelsplatser framhäva populära produkter och göra dem enklare att hitta, eller tipsa om andra intressanta produkter, tillbehör eller erbjudanden. Innehållstunga webbplatser kan identifiera och täppa till ”innehållsluckor”.
 
 ## 3\. Gör innehållet sökvänligt
 
@@ -33,7 +34,7 @@ En sökfunktion är bara så bra som det innehåll den söker igenom. Se till at
 
 <figure>
 
-![](./sok-2-0-89c44d.jpg)
+![Sökfältet på forskoleforum.se med ”Lek och” ifyllt och en lista med förslag under](./sok-2-0-89c44d.jpg)
 
 <figcaption>Här är ett exempel på en lösning Odd Hill tagit fram åt forskoleforum.se, som effektivt hjälper användarna att snabbt hitta precis det de söker.</figcaption>
 
@@ -77,6 +78,6 @@ Behöver du hjälp att ta fram en grym sökfunktion på din webbplats? Eller fö
 
 ## Sammanfattning
 
-Många användare använder gärna sajtsöket att navigera.  Ofta går de direkt till sökrutan när de kommer till webbplatsen. Dessutom är det mycket mer benägna att konvertera. Ett sajtsök är en förhållandevis lågt hängande frukt att plocka för de som vill förbättra UX och konvertering på sin webbplats.
+Många användare använder gärna sajtsöket att navigera. Ofta går de direkt till sökrutan när de kommer till webbplatsen. Dessutom är det mycket mer benägna att konvertera. Ett sajtsök är en förhållandevis lågt hängande frukt att plocka för de som vill förbättra UX och konvertering på sin webbplats.
 
 </aside>

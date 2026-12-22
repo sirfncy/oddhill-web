@@ -1,0 +1,53 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Collage from '../components/Collage.astro';
+import Intro from '../components/Intro.astro';
+import TeamGrid from '../components/TeamGrid.astro';
+import collage from '../assets/kontor/kollage-2.webp';
+
+const wishes = [
+  'Är med och formar både tekniken och hur vi jobbar – din röst räknas.',
+  'Studerar till front-end, back-end eller fullstack-utvecklare',
+  'Är nyfiken, noggrann och gillar att arbeta i team',
+  'Vill förstå hur det är att jobba i ett tvärfunktionellt projekt med riktiga krav och tydliga deadlines',
+];
+---
+
+<Layout
+  title="LIA-praktik i webbutveckling | Odd Hill"
+  description="Gör din LIA hos Odd Hill i Malmö. Bygg något som faktiskt ska lanseras, tillsammans med utvecklare, designers och projektledare."
+  tone="green"
+  shape
+>
+  <Intro eyebrow="LIA-praktik" title="LIA på Odd Hill">
+    <p slot="before" class="mx-auto mb-part w-fit rounded-3xl bg-green p-6 text-body">
+      Just nu tar vi inte emot fler ansökningar för LIA. Vi har fyllt våra platser för hösten -26 och våren -27.
+    </p>
+    <p>
+      Letar du efter en LIA-plats där du får bygga något som faktiskt ska lanseras? Där du får jobba i ett riktigt team – med riktiga deadlines och riktiga kunder?
+    </p>
+  </Intro>
+
+  <section class="px-gutter pt-section">
+    <div class="prose">
+      <p>
+        Vi på Odd Hill söker LIA-praktikanter i webbutveckling till höstterminen. Du får arbeta tillsammans med våra erfarna utvecklare, designers och projektledare och får stöd längs vägen av teamet.
+      </p>
+      <p>
+        Under höstens praktik kommer du, tillsammans med andra praktikanter och vårt team, få ta dig an ett konkret projekt: att bygga en ny webbplats åt en ideell organisation eller ett lokalt initiativ. Det är på riktigt, det är på väg mot lansering – och det är ett perfekt sätt att förstå hur webbutveckling fungerar utanför skolbänken.
+      </p>
+    </div>
+  </section>
+
+  <Collage
+    image={collage}
+    alt="Tre bilder från kontoret: kollegor i samtal bland växter, en laptop med Odd Hills logotyp på skärmen och en kollega som arbetar koncentrerat."
+  >
+    <h2 class="text-large font-light">Vi ser gärna att du:</h2>
+    <ul class="mt-6 space-y-6 border-l-3 border-green pl-6 text-lead font-normal">
+      {wishes.map((wish) => <li>{wish}</li>)}
+    </ul>
+  </Collage>
+
+  <TeamGrid title="Ett kollektiv med kraft" />
+</Layout>

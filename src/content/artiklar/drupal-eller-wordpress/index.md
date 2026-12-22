@@ -3,6 +3,7 @@ title: "Drupal eller wordpress?"
 description: "På Odd Hill gillar vi Drupal, det är ingen hemlighet. Men vi ser alltid till vad som är bäst för våra kunder. Så det här är inte artikel där vi försöker övertyga dig om att Drupal är bästa valet. Både Drupal och Wordpress är utomordentliga publiceringsverktyg (CMS). Vilket av dem som lämpar sig bäst för just ert företag beror på hur era behov ser ut."
 excerpt: "Båda är utomordentliga CMS. Vilket man ska man välja beror på hur behoven och förutsättningarna ser ut."
 date: 2022-02-24
+categories: ["ovrigt","teknologi"]
 author: "Anders Widell"
 hero: "./article-wsvsdrup-3edc7f.png"
 teaser: "./article-wsvsdrup-3edc7f.png"

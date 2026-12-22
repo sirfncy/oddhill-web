@@ -3,14 +3,16 @@ title: "Del 3 - När praktikanterna tar över"
 description: "I ett pro bono-projekt finns det flera saker som ska landa samtidigt. Kunden ska känna sig trygg. Webben ska bli bra. Scope ska hållas. Tekniken ska fungera. Och mitt i allt det får praktikanter kliva in i något som inte är en skoluppgift, utan ett riktigt projekt med riktiga människor, riktiga behov och en riktig lansering i sikte. Det är där lärandet händer på allvar."
 excerpt: "I del 3 av artikelserien pratar vi med våra praktikanter om hur det känns att vara med och bygga en webbplats som snart ska hjälpa Clownronden att nå fler."
 date: 2026-05-11
+categories: ["ovrigt","teknologi"]
 author: "Therese Vorbau"
 hero: "./image-shapes-full-screen-1x-39e362.webp"
+heroAlt: "Två praktikanter samtalar vid ett skrivbord på Odd Hills kontor"
 teaser: "./teaser-c8f609.webp"
 ---
 
 ## Intervju med Tilde och Patrik om Clownronden-projektet
 
-För Tilde och Patrik blev Clownronden-projektet en chans att gå från teori till vardag. Från uppgift till ansvar. Från “hur gör man?” till “jag testar”. De fick brottas med Drupal, förstå hur ett professionellt projekt hänger ihop och se hur kod, struktur, samarbete och handledning faktiskt fungerar när något ska byggas för att användas.
+För Tilde och Patrik blev Clownronden-projektet en chans att gå från teori till vardag. Från uppgift till ansvar. Från ”hur gör man?” till ”jag testar”. De fick brottas med Drupal, förstå hur ett professionellt projekt hänger ihop och se hur kod, struktur, samarbete och handledning faktiskt fungerar när något ska byggas för att användas.
 
 ### Hur var det att komma in i ett riktigt kundprojekt och få jobba med något som faktiskt skulle lanseras?
 
@@ -26,7 +28,7 @@ För Tilde och Patrik blev Clownronden-projektet en chans att gå från teori ti
 
 <figure>
 
-![](./image-shapes-full-screen-943254.webp)
+![Tre personer vid en bärbar dator, en av dem står lutad över skrivbordet och visar något](./image-shapes-full-screen-943254.webp)
 
 <figcaption>Praktikanterna får hjälp av mentor Sebastian Larsson</figcaption>
 
@@ -40,7 +42,7 @@ För Tilde och Patrik blev Clownronden-projektet en chans att gå från teori ti
 
 **Tilde:** Jag är stolt över att ha lärt mig Drupal, framför allt att jag faktiskt har fått det att funka. Det känns som en stor grej, för det är inget man lär sig i skolan. Det är häftigt att kunna säga att man varit med och byggt en riktig webbplats.
 
-### Fanns det något moment där du tänkte “nu klickar det”?
+### Fanns det något moment där du tänkte ”nu klickar det”?
 
 **Tilde:** Ja, det var nog när jag började förstå hur twig-templaten fungerar. I början gjorde jag en massa små enskilda filer, men sen insåg jag att det gick att styra mycket mer i en större fil. När det väl klickade såg jag hur allt hängde ihop. Det var också kul att gå tillbaka till koden jag skrev i början och se hur mycket bättre jag gör det nu.
 
@@ -52,11 +54,11 @@ För Tilde och Patrik blev Clownronden-projektet en chans att gå från teori ti
 
 **Patrik:** Jag tänker mycket mer strukturerat nu. Det känns mer görbart, som att jag faktiskt kan greppa hela processen. Samtidigt har jag lärt mig mycket om teamwork, hur viktigt det är att saker är organiserade och att alla vet sin roll. Det är mycket mer professionellt jämfört med skolprojekt.
 
-![](./image-shapes-full-screenff-1a1ab7.webp)
+![En person arbetar vid en bärbar dator bland gröna växter på kontoret](./image-shapes-full-screenff-1a1ab7.webp)
 
 > Drupal var helt nytt för oss, så vi fick bara nöta på tills det klickade. Det tog tid, men det var värt det.
 >
-> — Patrik
+> Patrik
 
 ### Om du fick göra ett nytt projekt på samma sätt, vad skulle du vilja testa nästa gång?
 

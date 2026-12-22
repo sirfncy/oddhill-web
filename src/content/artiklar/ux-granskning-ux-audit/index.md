@@ -3,6 +3,7 @@ title: "UX-granskning (UX audit)"
 description: "UX-granskning, eller UX audit som det kallas, är en vital process för företags digitala framgång. Den låter oss identifiera problemområden så att vi effektivt kan hantera dem. Utifrån vår erfarenhet på Odd Hill följer nedan en kort beskrivning av vad en UX-granskning är, vad den bör innehålla och när i tiden den bör genomföras."
 excerpt: "UX-granskning (UX audit) låter oss identifiera problemområden så att vi effektivt kan hantera dem."
 date: 2021-04-15
+categories: ["design-ux-ui"]
 author: "Emil Seres"
 hero: "./article-audit-3c42e7.png"
 teaser: "./article-audit-3c42e7.png"
@@ -114,7 +115,7 @@ Användarinput är det mest användbara vi kan få. Beroende på vår frågestä
 
 > Finns det lågt hängande frukter eller saker du enkelt kan göra själv så tar vi upp dem.
 >
-> — Emil Seres
+> Emil Seres
 
 ## Vad är utkomsten?
 

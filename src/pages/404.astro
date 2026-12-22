@@ -1,12 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import ArrowLink from '../components/ArrowLink.astro';
+import Intro from '../components/Intro.astro';
 ---
 
 <Layout title="Sidan finns inte | Odd Hill" noindex>
-  <section class="grid min-h-[70svh] place-content-center px-5 text-center">
-    <h1 class="text-title font-bold tracking-tight">Sidan finns inte</h1>
-    <p class="mt-4 text-lead">Den kan ha flyttat eller tagits bort.</p>
-    <ArrowLink href="/" class="justify-center">Till startsidan</ArrowLink>
-  </section>
+  <Intro title="Sidan finns inte">
+    <p>Den kan ha flyttat eller tagits bort.</p>
+    <ArrowLink href="/">Till startsidan</ArrowLink>
+  </Intro>
 </Layout>

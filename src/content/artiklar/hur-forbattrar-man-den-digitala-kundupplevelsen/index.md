@@ -3,6 +3,7 @@ title: "Hur förbättrar man den digitala kundupplevelsen?"
 description: "Termen CX (customer experience) står för kundens totala upplevelse av ett varumärke. Och den är i sin tur ett resultat av alla interaktioner med varumärket. Från första kontakt till köp och allt som hänt däremellan. Men hur mäter man en sådan upplevelse och hur jobbar man för att optimera den?"
 excerpt: "Hur mäter man och optimerar man CX – Customer Experience?"
 date: 2023-02-28
+categories: ["insikter","ovrigt","projektledning-strategi"]
 author: "Anders Widell"
 hero: "./article-cx-644c5a.jpeg"
 teaser: "./article-cx-644c5a.jpeg"
@@ -34,16 +35,16 @@ Innan man kan utforma sin CX-strategi behöver man göra en hel del research på
 
 Först behöver man lära känna målgruppen och förstå deras resa från första kontakt till köp. Vad är viktigt för dem och hur tänker de? För att ta reda på det är det naturligtvis bäst att gå till källan direkt – kunderna. Det finns många sätt att göra det på – enkäter, fokusgrupper, social monitoring, recensioner/rating och så vidare.
 
-Ett bra hjälpmedel för att visualisera kunden är så kallade “personas” Man kan se dessa lite som fiktiva porträtt av typiska kundprofiler. De hjälper till att förstå de mjukare aspekterna av hur målgruppen fungerar och tänker. Man bygger sina personas utifrån den kunskap man samlat in om målgruppen.  
+Ett bra hjälpmedel för att visualisera kunden är så kallade ”personas” Man kan se dessa lite som fiktiva porträtt av typiska kundprofiler. De hjälper till att förstå de mjukare aspekterna av hur målgruppen fungerar och tänker. Man bygger sina personas utifrån den kunskap man samlat in om målgruppen.  
 
 ### Kartlägg kundresan
 
 Sedan är det dags att ta på sig kundens kunden skor och lära sig förstå kundresan. Enkelt uttryckt skulle den kartläggningen kunna bestå av fyra steg eller faser:
 
-1.  Identifiera kundernas behov och förväntningar
-2.  Definiera alla faser kunden går igenom under sin resa
-3.  Ordna kontaktpunkterna så att de hamnar på rätt tid och plats i kundresan
-4.  Integrera och synkronisera kontaktpunkterna med varandra så att köpupplevelsen blir smidig för kunden  
+1. Identifiera kundernas behov och förväntningar
+2. Definiera alla faser kunden går igenom under sin resa
+3. Ordna kontaktpunkterna så att de hamnar på rätt tid och plats i kundresan
+4. Integrera och synkronisera kontaktpunkterna med varandra så att köpupplevelsen blir smidig för kunden  
     
 
 ### Olika typer av data som kan samlas in
@@ -53,7 +54,7 @@ CX-data kan delas in i två huvudtyper:
 -   **Kvantitativ data**  
     Kvantitativ data är konkret data som företag enkelt kan samla in. Typiskt handlar det om numerisk data som kan användas i statistisk analys. Det röra sig om antal besök på hemsidan, produktklick, bounce rate, frekvens för övergivna kundvagnar och så vidare.
 -   **Kvalitativ data**  
-    Kvalitativ data är direkt feedback från kunderna om kundupplevelsen totalt sett. Det kan vara information som samlas in via webbenkäter, fokusgrupper, digitala förslagslådor eller feedback från kundsupporten. Upplevelser handlar mycket om subjektiva känslor som är svåra att kvantifiera. Men de är ett viktigt komplement till “hård” kvantitativ data.
+    Kvalitativ data är direkt feedback från kunderna om kundupplevelsen totalt sett. Det kan vara information som samlas in via webbenkäter, fokusgrupper, digitala förslagslådor eller feedback från kundsupporten. Upplevelser handlar mycket om subjektiva känslor som är svåra att kvantifiera. Men de är ett viktigt komplement till ”hård” kvantitativ data.
 
 > Undersökningar visar att 85% av alla företag som jobbar med att förbättra sin CX ökar sina intäkter.
 
@@ -74,7 +75,7 @@ Här några väl beprövade sätt att skapa värde och lyfta kundupplevelsen.
 -   **Skräddarsytt innehåll**  
     Det mest klassiska exemplet på detta är när Amazon kommer med förslag baserat på vad liknande kunder varit intresserade av. Men det hela kan dras längre än så. Har man tillgång till den specifika kundens intressen och historiska betteende på webbplatsen kan innehållet skräddarsys för en ännu personligare upplevelse.
 -   **Påminnelser och statusuppdateringar**  
-    Kunder generellt gillar att bli uppdaterade om vilken status deras köp och transaktion befinner sig i. När kommer varan att levereras? Påminnelser om att att beställa tid för service eller att erbjuda automatisk prenumeration på förbrukningsvaror är olika sätt att hjälpa kunden. Att inte kommunicera är ett utmärkt sätt att förstöra relationen.
+    Kunder generellt gillar att bli uppdaterade om vilken status deras köp och transaktion befinner sig i. När kommer varan att levereras? Påminnelser om att beställa tid för service eller att erbjuda automatisk prenumeration på förbrukningsvaror är olika sätt att hjälpa kunden. Att inte kommunicera är ett utmärkt sätt att förstöra relationen.
 -   **Användarkonton**  
     Idé med ett användarkonto är att en användare ska kunna spara adressuppgifter och liknande på webbplatsen eller e-handelssajten. Fördelen med det är att kunden slipper att mata in dem varje gång vid varje transaktion eller köp. Det öppnar även upp möjligheter för personalisering, köphistorik och andra funktioner som är värdefulla för användaren.
 -   **Användarforum**  

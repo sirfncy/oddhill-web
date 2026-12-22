@@ -3,6 +3,7 @@ title: "Hur skriver man en riskanalys?"
 description: "En riskanalys skrivs för att på ett proaktivt sätt hålla koll på de risker som finns, gradera dem efter hur allvarliga de är samt skaffa en plan för hur man eventuellt kan behöva lösa de problem som uppstår."
 excerpt: "Vikten av att vara observant på de viktigaste riskerna."
 date: 2020-04-29
+categories: ["insikter","projektledning-strategi"]
 hero: "./article-risk-analys-e510b5.jpg"
 teaser: "./article-risk-analys-b51e70.jpg"
 ---

@@ -3,6 +3,7 @@ title: "Vad menas med headless CMS?"
 description: "Termen headless CMS kan kännas som ytterligare ett modeord. Men faktum är att bakom begreppet döljer sig en viktig uppfinning. Den öppnar upp för en flexibilitet och innovation som driver utvecklingen av modern innehållshantering på webben idag."
 excerpt: "Headless CMS öppnar upp för en flexibilitet och innovation som driver utvecklingen av modern innehållshantering på webben idag."
 date: 2023-11-21
+categories: ["teknologi"]
 author: "Anders Widell"
 hero: "./headless-cms-9b1fda.png"
 teaser: "./headless-cms-9b1fda.png"
@@ -10,7 +11,7 @@ teaser: "./headless-cms-9b1fda.png"
 
 CMS står för Content Management System, på svenska publiceringsverktyg eller innehållshanteringssystem. Med ett sådant kan administratörer logga in och hantera, redigera och publicera innehåll på webbplatsen.
 
-Ett CMS består av två delar: ett backend (kroppen) som bara företaget och utvecklarna har tillgång till och en frontend, som besökarna ser (huvudet). Det är i backend som som själva CMS:et sitter och frondend är den faktiska hemsida som besökarna ser och interagerar med.
+Ett CMS består av två delar: ett backend (kroppen) som bara företaget och utvecklarna har tillgång till och en frontend, som besökarna ser (huvudet). Det är i backend som själva CMS:et sitter och frondend är den faktiska hemsida som besökarna ser och interagerar med.
 
 ## Backend – själva CMS:et
 
@@ -50,7 +51,7 @@ Med ett frontend som är skilt åt från backend behövs ett sätt att kommunice
 
 API står för Application Programming Interface och är en generell term för kod som behövs för att olika system ska kunna kommunicera med och förstå varandra. API:et gör det möjligt för systemen att be varandra om saker på ett språk och med kommandon som båda förstår.
 
-## För- och nackdelarna med med respektive lösning
+## För- och nackdelarna med respektive lösning
 
 Valet av lösning beror på vilka behov man har och hur förutsättningarna ser ut. Ett headless CMS erbjuder mer flexibilitet och anpassningsbarhet för publicering av innehåll i flera kanaler, men medför ökad komplexitet. Traditionella CMS är enklare att använda och konfigurera men kan vara mindre flexibla när det gäller teknikval och kanaler.
 

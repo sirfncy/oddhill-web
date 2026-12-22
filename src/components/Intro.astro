@@ -1,0 +1,12 @@
+---
+interface Props { title: string; eyebrow?: string }
+const { title, eyebrow } = Astro.props;
+---
+
+{/* Centrerad sidrubrik. En radbrytning i titeln blir en radbrytning på sidan. */}
+<header class="px-gutter pt-section text-center">
+  <slot name="before" />
+  {eyebrow && <p class="mb-2 text-large">{eyebrow}</p>}
+  <h1 class="mx-auto max-w-5xl text-hero font-semibold tracking-tight text-balance whitespace-pre-line">{title}</h1>
+  <div class="mx-auto mt-4 max-w-3xl text-lead text-pretty md:text-balance"><slot /></div>
+</header>

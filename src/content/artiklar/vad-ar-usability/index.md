@@ -1,8 +1,9 @@
 ---
 title: "Vad är usability?"
-description: "Usability är en term som brukar användas för att bedöma hur lätta produkter är att använda. Den bör översättas till användbarhet, inte “användarvänlighet”, vilket är ett lite missvisande begrepp som är svårt att att värdera. Att kunna mäta och förbättra är viktiga aspekter i usability."
+description: "Usability är en term som brukar användas för att bedöma hur lätta produkter är att använda. Den bör översättas till användbarhet, inte ”användarvänlighet”, vilket är ett lite missvisande begrepp som är svårt att värdera. Att kunna mäta och förbättra är viktiga aspekter i usability."
 excerpt: "Usability är en term som brukar användas för att bedöma hur lätta produkter är att använda."
 date: 2022-08-10
+categories: ["design-ux-ui"]
 author: "Anders Widell"
 hero: "./article-usabil-5e2014.png"
 teaser: "./article-usabil-5e2014.png"
@@ -35,12 +36,12 @@ Utvärdering av usability fokuserar på hur användare först kan lära sig och 
 
 Det finns många metoder för att samla in information. Den enklaste och mest handfasta är att göra [användartester](/artiklar/anvandartester-och-varfor-google-analytics-inte-talar-hela-sanningen) på ett representativt urval av användare. Man låter dem utföra relevanta uppgifter och observerar vad som händer. Vad är det som fungerar? Var stöter de på problem? Analyserar man sedan resultatet har man ett bra underlag för att förbättra gränssnittets användbarhet.
 
-Det finns även flera bra digitala verktyg att använda om man vill göra bredare undersökningar. Vi på Odd Hill använder oss gärna av [Hotjar](https://www.hotjar.com/) som kan användas för att att göra olika typer av mätningar. Här är tre exempel:
+Det finns även flera bra digitala verktyg att använda om man vill göra bredare undersökningar. Vi på Odd Hill använder oss gärna av [Hotjar](https://www.hotjar.com/) som kan användas för att göra olika typer av mätningar. Här är tre exempel:
 
 -   **Videoinspelningar av användare (skärminspelningar)**  
-    Man kan till exempel ställa in så att alla som öppnar en registreringssida filmas från de att de öppnar registreringssidan till att de klickar på “Registrera”.
+    Man kan till exempel ställa in så att alla som öppnar en registreringssida filmas från de att de öppnar registreringssidan till att de klickar på ”Registrera”.
 -   **Formulär**  
-    Sätt upp en så kallad “funnel” för dina formulär som visar var användarna lämnar formuläret.
+    Sätt upp en så kallad ”funnel” för dina formulär som visar var användarna lämnar formuläret.
 -   **Heatmaps**  
     Värmekartor som visar var användarna klickar på sidan. Delar av sidan som fått många klickar kommer att markeras med gult till rött, där rött betyder många klick. Man kan också få värmekartor som visar hur sidan scannats av med användarnas muspekare.
 
@@ -62,7 +63,7 @@ Dessutom finns det ett regelverk, [WCAG](/artiklar/har-du-koll-pa-hur-tillgangli
 
 ## Sammanfattning
 
-Usability är en vetenskap som hjälper oss att ta fram produkter som är lätta och intuitiva att använda. Genom att undersöka hur effektivt användarna kan använda ett gränssnitt för att utföra uppgifter lär man sig hur man kan förbättra det. Produkter med god usability är på sikt mer lönsamma  /framgångsrika.
+Usability är en vetenskap som hjälper oss att ta fram produkter som är lätta och intuitiva att använda. Genom att undersöka hur effektivt användarna kan använda ett gränssnitt för att utföra uppgifter lär man sig hur man kan förbättra det. Produkter med god usability är på sikt mer lönsamma  /framgångsrika.
 
 ## Behöver ni hjälp?
 

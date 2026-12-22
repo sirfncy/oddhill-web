@@ -3,6 +3,7 @@ title: "Har du koll på strukturerad data?"
 description: "Termen strukturerad data är lite kantig och missvisande. Vad den här artikeln egentligen handlar om är det som sökmotorerna kallar rich results. Hur får man sitt innehåll att visas i sökresultatet på ett attraktivare och mer informativt sätt än som en klassisk blålänk? Det är uppenbart att detta drar mer trafik. Här får du lära dig mer om varför man behöver strukturerad data."
 excerpt: "Så får du ditt innehåll att visas i sökresultatet på ett attraktivare och mer informativt sätt än som en klassisk blålänk?"
 date: 2021-04-13
+categories: ["teknologi"]
 author: "Anders Widell"
 hero: "./article-data-c7dd21.png"
 teaser: "./article-data-c7dd21.png"
@@ -18,7 +19,7 @@ Varför man behöver strukturerad data är för att sökmotorerna nte ska först
 
 ## Mer om rich results
 
-Hur ett rich result ser ut i sökresultatet beror på vad för typ av innehåll det handlar om. Google har sina “featured snippets” som löst skulle kunna beskrivas som olika typer av innehållsblock med relevanta ledtrådar om innehållet i fråga. De visas bland "blålänkarna" på olika positioner i sökresultatet, ofta högt upp. Syftet är att göra det enkelt för användarna att snabbt hitta det de söker, att det ska bli lättare att bedöma relevansen innan man klickar sig vidare.
+Hur ett rich result ser ut i sökresultatet beror på vad för typ av innehåll det handlar om. Google har sina ”featured snippets” som löst skulle kunna beskrivas som olika typer av innehållsblock med relevanta ledtrådar om innehållet i fråga. De visas bland "blålänkarna" på olika positioner i sökresultatet, ofta högt upp. Syftet är att göra det enkelt för användarna att snabbt hitta det de söker, att det ska bli lättare att bedöma relevansen innan man klickar sig vidare.
 
 Recept, filmer och restauranger kan till exempel visas som kort i en [karusell](https://developers.google.com/search/docs/data-types/carousel). [Events](https://developers.google.com/search/docs/data-types/event) kan dyka upp i kalendrar eller som enskilda kort med karta och länk till biljettförsäljning. En webbplats kan visas med sajtsökfält och så kallade [site links](https://developers.google.com/search/docs/data-types/sitelinks-searchbox) – intressanta undersidor med beskrivningar och direktlänkar. Allt det här har du säkert redan stött på och säkert också haft nytta av i dina egna sökningar. Du kan läsa mer om Googles olika featured snippets [här](https://www.searchenginejournal.com/featured-snippets-types/219907/#close).  
 
@@ -46,6 +47,6 @@ Med strukturerad data blir det svårt för fuskarna att lägga rökridåer eller
 -   Webbsidor kan indexeras för rich result även utan strukturerad data, men det krävs en hel del för att det ska lyckas.
 -   Strukturerad data ger inte högre rankning hos sökmotorerna. Det är fortfarande webbsidans och domänens relevans som avgör detta.
 
-## Har du råd att att låta bli?
+## Har du råd att låta bli?
 
 Syftet med att implementera strukturerad data är för att sidan ska visas som ett rich result hos sökmotorerna. Det är uppenbart att detta ger mer trafik. Även om det inte finns några garantier att sidan indexeras för att visas på det sättet, kan det vara en god idé att hoppa på tåget. Kostnaden är relativt låg och det är uppenbart att rich results är en utveckling vi bara sett början av. varför man behöver strukturerad data. Så svaret på varför man behöver strukturerad data är för att öka sina chanser att visas som rich results.

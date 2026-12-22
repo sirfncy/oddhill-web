@@ -1,14 +1,15 @@
 ---
-import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import ArrowLink from '../components/ArrowLink.astro';
+import CaseTile from '../components/CaseTile.astro';
 import Contact from '../components/Contact.astro';
 import LogoMarquee from '../components/LogoMarquee.astro';
 import Lottie from '../components/Lottie.astro';
 import Quote from '../components/Quote.astro';
+import Shape from '../components/Shape.astro';
+import Story from '../components/Story.astro';
 import Flower from '../assets/brand/blomma.svg';
-import wazzle from '../assets/brand/wazzle.webp';
-import oliver from '../assets/brand/oliver.png';
+import oliver from '../assets/portratt/oliver.png';
 import servicesAnimation from '../assets/brand/tjanster-lottie.json?url';
 import visitSkanePhones from '../assets/cases/visit-skane-mobiler.webp';
 import lsbQuote from '../assets/cases/lan-och-spar-bank-citat.webp';
@@ -48,7 +49,6 @@ const skills = [
   ['UX/UI-design', 'ui-ux-design'], ['Användertester', 'anvandartester'], ['AI-strategi', 'ai-strategi'],
   ['Konverteringsoptimering', 'konverteringsoptimering'],
 ];
-const eyebrow = 'text-[clamp(1.25rem,2.2vw,2rem)]';
 ---
 
 <Layout
@@ -59,6 +59,7 @@ const eyebrow = 'text-[clamp(1.25rem,2.2vw,2rem)]';
     '@type': 'Organization',
     name: company.name,
     url: Astro.site,
+    logo: new URL('/apple-touch-icon.png', Astro.site),
     description,
     email: company.email,
     address: {
@@ -71,47 +72,42 @@ const eyebrow = 'text-[clamp(1.25rem,2.2vw,2rem)]';
     sameAs: [company.linkedin, company.instagram, company.facebook],
   }}
 >
-  <section class="relative flex min-h-[calc(100svh-var(--spacing-header))] flex-col items-center justify-center px-5 py-12 text-center">
-    <Flower aria-hidden="true" class="absolute top-1/2 left-1/2 -z-10 h-auto w-[min(80vw,36rem)] -translate-1/2 text-blue-accent opacity-36" />
-    <p class="text-lead">Affärskritisk webb &amp; digital innovation</p>
-    <p class="text-display font-bold tracking-[-0.035em]">Svårt <br />behöver inte <br />vara krångligt</p>
-    <h1 class="mt-6 max-w-[62rem] text-lead">
+  <section class="relative flex min-h-[calc(100svh-var(--spacing-header))] flex-col items-center justify-center px-gutter py-part text-center">
+    <Flower aria-hidden="true" class="absolute top-1/2 left-1/2 -z-1 h-auto w-[min(80vw,36rem)] -translate-1/2 text-blue-accent opacity-36" />
+    <p class="mb-4 text-lead">Affärskritisk webb &amp; digital innovation</p>
+    <h1 class="text-display font-bold tracking-tight">Svårt <br />behöver inte <br />vara krångligt</h1>
+    <p class="mt-6 max-w-5xl text-lead">
       Odd Hill är en webbyrå i Malmö för verksamheter med komplexa digitala behov. Vi bygger lösningar där design och teknik måste hänga ihop. Det är inte alltid enkelt. Men vägen dit ska vara rak och samarbetet okomplicerat.
-    </h1>
-    <a href="#tjanster" class="mt-10 grid size-16 place-items-center rounded-full bg-paper" aria-label="Gå till nästa sektion">
-      <svg aria-hidden="true" viewBox="0 0 24 24" class="size-8 motion-safe:animate-bounce" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v16m-6-6 6 6 6-6"></path></svg>
+    </p>
+    <a href="#tjanster" class="mt-part grid size-16 place-items-center rounded-full bg-paper" aria-label="Gå till nästa sektion">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="size-8 motion-safe:animate-[bounce_1s_4]" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16m-6-6 6 6 6-6"></path></svg>
     </a>
   </section>
 
-  <section id="tjanster" class="grid items-center gap-8 px-5 md:grid-cols-2 md:px-[11.8vw]">
-    <div>
-      <h2 class="max-w-lg text-heading font-medium text-balance">Från idé till färdig upplevelse</h2>
+  <section id="tjanster" class="grid items-center gap-part px-gutter md:grid-cols-2">
+    <div class="reveal">
+      <h2 class="text-heading font-medium text-balance">Från idé till färdig upplevelse</h2>
       <ArrowLink href="/tjanster">Utforska vad vi gör</ArrowLink>
     </div>
     <Lottie src={servicesAnimation} class="aspect-square w-full" />
   </section>
 
   <div class="relative">
-    <Image src={wazzle} alt="" width={806} class="absolute top-0 left-0 -z-10 h-auto w-[90vw] opacity-39 mix-blend-darken md:w-[56vw]" />
-    <Quote image={visitSkanePhones} alt="Tre mobiler som visar Visit Skånes webbplats" source="Helena Jansson, Kommunikatör, Visit Skåne">
-      "Odd Hill har varit en trygg och stabil partner genom åren och levererat lösningar med kvalitet. Även när vi mött utmaningar tillsammans har vi alltid kunnat lita på deras och deras förmåga att stötta vårt interna arbete.
-    </Quote>
+    <Shape />
+    <Quote
+      text="Odd Hill har varit en trygg och stabil partner genom åren och levererat lösningar med kvalitet. Även när vi mött utmaningar tillsammans har vi alltid kunnat lita på deras förmåga att stötta vårt interna arbete."
+      source="Helena Jansson, Kommunikatör, Visit Skåne"
+      image={visitSkanePhones}
+      alt="Tre mobiler som visar Visit Skånes webbplats"
+    />
 
-    <section class="shell pt-12">
-      <h2 class={eyebrow}>Okrångliga samarbeten</h2>
+    <section class="px-gutter pt-section">
+      <h2 class="text-large">Okrångliga samarbeten</h2>
       <div class="mt-6 grid gap-4 md:grid-cols-3">
         {
           caseColumns.map((column, i) => (
-            <ul class:list={['grid content-start gap-4', i === 1 && 'md:pt-16']}>
-              {column.map(({ title, slug, image }) => (
-                <li>
-                  <a href={`/kund/${slug}`} class="group relative block overflow-hidden rounded-xl">
-                    <Image src={image} alt="" width={620} class="h-auto w-full transition-transform duration-500 group-hover:scale-103" />
-                    <span class="absolute inset-0 bg-linear-to-b from-black/70 to-transparent to-61%" />
-                    <h3 class="absolute top-4 left-4 text-lg text-paper">{title}</h3>
-                  </a>
-                </li>
-              ))}
+            <ul class:list={['grid content-start gap-4', i === 1 && 'md:drift md:pt-section']}>
+              {column.map(({ slug, ...tile }) => <li class="reveal"><CaseTile href={`/kund/${slug}`} {...tile} /></li>)}
             </ul>
           ))
         }
@@ -121,31 +117,24 @@ const eyebrow = 'text-[clamp(1.25rem,2.2vw,2rem)]';
 
   <LogoMarquee />
 
-  <section class="grid items-center gap-8 px-5 py-16 md:grid-cols-2 md:gap-0 md:px-frame">
-    <div class="md:px-[4vw]">
-      <h2 class="text-subheading font-medium">Först behöver man förstå vad som faktiskt behövs</h2>
-      <p class="mt-4 text-body italic before:mb-4 before:block before:h-px before:w-28 before:bg-ink">
-        Jag gillar att sätta mig in i nya sammanhang. Det kan vara att integrera ett biljettsystem för Malmö Stadsteater eller CRM för Förskoleforum. I grunden handlar det om samma sak, att förstå behoven ordentligt, så att lösningen faktiskt passar dem som ska använda den.
-      </p>
-    </div>
-    <figure>
-      <Image src={oliver} alt="Porträtt av Oliver Nilsson" width={665} class="h-auto w-full" />
-      <figcaption class="mt-4 flex items-center justify-end gap-2 text-lg after:h-px after:w-20 after:bg-ink">Oliver Nilsson, Utvecklare, Odd Hill</figcaption>
-    </figure>
-  </section>
+  <Story side="right" title="Först behöver man förstå vad som faktiskt behövs" image={oliver} name="Oliver Nilsson" role="Utvecklare">
+    Jag gillar att sätta mig in i nya sammanhang. Det kan vara att integrera ett biljettsystem för Malmö Stadsteater eller CRM för Förskoleforum. I grunden handlar det om samma sak, att förstå behoven ordentligt, så att lösningen faktiskt passar dem som ska använda den.
+  </Story>
 
-  <section class="shell py-16">
-    <p class={eyebrow}>Bredd &amp; kompetens</p>
-    <h2 class="text-title font-medium">17 år av problemlösning</h2>
-    <div class="mt-10 grid gap-x-10 gap-y-6 text-lead md:grid-cols-2">
+  <section class="px-gutter pt-section">
+    <div class="reveal">
+      <p class="text-large">Bredd &amp; kompetens</p>
+      <h2 class="text-title font-medium">17 år av problemlösning</h2>
+    </div>
+    <div class="reveal mt-6 grid gap-x-part gap-y-6 text-lead md:grid-cols-2">
       <p>Erfarenheten gör inte varje uppgift enkel. Men den hjälper oss att veta var vi ska börja. Sedan 2009 har vi byggt allt från webbapplikationer och e-handel till integrationer och komplexa system. Det har gett oss en bred teknisk erfarenhet och en bra känsla för vad som faktiskt håller över tid.</p>
       <p>Det gör oss bra på att snabbt förstå nya sammanhang och se hur delarna behöver hänga ihop. Vi har arbetat med verksamheter inom allt från kultur och utbildning till bank och e-handel.</p>
     </div>
-    <ul class="mt-10 flex flex-wrap items-center gap-2 md:gap-4">
+    <ul class="reveal mt-part flex flex-wrap items-center gap-2 md:gap-4">
       {
         skills.map(([label, slug]) => (
           <li>
-            <a href={`/kompetens/${slug}`} class="block rounded-[20px] bg-blue-accent px-4 py-3 text-[clamp(1.125rem,2vw,1.8rem)] leading-none transition-colors hover:bg-blue-deep md:px-8 md:py-6">{label}</a>
+            <a href={`/kompetens/${slug}`} class="pill transition-colors hover:bg-blue-deep">{label}</a>
           </li>
         ))
       }
@@ -153,9 +142,12 @@ const eyebrow = 'text-[clamp(1.25rem,2.2vw,2rem)]';
     </ul>
   </section>
 
-  <Quote image={lsbQuote} alt="Lån & Spar Banks webbplats" source="Sofia Lamberg Skenhall, Affärsutvecklare, Lån & Spar Bank">
-    "Medarbetarna på Odd Hill upplevs idag mer som kollegor än som en extern leverantör. Det händer att Odd Hill identifierat behov och lösningar innan vi själva har formulerat dem"
-  </Quote>
+  <Quote
+    text="Medarbetarna på Odd Hill upplevs idag mer som kollegor än som en extern leverantör. Det händer att Odd Hill identifierat behov och lösningar innan vi själva har formulerat dem"
+    source="Sofia Lamberg Skenhall, Affärsutvecklare, Lån & Spar Bank"
+    image={lsbQuote}
+    alt="Lån & Spar Banks webbplats"
+  />
 
   <Contact />
 </Layout>

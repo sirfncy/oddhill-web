@@ -3,12 +3,13 @@ title: "Dags att uppgradera till Drupal 10"
 description: "Stödet för Drupal 9 upphörde 1 november 2023. Drupal 7-sajter har fått respit till den 5 januari 2025. När Drupalversionerna upphör att stödjas slutar säkerhetsuppdateringarna att komma och det är dags att uppgradera Drupal till version 10."
 excerpt: "Stödet för Drupal 9 upphör i november och versionen stöds inte längre officiellt. Det är hög tid att uppgradera till Drupal 10."
 date: 2023-11-01
+categories: ["teknologi"]
 author: "Anders Widell"
 hero: "./uppgradera-till-drupal10-5c66ea.png"
 teaser: "./uppgradera-till-drupal10-small-501b22.png"
 ---
 
-Att Drupal 7-sajter fått mer tid på sig beror på att versionen inte går att uppgradera Drupal 7 till högre versioner. Mellan version 7 och 8 gjordes så pass stora förändringar att det inte går att migrera eller uppgradera till Drupal 9. Lösningen är helt enkelt att bygga en ny sajt. 
+Att Drupal 7-sajter fått mer tid på sig beror på att versionen inte går att uppgradera Drupal 7 till högre versioner. Mellan version 7 och 8 gjordes så pass stora förändringar att det inte går att migrera eller uppgradera till Drupal 9. Lösningen är helt enkelt att bygga en ny sajt. 
 
 Drupal 8 däremot, kan ganska lätt uppgraderas till Drupal version 9 som sedan kan uppgraderas vidare till 10. Hur pass enkel eller omfattande en sådan uppgradering blir; beror på hur stor, komplex och specialanpassad webbplatsen är.
 
@@ -24,9 +25,9 @@ Drupal 9-sajter är så pass enkla att uppgradera till Drupal 10 att det inte fi
 
 Om man däremot har en webbplats byggd i Drupal 7 har man två val:
 
-1.  Stanna kvar i Drupal 7 utan säkerhets­uppdateringar.  
+1. Stanna kvar i Drupal 7 utan säkerhets­uppdateringar.  
     Detta är naturligtvis ingen väg vi rekommenderar någon att ta.
-2.  Stanna kvar i Drupal 7 och skaffa sig support  och säkerhets­uppdateringar från en tredje part.  
+2. Stanna kvar i Drupal 7 och skaffa sig support och säkerhets­uppdateringar från en tredje part.  
     Detta är en lösning som kallas LTS (Long Time Support). Ett förslag på en sådan försäkring är via [MyDropWizard](https://www.mydropwizard.com/drupal-7-es) som erbjuder tre nivåer.
 
 ## Viktiga frågor att fundera på?

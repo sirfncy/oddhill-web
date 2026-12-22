@@ -1,14 +1,15 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
-import ArrowLink from '../../components/ArrowLink.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Contact from '../../components/Contact.astro';
-import wazzle from '../../assets/brand/wazzle.webp';
+import Cta from '../../components/Cta.astro';
+import { getArticles } from '../../data/content';
+import { shareImage } from '../../data/share';
 
 export async function getStaticPaths() {
-  const articles = (await getCollection('artiklar')).sort((a, b) => +b.data.date - +a.data.date);
+  const articles = await getArticles();
   return articles.map((article) => ({
     params: { slug: article.id },
     props: { article, related: articles.filter((other) => other.id !== article.id).slice(0, 3) },
@@ -16,7 +17,7 @@ export async function getStaticPaths() {
 }
 
 const { article, related } = Astro.props;
-const { title, description, date, author, hero, cta } = article.data;
+const { title, description, date, author, hero, heroAlt, cta } = article.data;
 const { Content } = await render(article);
 const isoDate = date.toISOString().slice(0, 10);
 ---
@@ -26,47 +27,42 @@ const isoDate = date.toISOString().slice(0, 10);
   description={description}
   image={hero}
   type="article"
+  shape
   jsonLd={{
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: title,
     description,
+    image: hero && (await shareImage(hero, Astro.site)),
     datePublished: isoDate,
     inLanguage: 'sv',
     author: author ? { '@type': 'Person', name: author } : { '@type': 'Organization', name: 'Odd Hill' },
-    publisher: { '@type': 'Organization', name: 'Odd Hill' },
+    publisher: { '@type': 'Organization', name: 'Odd Hill', url: Astro.site },
     mainEntityOfPage: new URL(`/artiklar/${article.id}`, Astro.site),
   }}
 >
-  <Image src={wazzle} alt="" width={806} loading="eager" class="absolute top-0 left-0 -z-10 h-auto w-[90vw] opacity-39 mix-blend-darken md:w-[56vw]" />
   <article>
-    <header class="px-5 pt-24 pb-16 md:px-[14.4vw] md:pt-36">
-      <p class="flex flex-wrap gap-2 text-base">
+    <header class="px-gutter py-section">
+      <p class="flex flex-wrap gap-2">
         <a href="/artiklar" class="underline underline-offset-4">Artiklar</a>
         <span aria-hidden="true">|</span>
         <time datetime={isoDate}>{isoDate}</time>
       </p>
-      <h1 class="mt-2 text-title font-semibold hyphens-auto">{title}</h1>
-      {description && <p class="mt-3 max-w-[43rem] text-[clamp(1.25rem,1.95vw,1.75rem)] leading-[1.45] text-ink/70">{description}</p>}
+      <h1 class="mt-2 max-w-5xl text-title font-semibold">{title}</h1>
+      {description && <p class="mt-4 max-w-3xl text-lead text-ink/70">{description}</p>}
     </header>
-    {hero && <Image src={hero} alt="" width={1332} loading="eager" fetchpriority="high" class="h-auto w-full md:mx-frame md:w-[calc(100%-2*var(--spacing-frame))]" />}
-    <div class="prose mx-auto max-w-[55rem] px-5 pt-10"><Content /></div>
+    {hero && <div class="md:px-frame"><Image src={hero} alt={heroAlt} width={1332} loading="eager" fetchpriority="high" class="h-auto w-full" /></div>}
+    <div class="px-gutter pt-part">
+      <div class="prose"><Content /></div>
+    </div>
   </article>
 
-  {
-    cta && (
-      <aside class="mx-5 mt-16 max-w-6xl rounded-[2rem] bg-blue-deep p-8 md:mx-auto md:w-[72.5vw] md:px-12">
-        <h2 class="text-[clamp(1.625rem,2.78vw,2.5rem)] leading-[1.3] font-medium">{cta.title}</h2>
-        {cta.text.map((paragraph) => <p class="mt-4 max-w-3xl text-body">{paragraph}</p>)}
-        <ArrowLink href={cta.href} class="mt-4">{cta.label}</ArrowLink>
-      </aside>
-    )
-  }
+  {cta && <Cta {...cta} />}
 
-  <section class="shell pt-24">
-    <h2 class="text-[2rem] font-medium">Fler artiklar</h2>
-    <ul class="mt-6 grid gap-8 md:grid-cols-3">
-      {related.map((item) => <li><ArticleCard article={item} heading="h3" /></li>)}
+  <section class="px-gutter pt-section">
+    <h2 class="text-subheading font-medium">Fler artiklar</h2>
+    <ul class="mt-6 grid gap-part md:grid-cols-3">
+      {related.map((item) => <li class="reveal"><ArticleCard article={item} /></li>)}
     </ul>
   </section>
 

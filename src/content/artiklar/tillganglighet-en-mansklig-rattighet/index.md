@@ -3,6 +3,7 @@ title: "Tillgänglighet – en mänsklig rättighet"
 description: "I början var det många som pratade om webben som en del av samhällets infrastruktur. Det fanns en stark community-känsla. Internet tillhörde alla och det fanns plats för alla. Men idag trettio år senare är det tydligt att utvecklingen styrts av andra krafter, i synnerhet kommersiella. Tillgänglighet har inte varit ett fokus – förrän nu."
 excerpt: "Sedan webben uppfanns för trettio år sedan har inte tillgänglighet varit ett fokus - förrän nu."
 date: 2021-05-24
+categories: ["design-ux-ui","tillganglighet"]
 author: "Anders Widell"
 hero: "./article-access2-c59351.png"
 teaser: "./article-access2-c59351.png"
@@ -51,7 +52,7 @@ WCAG (Web Content Accessibility Guidelines) är en samling internationella riktl
 -   **Begriplig**  
     Information och gränssnitt måste vara begripligt. Texten ska vara lätt att läsa och förstå. Innehållet ska bete sig på ett förutsägbart sätt och användarna ska få hjälp att undvika misstag och rätta till de misstag.
 -   **Robust**  
-    Innehållet ska vara vara kompatibelt både med nutida och framtida enheter och verktyg.
+    Innehållet ska vara kompatibelt både med nutida och framtida enheter och verktyg.
 
 ## Vad du själv kan göra som redaktör
 

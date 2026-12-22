@@ -1,0 +1,75 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import Contact from '../components/Contact.astro';
+import Intro from '../components/Intro.astro';
+import Story from '../components/Story.astro';
+import webb from '../assets/tjanster/affarsdrivande-webb.jpg';
+import handel from '../assets/tjanster/e-handel.jpg';
+import innovation from '../assets/tjanster/digital-innovation.jpg';
+import ola from '../assets/portratt/ola.webp';
+import sebastian from '../assets/portratt/sebastian.webp';
+
+const services = [
+  {
+    title: 'Affärsdrivande webb',
+    text: 'När webben är en viktig del av verksamheten måste många saker fungera tillsammans. Vi bygger för helheten – från användare och innehåll till system, integrationer och affär.',
+    image: webb,
+  },
+  {
+    title: 'E-handel',
+    text: 'Det händer mycket bakom en köpknapp. Vi får köpupplevelse, affär och teknik att dra åt samma håll, även när verkligheten bakom är komplex.',
+    image: handel,
+  },
+  {
+    title: 'Digital innovation',
+    text: 'Vissa lösningar behöver uppfinnas. Vi hjälper er reda ut vad som är värt att bygga och hur vi bäst gör det.',
+    image: innovation,
+  },
+];
+const tools = ['Drupal', 'React', 'WordPress', 'Node', 'Symfony', 'Sanity', 'AI', 'Next.js', 'Shopify', 'WooCommerce', 'Webflow', 'Laravel', 'Figma'];
+---
+
+<Layout
+  title="Tjänster | Odd Hill"
+  description="Vi bygger affärskritiska webbplatser, integrationer, tillgängliga lösningar och system som fungerar. Från strategi och UX till utveckling och förvaltning."
+  shape
+>
+  <Intro title="Tjänster för komplexa digitala behov">
+    <p>
+      Från strategi och struktur till design, utveckling och förvaltning. Vi hjälper er med hela eller delar av den digitala lösningen, alltid med verksamhetens behov som utgångspunkt.
+    </p>
+  </Intro>
+
+  <ul class="grid gap-part px-gutter pt-section md:grid-cols-3">
+    {
+      services.map(({ title, text, image }) => (
+        <li class="reveal text-center md:text-left">
+          <Image src={image} alt="" width={400} class="mx-auto aspect-square w-1/2 rounded-3xl md:w-full" />
+          <h2 class="mt-4 text-lead font-normal">{title}</h2>
+          <p class="text-lg">{text}</p>
+        </li>
+      ))
+    }
+  </ul>
+
+  <section class="px-gutter pt-section">
+    <div class="reveal">
+      <p class="text-large">Verktyg &amp; Teknik</p>
+      <h2 class="text-title font-medium">Teknik vi ofta jobbar med</h2>
+      <p class="mt-4 max-w-3xl text-lead">Vi låser oss inte vid en stack för sakens skull. Vi väljer tekniker som passar uppgiften, teamet och det som ska hålla över tid.</p>
+    </div>
+    <ul class="reveal mt-6 flex flex-wrap gap-2 md:gap-4">
+      {tools.map((tool) => <li class="pill">{tool}</li>)}
+    </ul>
+  </section>
+
+  <Story side="right" title="Från en lös idé till något som verkligen håller" image={sebastian} name="Sebastian Larsson" role="Utvecklare">
+    Ibland är uppdraget tydligt från start. Men inte sällan så finns det bara en idé eller ett problem som behöver lösas. Min roll är ofta att göra det tydligare och applicerbart, så att vi tillsammans kan ta det vidare och forma något som faktiskt fungerar i verkligheten.
+  </Story>
+  <Story side="left" title="Jag har gjort mitt bästa jobb om du inte märker det" image={ola} name="Ola Frick" role="Designer & Brand Lead">
+    Den bästa designen gör inte väsen av sig. Jag blir som mest kreativ när jag måste jobba inom tekniska ramar, för det är ofta där de smartaste och mest användbara lösningarna tar form.
+  </Story>
+
+  <Contact />
+</Layout>

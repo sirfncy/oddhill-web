@@ -1,0 +1,10 @@
+---
+import { getEntries, type CollectionEntry } from 'astro:content';
+interface Props { skills: Pick<CollectionEntry<'kompetens'>, 'collection' | 'id'>[]; size?: 'large' | 'small'; class?: string }
+const { skills, size = 'small', class: className } = Astro.props;
+const entries = await getEntries(skills);
+---
+
+<ul class:list={['flex flex-wrap gap-2', className]}>
+  {entries.map(({ id, data }) => <li><a href={`/kompetens/${id}`} class:list={['tag', size === 'large' && 'px-6 py-2 text-lg']}>{data.title}</a></li>)}
+</ul>

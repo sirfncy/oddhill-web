@@ -2,6 +2,7 @@
 title: "Drupal 10 är här"
 description: "Ett av världens mest populära CMS har blivit vassare och modernare. Drupal 10 är laddat med många nya funktioner och förbättringar, varav många sitter under huven."
 date: 2023-01-05
+categories: ["teknologi"]
 author: "Anders Widell"
 hero: "./drupal10-768f6e.jpeg"
 teaser: "./drupal10-768f6e.jpeg"

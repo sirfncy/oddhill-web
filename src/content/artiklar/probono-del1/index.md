@@ -3,6 +3,7 @@ title: "Del 1 - Pro bono hos Odd Hill, en ny webbplats till den som verkligen be
 description: "Alla har inte råd med en ny webbplats. Men många förtjänar det. Därför gör vi varje år ett pro bono projekt för en icke vinstdrivande organisation som förtjänar bättre förutsättningar digitalt och samtidigt ger vi plats åt praktikanter som vill växa. Det här är första delen i en serie om hur det går till. Från ansökan till lansering. Fyra delar. Fyra perspektiv."
 excerpt: "En modern webbplats utan att betala en krona, hur går det ihop? Här är varför vi varje år gör ett pro bono-projekt, och vad både organisationen och våra praktikanter får ut av det."
 date: 2025-11-03
+categories: ["ovrigt"]
 author: "Ola Frick"
 hero: "./pro-bono-hero-88bbc2.webp"
 teaser: "./pro-bono-hero-88bbc2.webp"
@@ -21,7 +22,7 @@ Vi hjälper verksamheter med social, kulturell eller miljömässig nytta, och ge
 
 <figure>
 
-![](./pro-bono-img-1-c3220f.webp)
+![Startsidorna för Furuboda folkhögskola, SUP for Life och Stiftelsen för Malmö Konstmuseum](./pro-bono-img-1-c3220f.webp)
 
 <figcaption>Målet är alltid detsamma: att göra något verkligt värdefullt, utan att det kostar organisationen en krona.</figcaption>
 
@@ -37,7 +38,7 @@ En tidigare praktikant berättade så här:
 
 > Vi fick vara en del av teamet på riktigt. Det var första gången vi byggde något som faktiskt skulle användas, och det märktes att detaljerna spelade roll på ett annat sätt än i skolan.
 >
-> — Sally Erisman, tidigare praktikant
+> Sally Erisman, tidigare praktikant
 
 Under handledning får praktikanterna en djupare förståelse genom att jobba med design, utveckling, tillgänglighet och versionshantering, men framförallt samarbete. Det är skarpa projekt. Men det är också tryggt och lärorikt.
 

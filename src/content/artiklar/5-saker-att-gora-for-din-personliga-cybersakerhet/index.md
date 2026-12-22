@@ -3,6 +3,7 @@ title: "5 saker att göra för din personliga cybersäkerhet"
 description: "Att bli utsatt för någon typ av cyberattack eller ett intrång kan få allvarliga konsekvenser. Ändå är det många som inte vidtar några åtgärder för att skydda sig. Men att uppnå ett ganska bra skydd är inte särskilt svårt. Här är fem enkla saker man kan göra."
 excerpt: "Att bli utsatt för någon typ av cyberattack eller ett intrång kan få allvarliga konsekvenser. Men att uppnå ett ganska bra skydd är inte särskilt svårt."
 date: 2023-09-19
+categories: ["ovrigt"]
 author: "Anders Widell"
 hero: "./artikel-personlig-cybersakerhet-b2fa06.jpg"
 teaser: "./artikel-personlig-cybersakerhet-small-4184f7.jpg"

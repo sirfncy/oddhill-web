@@ -3,6 +3,7 @@ title: "Hur och varför vi arbetar med typografi"
 description: "Typografi är läran om bokstäver och dess kombinationer, och framförallt en av de viktigaste och mest vitala delarna i all kommunikation. Ett av de viktigaste orden för oss på Odd Hill är just kommunikation – så här kommer lite tips och trix från oss."
 excerpt: "Typografi är läran om bokstäver och dess kombinationer, och framförallt en av de viktigaste och mest vitala delarna i all kommunikation."
 date: 2020-05-20
+categories: ["design-ux-ui"]
 author: "Emil Seres"
 hero: "./old-article-16-184206.jpg"
 teaser: "./old-article-16-184206.jpg"

@@ -3,6 +3,7 @@ title: "Konkurrentanalys ur ett designperspektiv"
 description: "Genom att analysera och granska kundens konkurrenter möjliggör vi differentiering. Det är ett vanligt inslag i framtagningen av en varumärkesplattform för att sätta rätt strategi. Men för en designer kan det vara så mycket mer. Många gånger är det grundstenen för inspiration. Kanske har en konkurrent redan tagit fram den optimala lösningen på ditt problem? Eller ännu bättre – den visar dig hur du inte ska gå tillväga. En konkurrentanalys möjliggör en bättre slutprodukt."
 excerpt: "Genom att analysera och granska kundens konkurrenter möjliggör vi differentiering. Men för en designer kan det vara så mycket mer."
 date: 2020-11-09
+categories: ["design-ux-ui"]
 author: "Emil Seres"
 hero: "./old-article-04-24750b.jpg"
 teaser: "./old-article-04-13113a.jpg"

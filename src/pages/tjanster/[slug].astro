@@ -1,0 +1,43 @@
+---
+import { getCollection, getEntries, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import Contact from '../../components/Contact.astro';
+import Cta from '../../components/Cta.astro';
+import PageHero from '../../components/PageHero.astro';
+import SkillTags from '../../components/SkillTags.astro';
+
+export async function getStaticPaths() {
+  return (await getCollection('tjanster')).map((service) => ({ params: { slug: service.id }, props: { service } }));
+}
+
+const { service } = Astro.props;
+const { title, name, description, cta, skills } = service.data;
+const articles = await getEntries(service.data.articles);
+const { Content } = await render(service);
+---
+
+<Layout title={`${name} | Odd Hill`} description={description}>
+  <PageHero title={title} lede={description} crumbs={[{ label: 'Hem', href: '/' }, { label: 'Tjänster', href: '/tjanster' }, { label: name }]} />
+  <div class="labelled px-gutter"><Content /></div>
+  <Cta {...cta} />
+  {
+    articles.length > 0 && (
+      <section class="px-gutter pt-section">
+        <h2 class="caption">Läs vidare</h2>
+        <ul class="mt-6 grid gap-part md:grid-cols-3">
+          {articles.map((article) => <li class="reveal"><ArticleCard article={article} /></li>)}
+        </ul>
+      </section>
+    )
+  }
+  {
+    skills.length > 0 && (
+      <section class="px-gutter pt-section">
+        <h2 class="caption">Kompetenser</h2>
+        <SkillTags skills={skills} size="large" class="mt-6" />
+      </section>
+    )
+  }
+  <Contact />
+</Layout>

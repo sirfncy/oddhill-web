@@ -3,6 +3,7 @@ title: "Del 2 - Att designa för en ideell organisation"
 description: "När Clownronden hörde av sig visste vi direkt att det var ett projekt för oss, ett viktigt uppdrag som berörde oss på djupet. I del två av vår artikelserie om pro bono projektet berättar vi om designprocessen, från research till skiss och tonalitet."
 excerpt: "Hur bygger man en sajt som både väcker känslor och får folk att donera? I årets projekt jobbade vi tätt med Clownronden för att göra just det – från struktur och bildmanér till ton och färgval."
 date: 2026-02-27
+categories: ["ovrigt"]
 author: "Ola Frick"
 hero: "./pro-bono-hero-88bbc2.webp"
 teaser: "./pro-bono-hero-88bbc2.webp"
@@ -14,7 +15,7 @@ Deras webbplats inte höll måttet. De förtjänade något bättre, och redan vi
 
 <figure>
 
-![](./probono1-c5c630.webp)
+![Tre sidor från Clownrondens tidigare webbplats i starkt gult och rött](./probono1-c5c630.webp)
 
 <figcaption>Utdrag från den befintliga sajten</figcaption>
 
@@ -30,7 +31,7 @@ Därifrån tog vi fram en tydlig brief med konkreta mål. Den nya webbplatsen sk
 
 <figure>
 
-![](./probono3-357833.webp)
+![Ett flödesschema och flera enkla sidskisser i gråskala](./probono3-357833.webp)
 
 <figcaption>Flödeskartor och wireframes som visar struktur och användarflöde</figcaption>
 
@@ -38,15 +39,15 @@ Därifrån tog vi fram en tydlig brief med konkreta mål. Den nya webbplatsen sk
 
 > Vi ville att sajten skulle kännas varm – men inte för söt. Det ska vara förtroende, inte kalas.
 >
-> — Gerda Boström, kommunikatör på Clownronden
+> Gerda Boström, kommunikatör på Clownronden
 
 ## Donationsflödet i fokus
 
 Donationssidan blev den viktigaste delen och den delen vi la mest krut på. Vi visste att den behövde vara både och enkel känslomässigt engagerande. Genom en hel del intressant research kring UX och beteendepsykologi formulerade vi ett flöde som:
 
 -   gör det enkelt att ge
--   skapar trygghet och förtroende 
--   visar effekt 
+-   skapar trygghet och förtroende 
+-   visar effekt 
 -   väcker känslor och känns meningsfullt
 
 Vi hämtade inspiration från organisationer som Rädda Barnen, Theodora Foundation och Doctors Without Borders men formgav flödet utifrån Clownrondens perspektiv. Målet var inte att kopiera, utan att anpassa beprövad funktion till rätt tonläge.

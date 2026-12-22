@@ -1,6 +1,15 @@
-import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { defineCollection, reference } from 'astro:content';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { categories, type Category } from './data/categories';
+
+/** Säljblock sist på en sida. */
+const cta = z.object({ title: z.string(), text: z.array(z.string()), label: z.string(), href: z.string() });
+/** Beskriver hero-bilden för den som inte ser den. Utelämnas när bilden bara är stämning. */
+const heroAlt = z.string().default('');
+/** Lista i JSON. Ordningen i filen är ordningen på sajten. */
+const list = (path: string) =>
+  file(path, { parser: (text) => JSON.parse(text).map((item: object, order: number) => ({ ...item, order })) });
 
 const artiklar = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/artiklar' }),
@@ -12,15 +21,81 @@ const artiklar = defineCollection({
       /** Egen text i artikellistan. */
       excerpt: z.string().optional(),
       date: z.coerce.date(),
+      categories: z.array(z.enum(Object.keys(categories) as Category[])).default([]),
       author: z.string().optional(),
       hero: image().optional(),
+      heroAlt,
       /** Bild i artikellistan. */
       teaser: image().optional(),
-      /** Säljblock efter artikeln. */
-      cta: z
-        .object({ title: z.string(), text: z.array(z.string()), label: z.string(), href: z.string() })
-        .optional(),
+      cta: cta.optional(),
     }),
 });
 
-export const collections = { artiklar };
+const kund = defineCollection({
+  loader: list('src/content/kunder.json'),
+  schema: z.object({
+    name: z.string(),
+    description: z.string().optional(),
+    industry: z.string().optional(),
+    /** Året samarbetet började. */
+    since: z.number().optional(),
+    order: z.number(),
+  }),
+});
+
+const team = defineCollection({
+  loader: list('src/content/team.json'),
+  schema: ({ image }) =>
+    z.object({ name: z.string(), role: z.string(), email: z.email().optional(), image: image(), order: z.number() }),
+});
+
+const kompetens = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/kompetens' }),
+  schema: z.object({ title: z.string(), description: z.string() }),
+});
+
+const cases = defineCollection({
+  loader: glob({ pattern: '*/index.md', base: './src/content/case' }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      /** Ingress. Används även i listor, och som metabeskrivning om metaDescription saknas. */
+      description: z.string(),
+      metaDescription: z.string().optional(),
+      client: reference('kund'),
+      /** Den som berättar. */
+      author: reference('team'),
+      year: z.number(),
+      /** Löpnummer. Högst visas först i caselistan. */
+      order: z.number(),
+      hero: image(),
+      heroAlt,
+      /** Bild i listor, om det inte ska vara hero-bilden. */
+      teaser: image().optional(),
+      skills: z.array(reference('kompetens')).default([]),
+      /** Punkterna under "Vad det ledde till". */
+      results: z.array(z.string()),
+      cta: cta.optional(),
+    }),
+});
+
+const oldCases = defineCollection({
+  loader: glob({ pattern: '*/index.md', base: './src/content/old-cases' }),
+  schema: ({ image }) =>
+    z.object({ title: z.string(), client: z.string(), description: z.string(), year: z.number(), hero: image(), heroAlt }),
+});
+
+const tjanster = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/tjanster' }),
+  schema: z.object({
+    title: z.string(),
+    /** Kort namn i brödsmulor och sidtitel. */
+    name: z.string(),
+    description: z.string(),
+    cta,
+    articles: z.array(reference('artiklar')).default([]),
+    skills: z.array(reference('kompetens')).default([]),
+  }),
+});
+
+export const collections = { artiklar, case: cases, kompetens, kund, 'old-cases': oldCases, team, tjanster };

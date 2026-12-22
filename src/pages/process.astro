@@ -1,0 +1,86 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Contact from '../components/Contact.astro';
+import Intro from '../components/Intro.astro';
+import Shape from '../components/Shape.astro';
+import Story from '../components/Story.astro';
+import emil from '../assets/portratt/emil.webp';
+
+/** Varje kompetens är [namn, adress under /kompetens]. */
+const steps = [
+  {
+    title: 'Strategi & planering',
+    text: 'Vi ställer rätt frågor och reder ut era behov. Tillsammans sätter vi ramarna och landar i en tydlig och genomtänkt plan för projektet.',
+    skills: [
+      ['Förstudie', 'forstudie'], ['Behovsanalys', 'behovsanalys'], ['Kravspecifikation', 'kravspecifikation'], ['Kommunikationsstrategi', 'kommunikationsstrategi'],
+      ['SEO', 'seo'], ['Workshop', 'workshop'], ['Plattformsval', 'plattformsval'], ['AI-strategi', 'ai-strategi'],
+    ],
+  },
+  {
+    title: 'Design & struktur',
+    text: 'Vi skapar logiska användarflöden och flexibla byggklossar. Snyggt och enkelt för besökaren, smidigt och fritt för er redaktion.',
+    skills: [
+      ['UI/UX-design', 'ui-ux-design'], ['Informationsarkitektur', 'informationsarkitektur'], ['Designsystem', 'designsystem'], ['Tillgänglighet (WCAG)', 'tillganglighet'],
+      ['Prototyping', 'prototyping'], ['Wireframes', 'wireframes'], ['Innehåll & copy', 'innehall-copy'], ['Användartester', 'anvandartester'],
+    ],
+  },
+  {
+    title: 'Utveckling & teknik',
+    text: 'Vi bygger snabb, säker och tillgänglig kod som tål verkligheten. Oavsett om det gäller CMS eller integrationer skapar vi lösningar som håller.',
+    skills: [
+      ['Integrationer', 'integrationer'], ['API-utveckling', 'api-utveckling'], ['Prestandaoptimering', 'prestandaoptimering'],
+      ['CRM-integrationer', 'crm-integrationer'], ['Kopplingar', 'api-kopplingar'], ['Utvecklingsstöd', 'utvecklingsstod'],
+    ],
+  },
+  {
+    title: 'Lansering & förvaltning',
+    text: 'Lanseringen är bara början. Vi finns kvar som er långsiktiga partner med trygg support och löpande vidareutveckling.',
+    skills: [
+      ['Förvaltning', 'forvaltning'], ['Hosting & drift', 'hosting-drift'], ['Säkerhet', 'sakerhet'], ['Övervakning', 'overvakning'],
+      ['Underhåll & support', 'underhall-support'], ['Webbanalys', 'webbanalys'], ['Konverteringsoptimering', 'konverteringsoptimering'], ['Utbildning', 'utbildning'],
+    ],
+  },
+];
+---
+
+<Layout
+  title="Process | Odd Hill"
+  description="Vi sätter riktning tidigt, håller ihop processen och finns nära hela vägen. Så jobbar vi, från strategi och design till utveckling och förvaltning."
+  shape
+>
+  <Intro eyebrow="Era behov först. Lösningen sen." title="Det blir bättre när man gör det tillsammans">
+    <p>
+      Ni vet vad ni behöver och varför. Tillsammans reder vi ut hur. Vi sätter riktning tidigt, håller ihop processen och finns nära hela vägen. För uppgiften får gärna vara svår. Samarbetet ska inte vara det.
+    </p>
+  </Intro>
+
+  <ol class="px-gutter pt-part">
+    {
+      steps.map(({ title, text, skills }, i) => (
+        <li class="grid gap-part border-b-2 border-blue-accent py-part md:grid-cols-[1fr_2fr]">
+          <span aria-hidden="true" class="reveal text-[16rem] leading-[0.8] font-semibold text-paper/50 [--reveal-scale:0.4] md:text-[41vw]">{i + 1}</span>
+          <div class="reveal">
+            <h2 class="text-large font-normal">{title}</h2>
+            <p class="mt-4 text-lead">{text}</p>
+            <h3 class="mt-6 text-body font-normal">Vi hjälper ofta till med:</h3>
+            <ul class="mt-4 text-body sm:columns-2">
+              {skills.map(([label, slug]) => (
+                <li class="break-inside-avoid border-l-2 border-blue-deep py-2 pl-6">
+                  <a href={`/kompetens/${slug}`} class="underline decoration-ink/30 decoration-1 underline-offset-4 hover:decoration-ink">{label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+
+  <div class="relative">
+    <Shape />
+    <Story side="left" title="Processen är genvägen till nöjda användare" image={emil} name="Emil Seres" role="UX Designer">
+      Snabba lösningar missar ofta målet. När vi tar oss tiden att förstå behoven i varje steg bygger vi inte bara snygga gränssnitt – vi skapar lösningar som gör vardagen enklare för er och mer värdefull för era slutkunder.
+    </Story>
+    <Contact />
+  </div>
+</Layout>

@@ -1,0 +1,64 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import CaseRow from '../../components/CaseRow.astro';
+import Contact from '../../components/Contact.astro';
+import Cta from '../../components/Cta.astro';
+import PageHero from '../../components/PageHero.astro';
+import { getCases, getClients, getSkills } from '../../data/content';
+
+export async function getStaticPaths() {
+  const cases = await getCases();
+  return (await getSkills()).map((skill) => ({
+    params: { slug: skill.id },
+    props: { skill, cases: cases.filter(({ data }) => data.skills.some(({ id }) => id === skill.id)) },
+  }));
+}
+
+const { skill, cases } = Astro.props;
+const { title, description } = skill.data;
+const { Content } = await render(skill);
+const [skills, clients] = [await getSkills(), await getClients()];
+---
+
+<Layout title={`${title} | Odd Hill`} description={description} noindex>
+  <PageHero
+    size="small"
+    title={title}
+    lede={description}
+    crumbs={[{ label: 'Hem', href: '/' }, { label: 'Kompetenser', href: '/kompetenser' }, { label: title }]}
+  />
+  <div class="px-gutter pt-part">
+    <div class="prose mx-0"><Content /></div>
+  </div>
+  <section class="px-gutter pt-section">
+    <h2 class="caption">Case inom området</h2>
+    {cases.map((entry) => <CaseRow entry={entry} year />)}
+    {!cases.length && <p class="mt-6 text-body">Tyvärr finns det inga case inom detta område ännu.</p>}
+  </section>
+  <Cta
+    white
+    title="Behöver ni hjälp inom det här området?"
+    text={['Berätta vad ni vill lösa, så säger vi ärligt om vi är rätt byrå för det.']}
+    label="Prata med oss"
+    href="/kontakta-oss"
+  />
+  <section class="px-gutter pt-section">
+    <h2 class="caption">Bläddra vidare</h2>
+    <div class="mt-6 grid gap-part md:grid-cols-2">
+      <div>
+        <h3 class="text-large font-medium">Efter kompetens</h3>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {skills.map(({ id, data }) => <li><a href={`/kompetens/${id}`} aria-current={id === skill.id ? 'page' : undefined} class="tag">{data.title}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-large font-medium">Efter kund</h3>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {clients.map(({ id, data }) => <li><a href={`/kund/${id}`} class="tag">{data.name}</a></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+  <Contact />
+</Layout>

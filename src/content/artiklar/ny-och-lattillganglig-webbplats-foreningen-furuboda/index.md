@@ -3,6 +3,7 @@ title: "Ny och lättillgänglig webbplats åt föreningen Furuboda"
 description: "Den ideella föreningen Furuboda behövde en webbplats som på ett bra sätt kunde visa deras breda verksamhet. Organisationens huvudsyfte är att verka för att människor med funktionsnedsättning ska kunna bli självständiga och delaktiga i samhället. Under föreningens sextio år långa historia har verksamheten vuxit till att bli väldigt omfattande. Hur skapar man överblick och ett intuitivt gränssnitt för en webbplats när allt innehåll är lika angeläget och viktigt?"
 excerpt: "Hur skapar man överblick och ett intuitivt gränssnitt för ett omfattande innehåll, där allt är lika angeläget och viktigt?"
 date: 2021-02-11
+categories: ["ovrigt","tillganglighet"]
 author: "Anders Widell"
 hero: "./old-article-12-47a11a.jpg"
 teaser: "./old-article-12-9fe7af.jpg"

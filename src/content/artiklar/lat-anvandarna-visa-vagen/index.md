@@ -3,6 +3,7 @@ title: "Låt användarna visa vägen"
 description: "I dagens digitala landskap behöver design vara mer än bara visuellt tilltalande. Skall den vara interaktiv måste den även vara funktionell och bidra till att gränssnittet är lätt att använda. Och i många fall kan detta vara avgörande för affärerna. Men hur skapar man sådan design?"
 excerpt: "Hur tar man fram digital gränssnittsdesign som både älskas av användarna och är bra för affärerna?"
 date: 2024-02-06
+categories: ["design-ux-ui"]
 author: "Anders Widell"
 hero: "./ucd-bebe12.webp"
 teaser: "./ucd-small-0344d4.webp"
@@ -26,7 +27,7 @@ Designprocessen kan delas in i fyra tydliga steg som kan upprepas antingen från
 
 ### 1\. Kontextanalys
 
-I det första steget försöker man förstå i vilket sammanhang som användarna kommer att använda lösningen. Vem är de tilltänkta användarna och hur kommer de att tillämpa lösningen?  Svaren på de frågorna får man genom att studera potentiella användare.
+I det första steget försöker man förstå i vilket sammanhang som användarna kommer att använda lösningen. Vem är de tilltänkta användarna och hur kommer de att tillämpa lösningen?  Svaren på de frågorna får man genom att studera potentiella användare.
 
 ### 2\. Behovsanalys
 
@@ -42,7 +43,7 @@ Efter att en prototyp (eller wireframe) har tagits fram frågas potentiella anv�
 
 <figure>
 
-![](./ucd-process-50fd85.png)
+![Processen i fyra steg: kontextanalys, behovsanalys, design och utvärdering. Pilar visar att man kan gå tillbaka från utvärderingen till de tidigare stegen](./ucd-process-50fd85.png)
 
 <figcaption>Schematisk illustration över den användarcentrerade designprocessens fyra steg som visar hur processen kan upprepas från början eller från steg två eller tre.</figcaption>
 
@@ -68,6 +69,6 @@ De flesta produkter och tjänster måste som regel utvecklas för att fortsätta
 
 ## Sammanfattning
 
-Användarcentrerad design är mer än ett arbetssätt. Det är en filosofi som strävar att ta fram mer “mänskliga” lösningar. Genom att prioritera empati, användar-research, prototyper, testning och löpande feedback kan man ta fram lösningar som användarna älskar. Med dagens hårda konkurrens måste produkt eller tjänst kunna erbjuda en riktigt bra användarupplevelse om den ska bli framgångsrik. Det uppnås genom användarcentrerad design.
+Användarcentrerad design är mer än ett arbetssätt. Det är en filosofi som strävar att ta fram mer ”mänskliga” lösningar. Genom att prioritera empati, användar-research, prototyper, testning och löpande feedback kan man ta fram lösningar som användarna älskar. Med dagens hårda konkurrens måste produkt eller tjänst kunna erbjuda en riktigt bra användarupplevelse om den ska bli framgångsrik. Det uppnås genom användarcentrerad design.
 
 </aside>

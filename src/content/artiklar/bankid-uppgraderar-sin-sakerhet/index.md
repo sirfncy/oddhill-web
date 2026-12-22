@@ -1,8 +1,9 @@
 ---
 title: "BankID uppgraderar sin säkerhet"
-description: "Snart kommer BankID-inloggning med personnummer vara ett minne blott. Från och med 1 maj 2024 kommer så kallad “säker start” vara ett krav för alla aktörer som använder BankID i sina e-tjänster. Syftet är att försvåra telefonbedrägerier."
+description: "Snart kommer BankID-inloggning med personnummer vara ett minne blott. Från och med 1 maj 2024 kommer så kallad ”säker start” vara ett krav för alla aktörer som använder BankID i sina e-tjänster. Syftet är att försvåra telefonbedrägerier."
 excerpt: "2025 blir säker start obligatorisk för alla som använder BankID i sina e-tjänster."
 date: 2024-01-22
+categories: ["teknologi"]
 hero: "./bankid-4c664a.jpg"
 teaser: "./bankid-small-3fbafd.jpg"
 ---

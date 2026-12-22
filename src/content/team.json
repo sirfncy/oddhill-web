@@ -1,0 +1,77 @@
+[
+  {
+    "id": "eva-kronfalt-thorvinger",
+    "name": "Eva Kronfält Thorvinger",
+    "role": "VD",
+    "email": "eva.kronfalt@oddhill.se",
+    "image": "../assets/team/ev-e3c327.jpg"
+  },
+  {
+    "id": "therese-vorbau",
+    "name": "Therese Vorbau",
+    "role": "Projektledare",
+    "email": "therese.vorbau@oddhill.se",
+    "image": "../assets/team/the-ddae3e.jpg"
+  },
+  {
+    "id": "ola-frick",
+    "name": "Ola Frick",
+    "role": "Designer & Brand Lead",
+    "email": "ola.frick@oddhill.se",
+    "image": "../assets/team/ol-b57318.jpg"
+  },
+  {
+    "id": "sebastian-larsson",
+    "name": "Sebastian Larsson",
+    "role": "Utvecklare",
+    "email": "sebastian.larsson@oddhill.se",
+    "image": "../assets/team/seb-5b9b06.jpg"
+  },
+  {
+    "id": "emil-seres",
+    "name": "Emil Seres",
+    "role": "Designer",
+    "email": "emil.seres@oddhill.se",
+    "image": "../assets/team/em-a48fa3.jpg"
+  },
+  {
+    "id": "oliver-nilsson",
+    "name": "Oliver Nilsson",
+    "role": "Utvecklare",
+    "email": "oliver.nilsson@oddhill.se",
+    "image": "../assets/team/oli-78c11b.jpg"
+  },
+  {
+    "id": "rickard-thomsen",
+    "name": "Rickard Thomsen",
+    "role": "Utvecklare",
+    "image": "../assets/team/bildbankoriginalolagreenscreen-b22a61.webp"
+  },
+  {
+    "id": "alex-pedersen",
+    "name": "Alex Pedersen",
+    "role": "Utvecklare",
+    "image": "../assets/team/placeholder-3e13da.webp"
+  },
+  {
+    "id": "jenny-demicheva",
+    "name": "Jenny Demicheva",
+    "role": "Utvecklare",
+    "email": "jenny.demicheva@oddhill.se",
+    "image": "../assets/team/jen-4fbecc.jpg"
+  },
+  {
+    "id": "mohamad-rashid",
+    "name": "Mohamad Rashid",
+    "role": "Utvecklare",
+    "email": "mohamad.rashid@oddhill.se",
+    "image": "../assets/team/rash-b07a42.jpg"
+  },
+  {
+    "id": "muhammad-saad",
+    "name": "Muhammad Saad",
+    "role": "Utvecklare",
+    "email": "muhammad.saad@oddhill.se",
+    "image": "../assets/team/saa-df5df8.jpg"
+  }
+]

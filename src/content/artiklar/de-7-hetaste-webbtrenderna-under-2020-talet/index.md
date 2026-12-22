@@ -2,6 +2,7 @@
 title: "De 7 hetaste webbtrenderna under 2020-talet"
 description: "Trender kommer och går, men vilka består?"
 date: 2020-02-12
+categories: ["ovrigt"]
 hero: "./old-article-03-c31d29.jpg"
 teaser: "./old-article-03-1d5a00.jpg"
 ---
@@ -10,7 +11,7 @@ teaser: "./old-article-03-1d5a00.jpg"
 
 Vi har länge pratat om att göra den digitala upplevelsen mer personlig. Man ska bli presenterad med rätt, relevant innehåll beroende på vem man är och vad man gillar. Design, baserat på vad man gillar har det dock pratats väldigt lite om. Netflix har provat en variant av det ett tag där man baserat på preferens från tidigare sedda filmer blir promotad med en viss typ av bilder för nya filmer.
 
-Men hur kan design bli mer personlig? Det leder oss in på den första trendspaningen: dark mode. Detta är en vattendelare på vårt egna kontor. Vad är dark mode? Kanske känner du igen valet från din mobiltelefon? Det innebär att du kan välja en mörk istället för en ljus bakgrund. Somliga av de bevandrade inom design säger att det är lättare att få element att “poppa” mot en mörk bakgrund. Och det är just poppandet man vill åt. Vi snackar om att nå ut i bruset, kanske mest från sociala medier och digital marknadsföring i allmänhet. Men när måste även våra sajter “poppa” för att vi ska vara attraktivare för besökaren, få dem att stanna längre på sajten och slutligen konvertera?
+Men hur kan design bli mer personlig? Det leder oss in på den första trendspaningen: dark mode. Detta är en vattendelare på vårt egna kontor. Vad är dark mode? Kanske känner du igen valet från din mobiltelefon? Det innebär att du kan välja en mörk istället för en ljus bakgrund. Somliga av de bevandrade inom design säger att det är lättare att få element att ”poppa” mot en mörk bakgrund. Och det är just poppandet man vill åt. Vi snackar om att nå ut i bruset, kanske mest från sociala medier och digital marknadsföring i allmänhet. Men när måste även våra sajter ”poppa” för att vi ska vara attraktivare för besökaren, få dem att stanna längre på sajten och slutligen konvertera?
 
 Dark mode är inget nytt fenomen. På 90-talet var det väldigt populärt att göra sajter med svart bakgrund. Under större delen av 2000-talet har det dock varit det ljusa som fått dominera. En sajt ska upplevas, ljus, välkomnande, positiv. Men med vår ökade användning av mobiltelefoner och tablets med en mycket mindre skärm kan det vara mer användarvänligt att använda en mörk bakgrund för tydligare hjälpa besökaren till en bättre upplevelse.
 
@@ -52,7 +53,7 @@ Det pratas om att mobilerna år 2030 är ersatta av wearables. Fundera på vad d
 
 ## 6\. AI
 
-Vi har pratat om AI som trend i flera år nu. Men det är först nu som det kan börja användas riktigt effektfullt, på gott och ont.  Hur då? Jo, tack vare uthållig användning matas AI med mer och mer data och blir därför smartare.
+Vi har pratat om AI som trend i flera år nu. Men det är först nu som det kan börja användas riktigt effektfullt, på gott och ont. Hur då? Jo, tack vare uthållig användning matas AI med mer och mer data och blir därför smartare.
 
 Och hur kommer då AI att användas under 2020-talet? Det är nu det börjar bli riktigt intressant… Genom att identifiera vem du är kommer AI kunna crawla hela internet med information om dig, var du bor, vem du är på social media, vad du gillar, vad du inte gillar, vem är dina vänner och vad gillar dem, vad syns på dina uppladdade bilder, vilka är dina varumärkes preferenser, vilken bil kör du etc. Baserat på detta kommer AI på en bråkdels sekund ha en full profil av hela din personlighet. Tänk när e-handeln börjar anamma denna tekniken fullt ut. De kommer göra det i princip omöjligt för dig att lämna din varukorg och avbryta ditt köp därför att de vet exakt vad du går igång på och vilka knappar de ska trycka för att få dig dit de vill.
 
@@ -66,8 +67,8 @@ Slutsatsen är att om inte ditt företag har en plan för hur man ska integrera 
 
 Som nämnt tidigare tog GDPR oss med storm. Snart kommer en ny cookie-lag efter beslut i EU-domstolen förra året. Nytt är två saker:
 
-1.  Besökaren måste ge ett aktivt medgivande till att du som sajtägare får samla cookies om besökaren. Det innebär att möjligheten för till exempel re-marketing blir begränsad då detta inte få laddas in utan det aktiva medgivande. Samma sak gäller tracking över lag på sajten. Cookies som anses tekniskt nödvändiga för att besöka sajten är undantaget.
-2.  Som besökare ska jag specifikt kunna slå av och på de cookies jag ger medgivande om att lämna ifrån mig.
+1. Besökaren måste ge ett aktivt medgivande till att du som sajtägare får samla cookies om besökaren. Det innebär att möjligheten för till exempel re-marketing blir begränsad då detta inte få laddas in utan det aktiva medgivande. Samma sak gäller tracking över lag på sajten. Cookies som anses tekniskt nödvändiga för att besöka sajten är undantaget.
+2. Som besökare ska jag specifikt kunna slå av och på de cookies jag ger medgivande om att lämna ifrån mig.
 
 Under 2020-talet tror vi att man kommer se mpnga fler lagar och restriktioner för hur data får lov att användas.
 

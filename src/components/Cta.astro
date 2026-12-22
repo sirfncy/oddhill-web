@@ -1,0 +1,13 @@
+---
+import ArrowLink from './ArrowLink.astro';
+interface Props { title: string; text: string[]; label: string; href: string; white?: boolean }
+const { title, text, label, href, white } = Astro.props;
+---
+
+<section class:list={['reveal mx-gutter mt-section rounded-3xl border border-dashed border-ink p-6 md:p-part', white ? 'bg-paper' : 'bg-blue-deep']}>
+  <div class="max-w-3xl">
+    <h2 class="text-subheading font-medium">{title}</h2>
+    {text.map((paragraph) => <p class="mt-4 text-body">{paragraph}</p>)}
+    <ArrowLink href={href} class="mt-4">{label}</ArrowLink>
+  </div>
+</section>

@@ -3,6 +3,7 @@ title: "Vad är användarskapat innehåll och varför är det viktigt?"
 description: "Trovärdighet i digitala medier är ett stort problem. Ett dystert resultat av en ökande ström av fejkade nyheter, sofistikerade bedrägerier och påverkanskampanjer. Att marknadsföra saker och bygga förtroende för ett varumärke är både dyrt och svårt. För hur ska folk våga lita på vad företagen säger idag? Men andra användare precis som en själv är en annan femma."
 excerpt: "Att låta användarna skapa innehållet på webbplatsen har många fördelar. Inte bara sparar det tid och pengar, det upplevs även som mer äkta och trovärdigt."
 date: 2023-12-14
+categories: ["design-ux-ui"]
 author: "Anders Widell"
 hero: "./artikel-ugc-e40b5f.jpg"
 teaser: "./artikel-ugc-small-805139.jpg"
@@ -20,7 +21,7 @@ Poängen med UGC är att det av de flesta upplevs som mer äkta, relaterbart och
 
 ## Relaterbarhet
 
-Användare i allmänhet är mer benägna att knyta an till innehåll skapat av likasinnade helt vanliga människor. Kan man identifiera sig med personen ifråga blir det också lättare att se sig själv i samma situation. Man känner igen sig och tänker att “det där kunde ju vara jag”. Relaterbarhet bidrar till att skapa engagemang och bygga förtroende hos målgruppen.
+Användare i allmänhet är mer benägna att knyta an till innehåll skapat av likasinnade helt vanliga människor. Kan man identifiera sig med personen ifråga blir det också lättare att se sig själv i samma situation. Man känner igen sig och tänker att ”det där kunde ju vara jag”. Relaterbarhet bidrar till att skapa engagemang och bygga förtroende hos målgruppen.
 
 ## Innehåll till låg kostnad
 
@@ -46,6 +47,6 @@ En stor mängd användargenererat innehåll över en stor bredd av relevanta äm
 
 ## Sammanfattning
 
-Användarskapat innehåll är viktigt för det knyter an till behoven  och preferenserna hos dagens mogna digitala användare. Det skapar engagemang, signalerar förtroende och påverkar köpbeslut. Dessutom är det SEO-vänligt, kostnadseffektivt och bygger långsiktiga kundrelationer.
+Användarskapat innehåll är viktigt för det knyter an till behoven och preferenserna hos dagens mogna digitala användare. Det skapar engagemang, signalerar förtroende och påverkar köpbeslut. Dessutom är det SEO-vänligt, kostnadseffektivt och bygger långsiktiga kundrelationer.
 
 </aside>

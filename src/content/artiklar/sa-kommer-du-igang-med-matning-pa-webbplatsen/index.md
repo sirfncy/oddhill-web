@@ -3,6 +3,7 @@ title: "Så kommer du igång med mätning på webbplatsen"
 description: "Företagets hemsida är på plats och förväntningarna är skyhöga. Men för att veta hur bra den presterar behöver man mäta. Men det här med mätning kan vara en djungel. Här är det viktigaste du behöver känna till."
 excerpt: "Men det här med mätning kan vara en djungel. Här är det viktigaste du behöver känna till."
 date: 2022-02-04
+categories: ["ovrigt","teknologi"]
 author: "Anders Widell"
 hero: "./article-matning-89a955.png"
 teaser: "./article-matning-89a955.png"
@@ -48,15 +49,15 @@ Det viktiga här är att väga värdet av den data man skulle få ut mot den tid
 
 ## Att titta på resultatet
 
-Det finns lite olika verktyg som kan hjälpa till att visualisera mätdata med grafer och liknande så att den blir enklare att förstå. Googles verktyg [Data Studio](https://datastudio.google.com/) är en sådan plattform. Med den kan man skräddarsy en interaktiv och “levande” dashboard som ständigt läser in ny data. Det finns många liknande redskap som integrerar mot Google Analytics och liknande plattformar.
+Det finns lite olika verktyg som kan hjälpa till att visualisera mätdata med grafer och liknande så att den blir enklare att förstå. Googles verktyg [Data Studio](https://datastudio.google.com/) är en sådan plattform. Med den kan man skräddarsy en interaktiv och ”levande” dashboard som ständigt läser in ny data. Det finns många liknande redskap som integrerar mot Google Analytics och liknande plattformar.
 
 Hur ofta man ska utvärdera den mätdata som samlats in beror på verksamheten och hur pass kritisk datan är. Låt oss säga att man kommer fram till att det är lagom att göra sin analys vid varje månadsslut. Vid varje månadsslut tittar man på den gångna månaden, ser vilka slutsatser som kan dras, vilka åtgärder som behöver göras och implementerar dem. På det sättet skapar man cykler eller iterationer, där man stegar sig fram mot ett allt bättre resultat.
 
-1.  Datainsamlingsperiod
-2.  Analys
-3.  Slutsatser
-4.  Actions
-5.  Ny cykel
+1. Datainsamlingsperiod
+2. Analys
+3. Slutsatser
+4. Actions
+5. Ny cykel
 
 ## Att mäta är att veta
 

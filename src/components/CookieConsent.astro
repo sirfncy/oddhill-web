@@ -1,0 +1,109 @@
+---
+const options = [
+  { name: 'statistik', label: 'Statistik', text: 'Google Analytics visar hur webbplatsen används.' },
+  { name: 'marknadsforing', label: 'Marknadsföring', text: 'LinkedIn visar om våra annonser leder hit.' },
+];
+const button = 'grow cursor-pointer rounded-3xl border border-ink px-4 py-2 transition-colors hover:bg-blue-light';
+---
+
+{/* Mätskripten laddas först när besökaren har sagt ja. Valet går att ändra från sidfoten. */}
+<section id="cookieval" hidden tabindex="-1" aria-labelledby="cookieval-rubrik" class="fixed inset-x-2 bottom-2 z-50 ml-auto max-h-[calc(100dvh-1rem)] max-w-xl overflow-y-auto rounded-3xl border border-ink/60 bg-paper p-4 md:p-6 print:hidden">
+  <h2 id="cookieval-rubrik" class="text-lead font-medium">Får vi använda cookies?</h2>
+  <p class="mt-2">
+    Vi vill se hur webbplatsen används och om vår marknadsföring fungerar. Läs mer <a href="/cookies" class="underline underline-offset-4">om cookies</a> och i vår <a href="/integritetspolicy" class="underline underline-offset-4">integritetspolicy</a>.
+  </p>
+  <form class="mt-4">
+    <fieldset hidden class="mb-4 space-y-2">
+      <legend class="sr-only">Välj cookies</legend>
+      <p><strong class="font-medium">Nödvändiga</strong> är alltid på. Webbplatsen sparar bara ditt cookieval.</p>
+      {
+        options.map(({ name, label, text }) => (
+          <label class="flex items-start gap-2">
+            <input type="checkbox" name={name} class="mt-1 size-5 shrink-0 accent-navy" />
+            <span><strong class="font-medium">{label}.</strong> {text}</span>
+          </label>
+        ))
+      }
+      <button type="submit" value="valda" class:list={[button, 'mt-2 w-full']}>Spara mina val</button>
+    </fieldset>
+    <div class="flex flex-wrap gap-2">
+      <button type="submit" value="inga" class={button}>Bara nödvändiga</button>
+      <button type="submit" value="alla" class={button}>Acceptera alla</button>
+      <button type="button" aria-expanded="false" class="grow cursor-pointer px-4 py-2 underline underline-offset-4">Inställningar</button>
+    </div>
+  </form>
+</section>
+
+<script>
+  import { tracking } from '../data/site';
+  type Choice = { statistik: boolean; marknadsforing: boolean; tid: number };
+
+  const box = document.querySelector<HTMLElement>('#cookieval')!;
+  const form = box.querySelector('form')!;
+  const options = box.querySelector('fieldset')!;
+  const toggle = box.querySelector<HTMLButtonElement>('[aria-expanded]')!;
+  const year = 365 * 24 * 60 * 60 * 1000;
+
+  // Frågan ställs igen efter ett år.
+  const saved = (): Choice | null => {
+    const choice = JSON.parse(localStorage.getItem('cookieval') ?? 'null');
+    return choice && Date.now() - choice.tid < year ? choice : null;
+  };
+  const load = (src: string) => document.head.append(Object.assign(document.createElement('script'), { src, async: true }));
+  const expand = (open: boolean) => {
+    options.hidden = !open;
+    toggle.ariaExpanded = String(open);
+  };
+
+  function start({ statistik, marknadsforing }: Choice) {
+    if (!location.hostname.endsWith(tracking.host)) return;
+    const page = window as unknown as Record<string, unknown[]>;
+    if (statistik) {
+      page.dataLayer = [];
+      // Google läser det inbyggda arguments-objektet, inte en vanlig lista.
+      const gtag = function (..._: unknown[]) { page.dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', tracking.google);
+      load(`https://www.googletagmanager.com/gtag/js?id=${tracking.google}`);
+    }
+    if (marknadsforing) {
+      page._linkedin_data_partner_ids = [tracking.linkedin];
+      load('https://snap.licdn.com/li.lms-analytics/insight.min.js');
+    }
+  }
+
+  // Sidan blir lika mycket längre som frågan är hög, så att den inte täcker sidfoten.
+  new ResizeObserver(() => document.documentElement.style.setProperty('--cookieval', `${box.offsetHeight}px`)).observe(box);
+
+  toggle.addEventListener('click', () => expand(toggle.ariaExpanded !== 'true'));
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const { value } = event.submitter as HTMLButtonElement;
+    const allow = (name: string) => value === 'alla' || (value === 'valda' && new FormData(form).has(name));
+    const before = saved();
+    const choice = { statistik: allow('statistik'), marknadsforing: allow('marknadsforing'), tid: Date.now() };
+    localStorage.setItem('cookieval', JSON.stringify(choice));
+    box.hidden = true;
+    if (!before) return start(choice);
+    // Skripten går inte att stoppa när de väl är igång, så ett ändrat val börjar om från en ny sidladdning.
+    for (const [name] of document.cookie.split('; ').map((cookie) => cookie.split('='))) {
+      if (/^(_ga|li_|ln_)/.test(name)) document.cookie = `${name}=; Max-Age=0; Path=/; Domain=${tracking.host}`;
+    }
+    location.reload();
+  });
+
+  for (const button of document.querySelectorAll('[data-cookieval]')) {
+    button.addEventListener('click', () => {
+      const choice = saved();
+      form.querySelectorAll<HTMLInputElement>('[type=checkbox]').forEach((input) => (input.checked = !!choice?.[input.name as keyof Choice]));
+      expand(true);
+      box.hidden = false;
+      box.focus();
+    });
+  }
+
+  const choice = saved();
+  if (choice) start(choice);
+  else box.hidden = false;
+</script>

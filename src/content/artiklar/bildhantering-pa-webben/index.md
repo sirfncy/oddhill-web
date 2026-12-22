@@ -3,6 +3,7 @@ title: "Bildhantering på webben"
 description: "Att hantera bilder på sin hemsida kan vara knepigt för de ovana. Som med allt annat är det däremot inte svårt när man väl lärt sig det. Om bilderna är i fel format, väger för mycket eller är beskurna på ett felaktigt sätt kan det få förödande konsekvenser. Inte bara för det visuella intrycket hos besökaren, utan också för din SEO-placering då sökmotorerna anser att hemsidan inte håller tillräckligt hög kvalité."
 excerpt: "Att hantera bilder på sin hemsida kan vara knepigt för de ovana. Denna guide underlättar din bildhantering."
 date: 2020-05-13
+categories: ["design-ux-ui"]
 author: "Emil Seres"
 hero: "./old-article-07-34fc16.jpg"
 teaser: "./old-article-07-18046a.jpg"
@@ -60,7 +61,7 @@ Det är också viktigt att inte beskära bilden på ett opassande sätt som till
 
 ### Program
 
-För professionellt bruk av bildredigering är [Adobe Photoshop](https://www.adobe.com/se/products/photoshop.html?gclid=EAIaIQobChMIgpDWiZ-w6QIVw4ayCh2TJAi7EAAYASAAEgK9O_D_BwE&sdid=8JD95K3M&mv=search&ef_id=EAIaIQobChMIgpDWiZ-w6QIVw4ayCh2TJAi7EAAYASAAEgK9O_D_BwE:G:s&s_kwcid=AL!3085!3!393367673656!e!!g!!adobe%20photoshop) fortfarande det mest populära. Dess komplexitet skrämmer dock iväg många, och därför är [Adobe Lightroom](https://www.adobe.com/se/products/photoshop-lightroom.html?gclid=EAIaIQobChMIzvDvnJ-w6QIVRJSyCh0TPghZEAAYASAAEgKdevD_BwE&sdid=8JD95K3M&mv=search&ef_id=EAIaIQobChMIzvDvnJ-w6QIVRJSyCh0TPghZEAAYASAAEgKdevD_BwE:G:s&s_kwcid=AL!3085!3!393367672930!e!!g!!adobe%20lightroom) på väg att ta över tronen. Ett program som har fångat vår uppmärksamhet på sistone är [Affinity Photo](https://docs.google.com/document/d/1dn63Vz2ti2XpdvgzHTtN7RW_iSvqEW3KeU6b7xusBLU/edit#), som dock enbart finns till Mac, men som är ett betydligt enklare och billigare program än både Lightroom och Photoshop.
+För professionellt bruk av bildredigering är [Adobe Photoshop](https://www.adobe.com/se/products/photoshop.html) fortfarande det mest populära. Dess komplexitet skrämmer dock iväg många, och därför är [Adobe Lightroom](https://www.adobe.com/se/products/photoshop-lightroom.html) på väg att ta över tronen. Ett program som har fångat vår uppmärksamhet på sistone är [Affinity Photo](https://www.affinity.studio/photo-editing-software), som dock enbart finns till Mac, men som är ett betydligt enklare och billigare program än både Lightroom och Photoshop.
 
 Det finns en uppsjö av bildredigeringsprogram både till datorn och online. Redigeringen som behövs för att webbanpassa en bild kan göras i samtliga, och därmed blir det en personlig preferens vilken som används.
 
@@ -74,7 +75,7 @@ Om du saknar motivet du behöver finns det riktigt bra stockbilder på nätet. D
 
 [Pikwizard.com](https://pikwizard.com)
 
-[Pexel.com](https://www.pexel.com)
+[Pexels.com](https://www.pexels.com)
 
 [Pixabay.com](https://www.pixabay.com)
 
