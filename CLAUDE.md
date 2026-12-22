@@ -63,6 +63,7 @@ Sajten är statiska filer i `dist/`. Den som ska ligga på oddhill.se behöver e
 
 - visar `/om-oss` från `om-oss.html`. Testa `/artiklar`, `/tjanster` och `/casestudies` först, för de finns både som fil och som mapp.
 - svarar med `404.html` och status 404 på okända adresser.
-- skickar vidare gamla adresser med 301, och antingen från eller till www. `site` i `astro.config.mjs` ska stämma med valet.
+- skickar vidare antingen från eller till www. `site` i `astro.config.mjs` ska stämma med valet.
+- skickar vidare gamla adresser med 301: `/sv` och `/sv/*`, adresser med avslutande snedstreck, `/team/*`, `/testimonials/*` och `/case-category/*`. Läs också ut de vidarekopplingar som är inlagda i Webflow innan den sajten stängs.
 - sparar `/_astro/*` länge i cachen. Filnamnen ändras när innehållet gör det.
 - skickar de skydd som inte går att lägga i sidan: `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin` och `Content-Security-Policy: frame-ancestors 'self'`.
