@@ -21,9 +21,9 @@ Varje push till `main` publicerar en förhandsvisning på https://sirfncy.github
   - `kompetens/<slug>.md` och `tjanster/<slug>.md`: en fil per sida.
   - `kunder.json` och `team.json`: listor. Ordningen i filen är ordningen på sajten.
 - `src/pages/`: sidorna. Texterna på startsidan, tjänster, process, om oss, LIA och kontakt står i sidans egen fil. Rena textsidor, som cookies och integritetspolicy, är Markdown med `layouts/Text.astro`.
-- `src/data/site.ts`: menyer, adress, sociala länkar, kontaktperson och id:n för mätning.
+- `src/data/site.ts`: menyer, adress, sociala länkar, kontaktperson och id:n för mätning. Länkarna i `nav` syns i sidhuvudet från `lg`, och på alla skärmar bakom knappen Meny.
 - `src/styles/global.css`: färger, textstorlekar och avstånd som tokens, `.prose` och `.labelled` för Markdown, och klasserna `reveal` och `drift` för rörelse.
-- `src/components/`: `Intro` och `PageHero` är sidhuvuden, `Story` och `Quote` är text med person, `Card` är listkortet, `CaseTiles` är kundbilderna i kolumner, `Form` och `Field` är formulär, `Cta` och `Contact` avslutar sidor.
+- `src/components/`: `Intro` och `PageHero` är sidhuvuden, `Story` och `Quote` är text med person, `Card` är listkortet, `LinkCard` är det vita kortet på Kunder och Tjänster, `CaseRow` är raden med ett case, `CaseTiles` är kundbilderna i kolumner, `Form` och `Field` är formulär, `Cta` och `Contact` avslutar sidor.
 - `src/layouts/Campaign.astro`: kampanjsidor med formulär, som `/webbanalys` och `/kampanj---flerval`. De har `noindex` och länkas inte från sajten.
 - `scripts/`: bildstorlekar och den lokala mottagaren för formulär.
 
@@ -35,6 +35,7 @@ Varje push till `main` publicerar en förhandsvisning på https://sirfncy.github
 - Bilder läggs i `src/` som original (JPG, PNG eller webp) och visas med `<Image>` från `astro:assets`. Bygget gör webp i rätt storlekar av dem. Lägg inte innehållsbilder i `public/`.
 - Delningsbilden är undantaget och blir JPG, se `src/data/share.ts`.
 - Säkerhetspolicyn i `astro.config.mjs` stoppar allt som inte är vårt eget. En ny tjänst, till exempel en inbäddad film, karta eller ett mätskript, måste läggas till där. Den gäller bara i det färdiga bygget. Skriv inte `style="…"` i HTML, det stoppas också.
+- Knappar: `button` är vit. `button-dark` är svart och till för det viktigaste valet, som att skicka ett formulär. Använd den högst en gång bland knappar som står tillsammans. Knapparna i cookiefrågan ska se likadana ut, så att inget val lyfts fram.
 - Ett kort där hela ytan går att klicka på: klassen `covering` på länken i rubriken, och `group relative` på kortet.
 - En sida med `noindex` ska också undantas från sajtkartan i `astro.config.mjs`.
 - Informativa bilder ska ha alt-text på svenska. Dekorativa bilder, och bilder bredvid en rubrik som säger samma sak, ska ha `alt=""`.
@@ -46,8 +47,10 @@ Varje push till `main` publicerar en förhandsvisning på https://sirfncy.github
 
 ## Lägga till innehåll
 
-- **Artikel:** `title` och `date` är obligatoriska. `description` används som ingress, i artikellistan och som metabeskrivning, så skriv den alltid. `excerpt` ger artikellistan en egen text. Faktaruta skrivs som `<aside>` och bild med bildtext som `<figure>`, med tomma rader runt Markdown-innehållet. Säljrutan (`cta`) hamnar sist, eller där det står `<!-- cta -->` i texten.
+- **Artikel:** `title` och `date` är obligatoriska. `description` används som ingress, i artikellistan och som metabeskrivning, så skriv den alltid. `excerpt` ger artikellistan en egen text. `categories` styr vilka ämnessidor artikeln visas på och vilka artiklar som kommer först under ”Fler artiklar”. Ämnena står i `src/data/categories.ts`. Faktaruta skrivs som `<aside>` och bild med bildtext som `<figure>`, med tomma rader runt Markdown-innehållet. Säljrutan (`cta`) hamnar sist, eller där det står `<!-- cta -->` i texten.
 - **Case:** kopiera ett befintligt i `src/content/case/`. `##` blir etiketter i vänsterkanten och `---` en linje mellan kapitlen. Rubriken ”Så löste jag det” ska heta just så, för den får en linje under sig. `order` är löpnumret, och högst visas först. `client`, `author` och `skills` pekar på poster i `kunder.json`, `team.json` och `kompetens/`.
+- **Äldre case:** ligger i `src/content/old-cases/` och visas på `/cases` under ”Tidigare arbeten”. `clientPage` är kundens id i `kunder.json`, och då visas caset också på kundens sida.
+- **Tjänst:** en fil i `src/content/tjanster/` ger en sida och ett kort på `/tjanster`. `name` är kortets rubrik, `title` är texten och `order` är platsen.
 - **Toppbild:** skriv `heroAlt` om bilden visar något som läsaren behöver veta.
 - **Kund:** en post i `kunder.json` ger sidan `/kund/<id>`. Logotyperna som rullar på startsidan ligger i `src/assets/logos/` och listas i `LogoMarquee.astro`.
 - **Medarbetare:** en post i `team.json` och en bild i `src/assets/team/`.
