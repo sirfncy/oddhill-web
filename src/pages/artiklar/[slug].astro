@@ -10,10 +10,12 @@ import { shareImage } from '../../data/share';
 
 export async function getStaticPaths() {
   const articles = await getArticles();
-  return articles.map((article) => ({
-    params: { slug: article.id },
-    props: { article, related: articles.filter((other) => other.id !== article.id).slice(0, 3) },
-  }));
+  return articles.map((article) => {
+    // Artiklar i samma ämne först, och de senaste först inom varje grupp.
+    const same = ({ data }: typeof article) => Number(data.categories.some((category) => article.data.categories.includes(category)));
+    const related = articles.filter((other) => other.id !== article.id).sort((a, b) => same(b) - same(a)).slice(0, 3);
+    return { params: { slug: article.id }, props: { article, related } };
+  });
 }
 
 const { article, related } = Astro.props;

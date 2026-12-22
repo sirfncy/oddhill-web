@@ -3,14 +3,26 @@ import type { CollectionEntry } from 'astro:content';
 import Layout from './Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import Intro from '../components/Intro.astro';
-interface Props { title: string; intro: string; articles: CollectionEntry<'artiklar'>[]; pageTitle?: string }
-const { title, intro, articles, pageTitle = title } = Astro.props;
+import { categories, type Category } from '../data/categories';
+interface Props {
+  title: string;
+  intro: string;
+  articles: CollectionEntry<'artiklar'>[];
+  /** Ämnet som visas. Utelämnas när alla artiklar visas. */
+  category?: Category;
+}
+const { title, intro, articles, category } = Astro.props;
 ---
 
-<Layout title={`${pageTitle} | Odd Hill`} description={intro} tone="yellow">
+<Layout title={`${category ? `${title} – Artiklar` : title} | Odd Hill`} description={intro} tone="yellow">
   <Intro eyebrow="Intressant läsning" title={title}>
     <p>{intro}</p>
-    <slot />
+    <nav aria-label="Artikelkategorier" class="mt-6 md:-mx-part">
+      <ul class="flex flex-wrap justify-center gap-2">
+        <li><a href="/artiklar" aria-current={category ? undefined : 'page'} class="tag">Visa alla</a></li>
+        {Object.entries(categories).map(([slug, label]) => <li><a href={`/article-category/${slug}`} aria-current={slug === category ? 'page' : undefined} class="tag">{label}</a></li>)}
+      </ul>
+    </nav>
   </Intro>
   <ul class="grid gap-part px-gutter pt-part md:grid-cols-2">
     {articles.map((article) => <li class="reveal"><ArticleCard article={article} heading="h2" /></li>)}

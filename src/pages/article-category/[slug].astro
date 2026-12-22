@@ -7,18 +7,11 @@ export async function getStaticPaths() {
   const articles = await getArticles();
   return Object.entries(categories).map(([slug, name]) => ({
     params: { slug },
-    props: { name, articles: articles.filter(({ data }) => data.categories.includes(slug as Category)) },
+    props: { name, category: slug as Category, articles: articles.filter(({ data }) => data.categories.includes(slug as Category)) },
   }));
 }
 
-const { name, articles } = Astro.props;
+const { name, category, articles } = Astro.props;
 ---
 
-<ArticleList title={name} pageTitle={`${name} – Artiklar`} intro={`Våra artiklar i kategorin ${name}.`} articles={articles}>
-  <nav aria-label="Artikelkategorier" class="mt-6">
-    <ul class="flex flex-wrap justify-center gap-2">
-      <li><a href="/artiklar" class="tag">Visa alla</a></li>
-      {Object.entries(categories).map(([slug, label]) => <li><a href={`/article-category/${slug}`} aria-current={label === name ? 'page' : undefined} class="tag">{label}</a></li>)}
-    </ul>
-  </nav>
-</ArticleList>
+<ArticleList title={name} category={category} intro={`Våra artiklar i kategorin ${name}.`} articles={articles} />
