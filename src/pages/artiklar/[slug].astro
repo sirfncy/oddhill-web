@@ -2,9 +2,9 @@
 import { render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
+import Article from '../../components/Article.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Contact from '../../components/Contact.astro';
-import Cta from '../../components/Cta.astro';
 import { getArticles } from '../../data/content';
 import { shareImage } from '../../data/share';
 
@@ -49,15 +49,11 @@ const isoDate = date.toISOString().slice(0, 10);
         <time datetime={isoDate}>{isoDate}</time>
       </p>
       <h1 class="mt-2 max-w-5xl text-title font-semibold">{title}</h1>
-      {description && <p class="mt-4 max-w-3xl text-lead text-ink/70">{description}</p>}
+      {description && <p class="mt-4 max-w-3xl text-large text-ink/70 md:text-lead">{description}</p>}
     </header>
     {hero && <div class="md:px-frame"><Image src={hero} alt={heroAlt} width={1332} loading="eager" fetchpriority="high" class="h-auto w-full" /></div>}
-    <div class="px-gutter pt-part">
-      <div class="prose"><Content /></div>
-    </div>
+    <Article cta={cta}><Content /></Article>
   </article>
-
-  {cta && <Cta {...cta} />}
 
   <section class="px-gutter pt-section">
     <h2 class="text-subheading font-medium">Fler artiklar</h2>

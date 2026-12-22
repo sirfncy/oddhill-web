@@ -37,7 +37,7 @@ Vilket alternativ man väljer beror naturligtvis inte bara på webbplatsens stor
 -   **Kommer sajten att utvecklas i framtiden?**  
     Rent generellt rekommenderar vi att man inte gör nyutveckling i en version som snart är utdaterad. Det är bättre att uppgradera/migrera till en version som stöd i rimlig tid framöver, i detta fall Drupal 9.
 -   **Hanterar webbplatsen känslig information?**  
-    Känslig information kan vara personinformation, e-mailadresser, transaktioner eller inloggningsfunktionalitet. Är svaret ja, är det viktigt att webbplatsenen blir kontinuerligt säkerhetsuppdaterad.
+    Känslig information kan vara personinformation, e-mailadresser, transaktioner eller inloggningsfunktionalitet. Är svaret ja, är det viktigt att webbplatsen blir kontinuerligt säkerhetsuppdaterad.
 -   **Kommer det att göras förändringar i varumärket?**  
     Står man inför att göra varumärkesförändringar som kräver större ingrepp på sajten. Då kan man spara mycket tid och pengar på att migrera till Drupal 9 samtidigt. Men även om man inte ska göra sådana förändringar kan en nybyggnation vara ett lysande tillfälle att ge sajtens grafiska uttryck och UX ett lyft.
 -   **Behöver webbplatsen tillgänglighetsanpassas?**  

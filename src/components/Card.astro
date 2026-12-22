@@ -13,7 +13,7 @@ interface Props {
 const { href, title, image, text, meta, heading: Heading = 'h3' } = Astro.props;
 ---
 
-<a href={href} class="group block">
+<div class="group relative">
   {
     image && (
       <div class="aspect-video overflow-hidden rounded-xl">
@@ -22,6 +22,8 @@ const { href, title, image, text, meta, heading: Heading = 'h3' } = Astro.props;
     )
   }
   {meta && <p class="mt-4">{meta}</p>}
-  <Heading class:list={['text-2xl font-medium wrap-anywhere group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4', meta ? 'mt-2' : 'mt-4']}>{title}</Heading>
+  <Heading class:list={['text-2xl font-medium wrap-anywhere', meta ? 'mt-2' : 'mt-4']}>
+    <a href={href} class="covering group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">{title}</a>
+  </Heading>
   {text && <p class="mt-2 line-clamp-5 text-lg">{text}</p>}
-</a>
+</div>

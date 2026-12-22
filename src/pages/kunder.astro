@@ -13,13 +13,13 @@ const lede = 'Verksamheter vi jobbar med och har jobbat med, från kulturinstitu
     {
       (await getClients()).map(({ id, data }) => (
         <li class="reveal">
-          <a href={`/kund/${id}`} class="group flex h-full flex-col rounded-3xl border border-transparent bg-paper p-6 transition-colors hover:border-blue-accent hover:bg-white/60">
-            <h2 class="text-2xl font-semibold">{data.name}</h2>
+          <div class="group relative flex h-full flex-col rounded-3xl border border-transparent bg-paper p-6 transition-colors hover:border-blue-accent hover:bg-white/60">
+            <h2 class="text-2xl font-semibold"><a href={`/kund/${id}`} class="covering after:rounded-3xl">{data.name}</a></h2>
             {data.description && <p class="mt-2 text-ink/70">{data.description}</p>}
-            <span class="mt-auto pt-6">
-              <span class="flex justify-between border-t border-ink/10 pt-4 text-sm">Läs mer <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span></span>
-            </span>
-          </a>
+            <div aria-hidden="true" class="pointer-events-none mt-auto pt-6">
+              <p class="flex justify-between border-t border-ink/10 pt-4 text-sm">Läs mer <span class="transition-transform group-hover:translate-x-1">→</span></p>
+            </div>
+          </div>
         </li>
       ))
     }

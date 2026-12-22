@@ -35,7 +35,7 @@ CTA (Click To Action) är en viktig term inom marknadsföring och e-handel. Den 
 
 ## Strömlinjeformat check out-flöde
 
-Den sömlösa köpupplevelsen är den heliga graalen för den seriöse e-handlaren, något man strävar mot men aldrig riktigt uppnår. Det finns flera moment som inte e-handlaren har kontroll över. Betalningen hanteras av kundens bank. Kunden kanske autentiserar sig med e-legimation hos tredjepart, fraktföretaget har sina egna system och rutiner och så vidare.
+Den sömlösa köpupplevelsen är den heliga graalen för den seriöse e-handlaren, något man strävar mot men aldrig riktigt uppnår. Det finns flera moment som inte e-handlaren har kontroll över. Betalningen hanteras av kundens bank. Kunden kanske autentiserar sig med e-legitimation hos tredjepart, fraktföretaget har sina egna system och rutiner och så vidare.
 
 Det e-handlaren kan göra är att förenkla check out-flödet genom att korta ner antalet steg, tydligt visa var i flödet man befinner sig, implementera autoifyllning av formulär, snabb-checkout och liknande saker.
 

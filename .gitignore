@@ -17,8 +17,8 @@ pnpm-debug.log*
 lokala-forfragningar.txt
 
 # environment variables
-.env
-.env.production
+.env*
+!.env.example
 
 # macOS-specific files
 .DS_Store

@@ -17,11 +17,11 @@ Om en produkt eller tjänst upplevs som svår att använda, felriktad eller miss
 
 ## Tid väl investerad
 
-Det räcker inte längre att en produkt fungerar. Bra UX är lika viktigt för att få användarna att stanna kvar, speciellt i sammanhang där det är stenhård konkurrens om uppmärksamhet. Är produktens användarupplevelsen sämre än konkurrenternas kommer därmed produkten att halka efter. Därför är det värt att lägga ner tid på UX-arbetet för att få en mer genomtänkt slutprodukt som skapar nöjdhet och lojalitet hos användarna, vilket i sin tur boostar försäljningen eller skapar annan nytta.
+Det räcker inte längre att en produkt fungerar. Bra UX är lika viktigt för att få användarna att stanna kvar, speciellt i sammanhang där det är stenhård konkurrens om uppmärksamhet. Är produktens användarupplevelse sämre än konkurrenternas kommer därmed produkten att halka efter. Därför är det värt att lägga ner tid på UX-arbetet för att få en mer genomtänkt slutprodukt som skapar nöjdhet och lojalitet hos användarna, vilket i sin tur boostar försäljningen eller skapar annan nytta.
 
-UX är ett begrepp myntat av författaren & professorn Don Norman. Enligt Norman ska användaren vara en viktig del i utvecklandet och för att säkerhetsställa produktens värde, annars kan användaren förloras om användbarheten är dålig.
+UX är ett begrepp myntat av författaren & professorn Don Norman. Enligt Norman ska användaren vara en viktig del i utvecklandet och för att säkerställa produktens värde, annars kan användaren förloras om användbarheten är dålig.
 
-> Design is really an act of communication, which means having a deep understanding of the person with whom the designer is communicating.
+> <span lang="en">Design is really an act of communication, which means having a deep understanding of the person with whom the designer is communicating.</span>
 >
 > Don Norman
 

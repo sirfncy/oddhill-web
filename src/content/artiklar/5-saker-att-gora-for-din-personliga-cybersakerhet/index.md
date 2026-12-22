@@ -33,6 +33,6 @@ Var försiktig när du surfar på öppna nätverk. Gör inga transaktioner där 
 
 ## Sammanfattning
 
-Att som privatperson råka ut för någon typ av cyberrelaterad incident kan få allvarliga konsekvenser. Men med några få och ganska enkla åtgärder kan man uppnå ett bra skydd. Och det finns många fler saker man kan göra, men det viktigaste är att vara lite suntmisstänksam och försiktig. Lycka till!
+Att som privatperson råka ut för någon typ av cyberrelaterad incident kan få allvarliga konsekvenser. Men med några få och ganska enkla åtgärder kan man uppnå ett bra skydd. Och det finns många fler saker man kan göra, men det viktigaste är att vara lite sunt misstänksam och försiktig. Lycka till!
 
 </aside>

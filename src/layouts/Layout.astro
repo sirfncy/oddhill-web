@@ -8,10 +8,11 @@ import Footer from '../components/Footer.astro';
 import Shape from '../components/Shape.astro';
 import defaultShareImage from '../assets/brand/delning.webp';
 import { shareImage } from '../data/share';
-import { company } from '../data/site';
+import { company, searchConsole } from '../data/site';
 
 interface Props {
   title: string;
+  /** Metabeskrivning. Får vara längre än vad Google visar. */
   description?: string;
   tone?: 'blue' | 'yellow' | 'green' | 'white';
   image?: ImageMetadata;
@@ -23,7 +24,16 @@ interface Props {
   jsonLd?: Record<string, unknown>;
 }
 
-const { title, description, tone = 'blue', image, type = 'website', shape, jsonLd } = Astro.props;
+/** Google visar ungefär 160 tecken. Längre beskrivningar slutar efter en hel mening, eller efter ett helt ord. */
+function shorten(text = '') {
+  if (text.length <= 160) return text;
+  const start = text.slice(0, 160);
+  const sentence = Math.max(...['. ', '? ', '! '].map((end) => start.lastIndexOf(end)));
+  return sentence >= 70 ? start.slice(0, sentence + 1) : `${start.slice(0, start.lastIndexOf(' ')).replace(/[,;:–]$/, '')} …`;
+}
+
+const { title, tone = 'blue', image, type = 'website', shape, jsonLd } = Astro.props;
+const description = shorten(Astro.props.description);
 // Förhandsvisningen på GitHub Pages ska inte konkurrera med oddhill.se i sökresultaten.
 const noindex = Astro.props.noindex || import.meta.env.PUBLIC_PREVIEW === 'true';
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/(index)?$/, '') || '/', Astro.site);
@@ -41,6 +51,7 @@ const themeColor = { blue: '#afcbcf', yellow: '#f2dca1', green: '#90c5b9', white
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta name="google-site-verification" content={searchConsole} />
     <meta property="og:site_name" content={company.name} />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={title} />

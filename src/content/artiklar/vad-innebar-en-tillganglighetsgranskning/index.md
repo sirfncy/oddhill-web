@@ -27,7 +27,7 @@ Det första steget i en granskning är att använda verktyg som kan identifiera 
 
 Automatiserade tester är ett bra första steg, men de fångar inte allt. Därför går en expert igenom webbplatsen manuellt för att identifiera problem som kräver mänsklig bedömning. Det kan vara bristande logik i formulär, svårbegriplig navigation eller otydligt språk.
 
-### 3\. **Tangetbords- och skärmläsartest**
+### 3\. **Tangentbords- och skärmläsartest**
 
 Många användare med funktionsnedsättningar navigerar med tangentbord eller använder skärmläsare. Vi testar webbplatsens navigering och interaktion med dessa hjälpmedel för att säkerställa att alla funktioner går att använda utan mus och att innehållet presenteras begripligt.
 

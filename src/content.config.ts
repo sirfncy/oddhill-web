@@ -3,8 +3,10 @@ import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { categories, type Category } from './data/categories';
 
+// strictObject gör att ett felstavat fält stoppar bygget.
+
 /** Säljblock sist på en sida. */
-const cta = z.object({ title: z.string(), text: z.array(z.string()), label: z.string(), href: z.string() });
+const cta = z.strictObject({ title: z.string(), text: z.array(z.string()), label: z.string(), href: z.string() });
 /** Beskriver hero-bilden för den som inte ser den. Utelämnas när bilden bara är stämning. */
 const heroAlt = z.string().default('');
 /** Lista i JSON. Ordningen i filen är ordningen på sajten. */
@@ -14,7 +16,7 @@ const list = (path: string) =>
 const artiklar = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/artiklar' }),
   schema: ({ image }) =>
-    z.object({
+    z.strictObject({
       title: z.string(),
       /** Ingress. Används även som metabeskrivning, och i artikellistan om excerpt saknas. */
       description: z.string().optional(),
@@ -33,7 +35,8 @@ const artiklar = defineCollection({
 
 const kund = defineCollection({
   loader: list('src/content/kunder.json'),
-  schema: z.object({
+  schema: z.strictObject({
+    id: z.string(),
     name: z.string(),
     description: z.string().optional(),
     industry: z.string().optional(),
@@ -46,18 +49,18 @@ const kund = defineCollection({
 const team = defineCollection({
   loader: list('src/content/team.json'),
   schema: ({ image }) =>
-    z.object({ name: z.string(), role: z.string(), email: z.email().optional(), image: image(), order: z.number() }),
+    z.strictObject({ id: z.string(), name: z.string(), role: z.string(), email: z.email().optional(), image: image(), order: z.number() }),
 });
 
 const kompetens = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/kompetens' }),
-  schema: z.object({ title: z.string(), description: z.string() }),
+  schema: z.strictObject({ title: z.string(), description: z.string() }),
 });
 
 const cases = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/case' }),
   schema: ({ image }) =>
-    z.object({
+    z.strictObject({
       title: z.string(),
       /** Ingress. Används även i listor, och som metabeskrivning om metaDescription saknas. */
       description: z.string(),
@@ -82,12 +85,12 @@ const cases = defineCollection({
 const oldCases = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/old-cases' }),
   schema: ({ image }) =>
-    z.object({ title: z.string(), client: z.string(), description: z.string(), year: z.number(), hero: image(), heroAlt }),
+    z.strictObject({ title: z.string(), client: z.string(), description: z.string(), year: z.number(), hero: image(), heroAlt }),
 });
 
 const tjanster = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/tjanster' }),
-  schema: z.object({
+  schema: z.strictObject({
     title: z.string(),
     /** Kort namn i brödsmulor och sidtitel. */
     name: z.string(),

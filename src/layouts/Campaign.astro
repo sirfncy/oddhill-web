@@ -1,0 +1,28 @@
+---
+import Layout from './Layout.astro';
+import Contact from '../components/Contact.astro';
+interface Props {
+  title: string;
+  /** Metabeskrivning. */
+  description: string;
+  eyebrow: string;
+  lede: string;
+  /** Störst rubrik, för korta titlar. */
+  display?: boolean;
+}
+const { title, description, eyebrow, lede, display } = Astro.props;
+---
+
+{/* Landningssida för annonser, med ett formulär bredvid rubriken. Den länkas inte från sajten och syns inte i sökresultat. */}
+<Layout title={`${title} | Odd Hill`} description={description} tone="green" shape noindex>
+  <div class="grid items-start gap-part px-gutter pt-section md:grid-cols-2">
+    <header>
+      <p class="text-large">{eyebrow}</p>
+      <h1 class:list={['mt-2 font-semibold', display ? 'text-display tracking-tight' : 'text-title']}>{title}</h1>
+      <p class="mt-4 text-lead text-ink/70">{lede}</p>
+    </header>
+    <div class="rounded-3xl bg-white/20 p-6 text-body md:p-part"><slot name="form" /></div>
+  </div>
+  <slot />
+  <Contact tone="green" />
+</Layout>

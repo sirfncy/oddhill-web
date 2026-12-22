@@ -11,7 +11,7 @@ teaser: "./artikel-ai-och-tillganglighet-small-da5746.jpg"
 
 Det finns många olika funktionsnedsättningar. Nedsatt syn, motorik och kognitiv förmåga, för att nämna några. De har alla sina egna utmaningar för individen ifråga. Det gör att det här med digital tillgänglighet är ett väldigt komplext område som måste angripas på flera plan.
 
-Att jobba metodiskt med digital tillgänglighetsanpassning kräver mycket tid och resurser. AI kan processa stora mängder data på kort tid med hög precision. Det finns flera områden där detta skulle vara till stor hjälp. De som jobbar med tillgänglighet skulle slippa många tidskrävande sysslor som kräver stor nogrannhet. På så sätt skulle de kunna fokusera på sådant som kräver en människa.
+Att jobba metodiskt med digital tillgänglighetsanpassning kräver mycket tid och resurser. AI kan processa stora mängder data på kort tid med hög precision. Det finns flera områden där detta skulle vara till stor hjälp. De som jobbar med tillgänglighet skulle slippa många tidskrävande sysslor som kräver stor noggrannhet. På så sätt skulle de kunna fokusera på sådant som kräver en människa.
 
 > Det finns saker som AI inte klarar. De kan till exempel göra inte bedömningar där det krävs personlig erfarenhet och känslor. Inte heller kan de fullt ut förstå hur funktionsnedsatta användare upplever det.
 
@@ -27,7 +27,7 @@ AI kan användas för att ge mer korrekta och relevanta beskrivningar av bilder 
 
 ## 3\. Smart ansiktsigenkänning
 
-För användare med motyorisk nedsättning kan tangentinmätning vara en utmaning. Att logga in på en digital enhet kräver vanligtvis autentisering med PIN-kod eller lösenord. Med hjälp av AI skulle smart ansiktsigenkänning istället kunna användas. Det skulle lösa tillgänglighetsproblemen med metoder som bygger på inmatning.
+För användare med motorisk nedsättning kan tangentinmätning vara en utmaning. Att logga in på en digital enhet kräver vanligtvis autentisering med PIN-kod eller lösenord. Med hjälp av AI skulle smart ansiktsigenkänning istället kunna användas. Det skulle lösa tillgänglighetsproblemen med metoder som bygger på inmatning.
 
 Samma sak gäller CAPTCHA-funktionen som är otillgänglig för många användare. Även den skulle kunna ersättas med den här tekniken.
 
@@ -47,7 +47,7 @@ Algoritmer för automatiserad läppläsning är väldigt lika de för taligenkä
 
 De flesta webbsidor idag är skapade för användare utan funktionsnedsättningar. Tanken med personalisering är att innehåll och funktionalitet ska kunna anpassas individuellt utifrån den specifika användarens förutsättningar. Det kan handla om fontstorlek, kontrast, färger, navigering eller hur innehållet presenteras på ett kognitivt plan. AI skulle kunna användas på flera olika sätt:
 
--   Analysera data och förstå begränsningar och behov hos olika funktionsnedsättnigar
+-   Analysera data och förstå begränsningar och behov hos olika funktionsnedsättningar
 -   Ta fram modeller för hur innehållet ska se ut och visas.
 -   Analysera individuella användare för att förstå vilken personalisering som passar dem bäst
 

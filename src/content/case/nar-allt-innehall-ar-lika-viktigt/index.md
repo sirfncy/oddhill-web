@@ -17,11 +17,11 @@ cta: {"title":"Har ni också en verksamhet där allt är lika viktigt?","text":[
 
 Föreningen Furuboda verkar för att människor med funktionsnedsättning ska kunna bli självständiga och delaktiga i samhället. De var en av dem som sökte till vår pro bono-kampanj 2020.
 
-Frågan var hur man skapar överblick och ett intuitivt gränssnitt när allt innehåll är lika angäläget — och ingen internt tycker att just deras del kan skäras ner.
+Frågan var hur man skapar överblick och ett intuitivt gränssnitt när allt innehåll är lika angeläget — och ingen internt tycker att just deras del kan skäras ner.
 
 ## Så löste jag det
 
-Under sextio år har många angälägna projekt och sidoverksamheter startats. Flera fungerar helt fristående, samtidigt som de hänger ihop med helheten.
+Under sextio år har många angelägna projekt och sidoverksamheter startats. Flera fungerar helt fristående, samtidigt som de hänger ihop med helheten.
 
 Det har inte bara gett en spännvidd som är svår att överblicka — det har också gjort listan över målgrupper allt längre. Brukare, medlemmar, investerare, donatorer och andra intressenter söker sig till Furuboda av helt olika skäl, och alla ska känna sig hemma.
 

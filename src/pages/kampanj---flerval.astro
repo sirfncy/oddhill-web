@@ -1,0 +1,89 @@
+---
+import Campaign from '../layouts/Campaign.astro';
+import Field from '../components/Field.astro';
+import Form from '../components/Form.astro';
+import { company, years } from '../data/site';
+
+const problems = [
+  'Föråldrad eller osäker webbplats',
+  'För mycket manuellt arbete',
+  'Krångligt att ändra text och bilder',
+  'Saknar möjlighet till köp/bokning',
+  'Har vuxit ur nuvarande webbplats',
+];
+---
+
+<Campaign
+  display
+  title="Odd Hills Webbkoll"
+  description="Hänger er webbplats inte med när bolaget växer? Upptäck vanliga problem med säkerhet, köpvägar och manuellt arbete. Kontakta Odd Hill idag."
+  eyebrow="5 vanliga problem"
+  lede="Hänger er webbplats inte med när bolaget växer? Oavsett om det handlar om osäkra system, saknade köpvägar eller för mycket manuellt arbete hjälper vi er att ta nästa steg."
+>
+  <Fragment slot="form">
+    <noscript><p class="mb-4 font-medium">Formuläret behöver JavaScript. Mejla oss gärna i stället: {company.email}.</p></noscript>
+    <form id="problem">
+      <fieldset class="space-y-4">
+        <legend class="mb-6 text-large font-bold">Markera ett eller flera problem du vill förbättra.</legend>
+        {
+          problems.map((problem) => (
+            <label class="flex gap-4">
+              <input type="checkbox" name="problem" value={problem} class="mt-1 size-6 shrink-0 accent-ink" />
+              {problem}
+            </label>
+          ))
+        }
+      </fieldset>
+      <button type="submit" class="button mt-6 w-full text-lead">Gå vidare</button>
+      <p role="status" class="not-empty:mt-4"></p>
+    </form>
+    <div id="uppgifter" hidden>
+      <h2 tabindex="-1" class="text-large font-bold">Det finns en del att reda ut.</h2>
+      <p class="mt-4">
+        <span data-count></span> av {problems.length} signaler tyder på att webben skapar mer friktion än den borde. Det behöver inte betyda en ny webb. Första steget är alltid att förstå på vilket sätt det skaver.
+      </p>
+      <p class="mt-4 mb-6">Vi på Odd Hill hjälper gärna till. Fyll i dina uppgifter nedan så återkommer vi med en kostnadsfri konkret handlingsplan.</p>
+      <Form
+        name="Webbkoll"
+        button="Få kostnadsfri handlingsplan"
+        thanks="Tack för dina uppgifter! Vi kollar närmare på er webbplats och återkommer med en kostnadsfri handlingsplan inom kort."
+      >
+        <input type="hidden" name="problem" />
+        <Field id="webbkoll-foretag" name="foretag" label="Företagsnamn" autocomplete="organization" missing="Skriv företagets namn." />
+        <Field id="webbkoll-webbplats" name="webbplats" label="Webbplats" autocomplete="url" missing="Skriv adressen till er webbplats." />
+        <Field id="webbkoll-epost" name="epost" label="E-post" type="email" autocomplete="email" missing="Skriv din e-postadress, så att vi kan svara." />
+      </Form>
+    </div>
+  </Fragment>
+
+  <section class="px-gutter pt-section">
+    <div class="reveal">
+      <p class="text-large">Bredd &amp; kompetens</p>
+      <h2 class="text-title font-medium">{years} år av problemlösning</h2>
+    </div>
+    <div class="reveal mt-6 grid gap-x-part gap-y-6 text-lead md:grid-cols-2">
+      <p>Sedan 2009 har vi byggt allt från webbapplikationer och e-handel till integrationer och komplexa system. Det har gett oss en bred teknisk erfarenhet och en bra känsla för vad som faktiskt håller över tid.</p>
+      <p>Det gör oss bra på att snabbt förstå nya sammanhang och se hur delarna behöver hänga ihop. Vi har arbetat med verksamheter inom allt från kultur och utbildning till bank och e-handel.</p>
+    </div>
+  </section>
+</Campaign>
+
+<script>
+  // Först väljer besökaren problem, sedan kommer formuläret med uppgifter.
+  const first = document.querySelector<HTMLFormElement>('#problem')!;
+  const second = document.querySelector<HTMLElement>('#uppgifter')!;
+
+  first.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const problems = new FormData(first).getAll('problem');
+    if (!problems.length) {
+      first.querySelector('[role=status]')!.textContent = 'Markera minst ett problem för att gå vidare.';
+      return first.querySelector('input')!.focus();
+    }
+    second.querySelector('[data-count]')!.textContent = String(problems.length);
+    second.querySelector<HTMLInputElement>('[name=problem]')!.value = problems.join(', ');
+    first.hidden = true;
+    second.hidden = false;
+    second.querySelector('h2')!.focus();
+  });
+</script>

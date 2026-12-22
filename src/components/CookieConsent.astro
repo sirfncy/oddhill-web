@@ -50,20 +50,37 @@ const button = 'grow cursor-pointer rounded-3xl border border-ink px-4 py-2 tran
     return choice && Date.now() - choice.tid < year ? choice : null;
   };
   const load = (src: string) => document.head.append(Object.assign(document.createElement('script'), { src, async: true }));
+  // Valen ligger före knappen som visar dem, så fokus flyttas dit.
   const expand = (open: boolean) => {
     options.hidden = !open;
     toggle.ariaExpanded = String(open);
+    if (open) options.querySelector('input')!.focus();
+  };
+  // Tar bort cookies från tidigare besök, även de som vår förra webbplats satte.
+  const clear = ({ statistik, marknadsforing }: Choice) => {
+    for (const [name] of document.cookie.split('; ').map((cookie) => cookie.split('='))) {
+      if ((statistik || !name.startsWith('_ga')) && (marknadsforing || !/^(li|ln)_/.test(name))) continue;
+      for (const domain of ['', `; Domain=${tracking.host}`]) document.cookie = `${name}=; Max-Age=0; Path=/${domain}`;
+    }
+  };
+  /** Knappen i sidfoten, om frågan öppnades därifrån. */
+  let opener: HTMLElement | undefined;
+  const close = () => {
+    box.hidden = true;
+    opener?.focus();
   };
 
   function start({ statistik, marknadsforing }: Choice) {
-    if (!location.hostname.endsWith(tracking.host)) return;
+    if (!`.${location.hostname}`.endsWith(`.${tracking.host}`)) return;
     const page = window as unknown as Record<string, unknown[]>;
     if (statistik) {
       page.dataLayer = [];
       // Google läser det inbyggda arguments-objektet, inte en vanlig lista.
       const gtag = function (..._: unknown[]) { page.dataLayer.push(arguments); };
+      // Ja till statistik är inte ja till annonser. Utan raderna skickar Google uppgifter till sina annonstjänster också.
+      gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
       gtag('js', new Date());
-      gtag('config', tracking.google);
+      gtag('config', tracking.google, { allow_google_signals: false });
       load(`https://www.googletagmanager.com/gtag/js?id=${tracking.google}`);
     }
     if (marknadsforing) {
@@ -84,26 +101,35 @@ const button = 'grow cursor-pointer rounded-3xl border border-ink px-4 py-2 tran
     const before = saved();
     const choice = { statistik: allow('statistik'), marknadsforing: allow('marknadsforing'), tid: Date.now() };
     localStorage.setItem('cookieval', JSON.stringify(choice));
-    box.hidden = true;
-    if (!before) return start(choice);
+    clear(choice);
+    close();
+    if (!before) start(choice);
     // Skripten går inte att stoppa när de väl är igång, så ett ändrat val börjar om från en ny sidladdning.
-    for (const [name] of document.cookie.split('; ').map((cookie) => cookie.split('='))) {
-      if (/^(_ga|li_|ln_)/.test(name)) document.cookie = `${name}=; Max-Age=0; Path=/; Domain=${tracking.host}`;
-    }
-    location.reload();
+    else if (before.statistik !== choice.statistik || before.marknadsforing !== choice.marknadsforing) location.reload();
+  });
+  // Den som bara ville titta på sitt val kan stänga med Esc.
+  box.addEventListener('keydown', ({ key }) => {
+    if (key === 'Escape' && saved()) close();
   });
 
-  for (const button of document.querySelectorAll('[data-cookieval]')) {
+  for (const button of document.querySelectorAll<HTMLElement>('[data-cookieval]')) {
     button.addEventListener('click', () => {
+      opener = button;
       const choice = saved();
       form.querySelectorAll<HTMLInputElement>('[type=checkbox]').forEach((input) => (input.checked = !!choice?.[input.name as keyof Choice]));
-      expand(true);
       box.hidden = false;
-      box.focus();
+      expand(true);
     });
   }
 
   const choice = saved();
-  if (choice) start(choice);
-  else box.hidden = false;
+  if (choice) {
+    // Google kan hinna skriva en ny cookie mellan ett ändrat svar och omladdningen.
+    clear(choice);
+    start(choice);
+  } else box.hidden = false;
+  // Bakåtknappen kan visa sidan som den såg ut före svaret. Då laddas den om.
+  addEventListener('pageshow', ({ persisted }) => {
+    if (persisted && saved()?.tid !== choice?.tid) location.reload();
+  });
 </script>

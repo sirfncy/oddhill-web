@@ -60,12 +60,12 @@ const steps = [
         <li class="grid gap-part border-b-2 border-blue-accent py-part md:grid-cols-[1fr_2fr]">
           <span aria-hidden="true" class="reveal text-[16rem] leading-[0.8] font-semibold text-paper/50 [--reveal-scale:0.4] md:text-[41vw]">{i + 1}</span>
           <div class="reveal">
-            <h2 class="text-large font-normal">{title}</h2>
-            <p class="mt-4 text-lead">{text}</p>
-            <h3 class="mt-6 text-body font-normal">Vi hjälper ofta till med:</h3>
-            <ul class="mt-4 text-body sm:columns-2">
+            <h2 class="text-heading font-normal md:text-large">{title}</h2>
+            <p class="mt-4 text-large md:text-lead">{text}</p>
+            <h3 class="mt-6 text-subheading font-normal md:text-body">Vi hjälper ofta till med:</h3>
+            <ul class="mt-4 list-inside list-disc text-body sm:columns-2">
               {skills.map(([label, slug]) => (
-                <li class="break-inside-avoid border-l-2 border-blue-deep py-2 pl-6">
+                <li class="break-inside-avoid border-l-3 border-blue-deep py-2 pl-4">
                   <a href={`/kompetens/${slug}`} class="underline decoration-ink/30 decoration-1 underline-offset-4 hover:decoration-ink">{label}</a>
                 </li>
               ))}

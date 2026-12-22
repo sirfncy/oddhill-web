@@ -40,18 +40,22 @@ const { Content } = await render(entry);
 </Layout>
 
 <script>
-  // Filmerna saknar ljud och spelas bara när de syns.
+  // Filmerna saknar ljud och spelas bara när de syns. En film som besökaren har pausat startar inte igen av sig själv.
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const observer = new IntersectionObserver(
       (entries) => {
         for (const { target, isIntersecting } of entries) {
           const video = target as HTMLVideoElement;
+          video.toggleAttribute('data-utanfor', !isIntersecting);
           if (isIntersecting) video.play().catch(() => {});
           else video.pause();
         }
       },
       { threshold: 0.25 },
     );
-    for (const video of document.querySelectorAll('.prose video')) observer.observe(video);
+    for (const video of document.querySelectorAll('.prose video')) {
+      observer.observe(video);
+      video.addEventListener('pause', () => video.hasAttribute('data-utanfor') || observer.unobserve(video));
+    }
   }
 </script>

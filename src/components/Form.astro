@@ -1,0 +1,80 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { company } from '../data/site';
+interface Props {
+  /** Vad formuläret heter. Läses upp av skärmläsare och följer med förfrågan. */
+  name: string;
+  button: string;
+  /** Visas när förfrågan har kommit fram. */
+  thanks: string;
+  class?: HTMLAttributes<'form'>['class:list'];
+}
+const { name, button, thanks, class: className } = Astro.props;
+
+// Dit formuläret skickas (POST med JSON). Lokalt tar scripts/kontakt-lokalt.mjs emot det.
+// Utan adress visas en hänvisning till mejl i stället.
+const endpoint = import.meta.env.PUBLIC_CONTACT_ENDPOINT || (import.meta.env.DEV ? '/api/kontakt' : undefined);
+---
+
+{/* Fälten läggs inuti som Field. POST gör att uppgifterna aldrig hamnar i adressen, inte heller om skriptet saknas. */}
+<form method="post" data-form data-endpoint={endpoint} data-thanks={thanks} aria-label={name} class:list={className}>
+  <input type="hidden" name="formular" value={name} />
+  <noscript><p class="mb-4 font-medium">Formuläret behöver JavaScript. Mejla oss gärna i stället: {company.email}.</p></noscript>
+  <p class="mb-4 text-base">Fält med * måste fyllas i.</p>
+  <slot />
+  <button type="submit" class="button w-full text-lead aria-disabled:opacity-60">{button}</button>
+  <p data-status role="status" class="not-empty:mt-4"></p>
+  <p class="mt-4 text-base">Vi använder uppgifterna för att svara dig. Läs mer i vår <a href="/integritetspolicy" class="underline underline-offset-4">integritetspolicy</a>.</p>
+</form>
+
+<script>
+  type Field = HTMLInputElement | HTMLTextAreaElement;
+
+  for (const form of document.querySelectorAll<HTMLFormElement>('[data-form]')) {
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const button = form.querySelector('button')!;
+    const fields = [...form.querySelectorAll<Field>('[required]')];
+    // Våra egna felmeddelanden står på svenska vid fältet, till skillnad från webbläsarens.
+    form.noValidate = true;
+
+    const check = (field: Field) => {
+      const { valid, valueMissing } = field.validity;
+      field.toggleAttribute('aria-invalid', false);
+      if (!valid) field.setAttribute('aria-invalid', 'true');
+      const error = document.getElementById(`${field.id}-fel`);
+      if (error) error.textContent = valid ? '' : ((valueMissing ? field.dataset.missing : field.dataset.wrong) ?? '');
+      return valid;
+    };
+    // Felet försvinner så fort det är rättat.
+    for (const field of fields) field.addEventListener('input', () => field.hasAttribute('aria-invalid') && check(field));
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.ariaDisabled) return;
+      const wrong = fields.filter((field) => !check(field));
+      status.textContent = '';
+      if (wrong.length) return wrong[0].focus();
+      const { endpoint, thanks } = form.dataset;
+      if (!endpoint) {
+        status.textContent = 'Formuläret är inte kopplat ännu, så inget skickades. Mejla oss gärna i stället.';
+        return;
+      }
+      button.ariaDisabled = 'true';
+      status.textContent = 'Skickar…';
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        });
+        if (!response.ok) throw new Error(String(response.status));
+        form.reset();
+        status.textContent = thanks!;
+      } catch {
+        status.textContent = 'Något gick fel, så meddelandet skickades inte. Försök gärna igen eller mejla oss.';
+      } finally {
+        button.ariaDisabled = null;
+      }
+    });
+  }
+</script>

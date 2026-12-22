@@ -1,0 +1,12 @@
+---
+import type { ComponentProps } from 'astro/types';
+import Cta from './Cta.astro';
+interface Props { cta?: ComponentProps<typeof Cta> }
+const { cta } = Astro.props;
+const [text, rest] = (await Astro.slots.render('default')).split('<!-- cta -->');
+---
+
+{/* Artikelns text. Säljrutan står där det står <!-- cta --> i texten, annars sist. */}
+<div class="mx-gutter mt-part"><div class="prose" set:html={text} /></div>
+{cta && <Cta {...cta} />}
+{rest && <div class="mx-gutter mt-section"><div class="prose" set:html={rest} /></div>}

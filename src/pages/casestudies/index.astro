@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import CaseTile from '../../components/CaseTile.astro';
+import CaseTiles from '../../components/CaseTiles.astro';
 import Contact from '../../components/Contact.astro';
 import Intro from '../../components/Intro.astro';
 import Quote from '../../components/Quote.astro';
@@ -40,14 +40,8 @@ const columns = [
     <p>Här är ett urval av webbplatser och digitala lösningar vi har varit med och format, utvecklat och förbättrat tillsammans med våra kunder.</p>
   </Intro>
 
-  <section class="grid gap-4 px-gutter pt-part md:grid-cols-2">
-    {
-      columns.map((column, i) => (
-        <ul class:list={['grid content-start gap-4', i === 1 && 'md:drift md:pt-section']}>
-          {column.map((tile) => <li class="reveal"><CaseTile {...tile} heading="h2" /></li>)}
-        </ul>
-      ))
-    }
+  <section class="px-gutter pt-part">
+    <CaseTiles columns={columns} heading="h2" />
   </section>
 
   <Quote

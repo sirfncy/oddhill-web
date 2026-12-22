@@ -11,7 +11,7 @@ teaser: "./headless-cms-9b1fda.png"
 
 CMS står för Content Management System, på svenska publiceringsverktyg eller innehållshanteringssystem. Med ett sådant kan administratörer logga in och hantera, redigera och publicera innehåll på webbplatsen.
 
-Ett CMS består av två delar: ett backend (kroppen) som bara företaget och utvecklarna har tillgång till och en frontend, som besökarna ser (huvudet). Det är i backend som själva CMS:et sitter och frondend är den faktiska hemsida som besökarna ser och interagerar med.
+Ett CMS består av två delar: ett backend (kroppen) som bara företaget och utvecklarna har tillgång till och en frontend, som besökarna ser (huvudet). Det är i backend som själva CMS:et sitter och frontend är den faktiska hemsida som besökarna ser och interagerar med.
 
 ## Backend – själva CMS:et
 

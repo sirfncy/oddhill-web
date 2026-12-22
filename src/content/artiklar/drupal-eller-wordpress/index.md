@@ -27,7 +27,7 @@ Den första versionen av Wordpress släpptes 2003. Sedan dess har det växt frå
     Ett av de viktigaste skälen till att Wordpress fått en sådan utbredning är att det är lättillgängligt och enkelt att använda, särskilt för nya användare. Det är en av de viktigaste anledningar till Wordpress framgång.
 -   **Stort community**  
     Att Wordpress-samfundet är stort och världsvitt gör att det finns gott om teman och plugins att välja på, och mycket hjälp att få.
--   **Anpassingspotential**  
+-   **Anpassningspotential**  
     Med sitt enorma utbud av plugins är möjligheterna till anpassning och utbyggnad ändlösa.
 -   **Lätt att hitta utvecklare**  
     Det är också lättare att hitta Wordpress-utvecklare och byråer som kan hjälpa en. Det gör det också lättare att få en gynnsam kostnadsbild.

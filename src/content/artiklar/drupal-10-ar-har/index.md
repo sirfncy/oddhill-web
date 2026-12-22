@@ -18,7 +18,7 @@ Med Claro har Drupal 10 tagit ett rejält kliv när det gäller [tillgänglighet
 
   
 
-![bild av gränsnittet i Claro](./646d187efee7bb87c36a4d03-claro-a7b946.png)
+![bild av gränssnittet i Claro](./646d187efee7bb87c36a4d03-claro-a7b946.png)
 
 ## Uppgraderad WYSIWYG-editor
 
@@ -31,7 +31,7 @@ Med CKEditor 5 kommer flera nya bra funktioner som kommer att göra livet lätta
 -   Mata in länkar enklare direkt i text med en svävande inmatningsbox.
 -   Enkelt och intuitivt gränssnitt för att lägga till bilder inline i text med automatiserad uppladdning och möjlighet att skala och skapa olika storlekar för responsiv design.
 
-![Bild av gränsnittet i ckeditor](./646d1898b4d3b9d24a31557b-ckeditor52-a7b954.png)
+![Bild av gränssnittet i ckeditor](./646d1898b4d3b9d24a31557b-ckeditor52-a7b954.png)
 
 ## Det bästa sitter under huven
 
@@ -50,7 +50,7 @@ Med CKEditor 5 kommer flera nya bra funktioner som kommer att göra livet lätta
 -   **Composer 2.3**  
     Krävs för utveckling.
 
-## Upgradering från tidigare versioner
+## Uppgradering från tidigare versioner
 
 -   **Drupal 7**  
     Uppgradering inte möjlig. En migrering krävs, vilket innebär att man få bygga om och återskapa sajten i Drupal 10.

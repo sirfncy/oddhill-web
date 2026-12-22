@@ -39,7 +39,7 @@ Men design för de flesta baserats på den personliga uppfattningen, en magkäns
 
 Är hållbarhet en trend eller en rörelse? Eller både och? En sak som är säker är vi kommer känna av dess effekt även på 20-talet.
 
-2017 kom ett lagkrav i Sverige som sa att alla företag som har antingen 250 anställda, en balansomslutning på 175 mkr eller en nettoomsättning på 350mkr måste börja hållbarhetsredovisa. Tanken med detta är såklart att statuera exempel som sedan skall sippra ner till fler företag.
+2017 kom ett lagkrav i Sverige som sa att alla företag som har antingen 250 anställda, en balansomslutning på 175 mkr eller en nettoomsättning på 350 mkr måste börja hållbarhetsredovisa. Tanken med detta är såklart att statuera exempel som sedan skall sippra ner till fler företag.
 
 Att hur man arbetar hållbart kommer att vara en förutsättning för att bedriva affärer under 2020-talet och då är troligtvis webben det största skyltfönstret mot marknaden.
 
@@ -70,7 +70,7 @@ Som nämnt tidigare tog GDPR oss med storm. Snart kommer en ny cookie-lag efter 
 1. Besökaren måste ge ett aktivt medgivande till att du som sajtägare får samla cookies om besökaren. Det innebär att möjligheten för till exempel re-marketing blir begränsad då detta inte få laddas in utan det aktiva medgivande. Samma sak gäller tracking över lag på sajten. Cookies som anses tekniskt nödvändiga för att besöka sajten är undantaget.
 2. Som besökare ska jag specifikt kunna slå av och på de cookies jag ger medgivande om att lämna ifrån mig.
 
-Under 2020-talet tror vi att man kommer se mpnga fler lagar och restriktioner för hur data får lov att användas.
+Under 2020-talet tror vi att man kommer se många fler lagar och restriktioner för hur data får lov att användas.
 
 ### _Bubblare!_
 

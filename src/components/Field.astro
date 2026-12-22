@@ -1,0 +1,34 @@
+---
+interface Props {
+  /** Unikt på sidan. */
+  id: string;
+  name: string;
+  label: string;
+  type?: 'text' | 'email' | 'tel';
+  autocomplete?: 'name' | 'email' | 'tel' | 'organization' | 'url';
+  /** Antal rader. Gör fältet till en textruta. */
+  rows?: number;
+  /** Visas om fältet är tomt. Gör fältet obligatoriskt. */
+  missing?: string;
+}
+const { id, label, type, rows, missing, ...attributes } = Astro.props;
+const Tag = rows ? 'textarea' : 'input';
+const wrong = type === 'email' ? 'Kontrollera e-postadressen. Den ska se ut så här: namn@exempel.se.' : undefined;
+---
+
+<div class="mb-4">
+  <label for={id}>{label}{missing && <span aria-hidden="true">*</span>}</label>
+  <Tag
+    {...attributes}
+    id={id}
+    type={type}
+    rows={rows}
+    required={!!missing}
+    maxlength={rows ? 5000 : 256}
+    data-missing={missing}
+    data-wrong={wrong}
+    aria-describedby={missing && `${id}-fel`}
+    class="mt-2 block w-full rounded-lg border border-ink/60 bg-paper px-4 py-2 text-base aria-invalid:border-2 aria-invalid:border-ink"
+  />
+  {missing && <p id={`${id}-fel`} class="text-base font-medium not-empty:mt-2"></p>}
+</div>

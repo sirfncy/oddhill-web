@@ -8,20 +8,22 @@ interface Props {
   role: string;
   /** Sidan porträttet står på. */
   side: 'left' | 'right';
+  /** Porträttet före texten i mobilen. Det till vänster är alltid först. */
+  portraitFirst?: boolean;
 }
-const { title, image, name, role, side } = Astro.props;
+const { title, image, name, role, side, portraitFirst } = Astro.props;
 const left = side === 'left';
 ---
 
 {/* Porträttet går ända ut till ramlinjen. I mobilen går det ut till fönsterkanten. */}
-<section class:list={['flex gap-part pt-section md:items-center', left ? 'flex-col-reverse md:flex-row-reverse md:pr-gutter' : 'flex-col md:flex-row md:pr-frame md:pl-gutter']}>
+<section class:list={['flex gap-part pt-section md:items-center', left || portraitFirst ? 'flex-col-reverse' : 'flex-col', left ? 'md:flex-row-reverse md:pr-gutter' : 'md:flex-row md:pr-frame md:pl-gutter']}>
   <div class:list={['reveal max-md:px-gutter md:flex-1', !left && 'md:pl-gutter']}>
     <h2 class="max-w-xl text-subheading font-medium text-balance">{title}</h2>
     <p class="line-above mt-6 max-w-2xl text-lead italic"><slot /></p>
   </div>
   <figure class:list={['reveal w-4/5 [--reveal-y:0] md:w-2/5', left ? '[--reveal-x:-6rem]' : '[--reveal-x:6rem] max-md:ml-auto']}>
     <Image src={image} alt={`Porträtt av ${name}`} width={580} class:list={['h-auto w-full', left && 'md:pl-frame']} />
-    <figcaption class:list={['mt-4 flex items-center gap-2 text-sm md:text-lg', left ? 'before:h-px before:w-12 before:min-w-4 before:shrink-999 before:bg-ink' : 'justify-end after:h-px after:w-12 after:min-w-4 after:shrink-999 after:bg-ink']}>
+    <figcaption class:list={['signature mt-4', !left && 'flex-row-reverse before:origin-right']}>
       {name}, {role}, Odd Hill
     </figcaption>
   </figure>

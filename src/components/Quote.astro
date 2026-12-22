@@ -8,7 +8,7 @@ const { text, source, image, alt } = Astro.props;
 <section class="grid items-center gap-part px-gutter pt-section md:grid-cols-2 md:px-frame">
   <Image src={image} alt={alt} width={640} class="reveal mx-auto h-auto w-full" />
   <figure class="reveal md:pr-gutter">
-    <blockquote class="text-large italic">”{text}”</blockquote>
-    <figcaption class="line-above mt-6 text-lg">{source}</figcaption>
+    <blockquote class="text-lg italic md:text-large">”{text}”</blockquote>
+    <figcaption class="signature mt-6">{source}</figcaption>
   </figure>
 </section>

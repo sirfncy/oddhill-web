@@ -13,9 +13,9 @@ MVP är en förkortning för Minimum Viable Product. Det är ett viktigt koncept
 
 Man kan se det lite som en smart och kostnadseffektiv genväg. Det snabbaste och minst kostsamma sättet att ta reda på om en ny produkt har förutsättningar att bli lönsam. Den slutgiltiga produkten kan mycket väl komma att kräva fler egenskaper och funktioner för att nå ända fram. Men först efter att MVP:n visat sig gå hem hos målgruppen.
 
-> An MVP is the version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least amount of effort.
+> <span lang="en">An MVP is the version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least amount of effort.</span>
 >
-> Eric Ries, entreprenör, bloggare and författare av "The Lean Startup".
+> Eric Ries, entreprenör, bloggare och författare av ”The Lean Startup”.
 
 ## Fördelarna med en MVP
 
@@ -48,7 +48,7 @@ Som vi var inne på i början är hastighet en viktig faktor. Den pågående dig
 -   **Facebook**  
     När den första versionen av Facebook lanserades var den bara ett grundläggande socialt medium för att connecta med vänner. Profilerna var så sparsmakade de kunde vara och medlemmarna bestod enbart av Harvardstudenter. Resten är historia.
 -   **Dropbox**  
-    Iden till Dropbox föddes ur en demo-video som förklarade fördelarna med att förvara data och filer på en plats. Feedback från användare hjälpte det som sedan blev en starup att samla in sin finansiering.
+    Idén till Dropbox föddes ur en demo-video som förklarade fördelarna med att förvara data och filer på en plats. Feedback från användare hjälpte det som sedan blev en startup att samla in sin finansiering.
 
 <aside>
 

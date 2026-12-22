@@ -23,7 +23,7 @@ Att upphandla utvecklingsprojekt till fast pris kräver mycket av beställaren. 
 
 Så gott som all prissättning i IT-branschen sker utifrån tidsestimat, även för fast prissättning. Man beräknar det antal arbetstimmar som behövs för att bygga och leverera lösningen och det fasta pris man får består i praktiken av ett antal timmar. Vill beställaren i ett fast pris-projekt göra ändringar eller tillägg under resans gång så kommer budgeten sannolikt att spricka. Man får också räkna med att leverantören kommer att vilja ta höjd för den risk det innebär att lämna fast pris på ett utvecklingsprojekt.
 
-Det ligger i beställarens intresse att fastprisestkmat också bygger på timmar. Att budgetar baseras på timmar möjliggör en bra planering och uppföljning, vilket i sin tur gör att leverantören kan lämna relevanta deadlines och leveransdatum, och hålla dem.
+Det ligger i beställarens intresse att fastprisestimat också bygger på timmar. Att budgetar baseras på timmar möjliggör en bra planering och uppföljning, vilket i sin tur gör att leverantören kan lämna relevanta deadlines och leveransdatum, och hålla dem.
 
 ## Agilt arbetssätt skall inte likställas med löpande timräkning
 

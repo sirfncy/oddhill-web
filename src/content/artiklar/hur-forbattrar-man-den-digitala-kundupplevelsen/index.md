@@ -73,13 +73,13 @@ Här några väl beprövade sätt att skapa värde och lyfta kundupplevelsen.
 -   **Chatbots**  
     Att ha en chat på webbplatsen öppen dygnet runt är kanske en av de mest populära funktionerna idag. Det ger en känsla av att det alltid finns en bemannad kundtjänst på plats, även om det är en robot. En chatbot kan ställa relevanta frågor i kontext och ge svar på initiala och grundläggande frågor.
 -   **Skräddarsytt innehåll**  
-    Det mest klassiska exemplet på detta är när Amazon kommer med förslag baserat på vad liknande kunder varit intresserade av. Men det hela kan dras längre än så. Har man tillgång till den specifika kundens intressen och historiska betteende på webbplatsen kan innehållet skräddarsys för en ännu personligare upplevelse.
+    Det mest klassiska exemplet på detta är när Amazon kommer med förslag baserat på vad liknande kunder varit intresserade av. Men det hela kan dras längre än så. Har man tillgång till den specifika kundens intressen och historiska beteende på webbplatsen kan innehållet skräddarsys för en ännu personligare upplevelse.
 -   **Påminnelser och statusuppdateringar**  
     Kunder generellt gillar att bli uppdaterade om vilken status deras köp och transaktion befinner sig i. När kommer varan att levereras? Påminnelser om att beställa tid för service eller att erbjuda automatisk prenumeration på förbrukningsvaror är olika sätt att hjälpa kunden. Att inte kommunicera är ett utmärkt sätt att förstöra relationen.
 -   **Användarkonton**  
     Idé med ett användarkonto är att en användare ska kunna spara adressuppgifter och liknande på webbplatsen eller e-handelssajten. Fördelen med det är att kunden slipper att mata in dem varje gång vid varje transaktion eller köp. Det öppnar även upp möjligheter för personalisering, köphistorik och andra funktioner som är värdefulla för användaren.
 -   **Användarforum**  
-    Användarforum har funnits ett bra tag. Det smarta med dem är att man slår två flugor i en smäll. Å ena sidan ebjuder man användarna värdefull hjälp till självhjälp. Å andra sidan är forumet i sin tur en perfekt plats att samla in information och få uppslag till att CX-förbättringar.
+    Användarforum har funnits ett bra tag. Det smarta med dem är att man slår två flugor i en smäll. Å ena sidan erbjuder man användarna värdefull hjälp till självhjälp. Å andra sidan är forumet i sin tur en perfekt plats att samla in information och få uppslag till att CX-förbättringar.
 
 ## Sammanfattning
 

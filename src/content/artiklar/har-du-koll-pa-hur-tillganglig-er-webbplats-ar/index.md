@@ -31,7 +31,7 @@ Länktexten ska tydligt förklara vart länken leder. Försök att skriva länkt
 
 ## Tangentbordsnavigering
 
-En del användare navigerar genom att använda tangentbordet istället för musen. Detta kan till exempel gälla användare med nedsatt syn eller nedsatt rörelseförmåga. Med hjälp av tabb-tangenten förflyttar användaren fokus på webbsidan. Vi kan tänka på fokus som motsvarande att hålla muspekaren över något innehåll på sidan som det går att klicka på. För att klicka på innehållet så trycker man på Enter-tangenten.Du rör dig tillbaka genom att hålla trycka shift- och tangenterna samtidigt.
+En del användare navigerar genom att använda tangentbordet istället för musen. Detta kan till exempel gälla användare med nedsatt syn eller nedsatt rörelseförmåga. Med hjälp av tabb-tangenten förflyttar användaren fokus på webbsidan. Vi kan tänka på fokus som motsvarande att hålla muspekaren över något innehåll på sidan som det går att klicka på. För att klicka på innehållet så trycker man på Enter-tangenten. Du rör dig tillbaka genom att hålla trycka shift- och tangenterna samtidigt.
 
 För att själv testa så börja med att ta dig till webbplatsens förstasida. Navigera sedan med hjälp av tabb-tangenten istället för musen.
 

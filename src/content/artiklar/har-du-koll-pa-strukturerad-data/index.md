@@ -15,7 +15,7 @@ När en sökmotor indexerar (läser av) en webbsida försöker den förstå inne
 
 Strukturerad data är ett standardiserat sätt att lägga till metainformation i koden på en webbsida så att den talar direkt till sökmotorerna. Den hjälper sökmotorerna att förstå innehållet och hur relevant det är för olika sökningar. Indexeringen är en process som sker automatiskt med hjälp av olika algoritmer. Även om dessa är väldigt smarta har de fortfarande svårt att förstå vad som är vad i innehållet och vad det betyder. De är beroende av metadata för detta.
 
-Varför man behöver strukturerad data är för att sökmotorerna nte ska förstå att bilden du lagt till är en produktbild. Koden säger att det är en produktbild och att sidan ifråga är en produktsida för en stickad tröja av ekologisk bomull. Med sådan information blir det lätt till exempel Google att matcha mot en specifik sökning.
+Varför man behöver strukturerad data är för att sökmotorerna ska förstå att bilden du lagt till är en produktbild. Koden säger att det är en produktbild och att sidan ifråga är en produktsida för en stickad tröja av ekologisk bomull. Med sådan information blir det lätt till exempel Google att matcha mot en specifik sökning.
 
 ## Mer om rich results
 

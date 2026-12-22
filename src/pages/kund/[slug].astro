@@ -31,7 +31,7 @@ const facts = [['Bransch', industry], ['Samarbete sedan', since]].filter(([, val
   <section class="px-gutter pt-section">
     <h2 class="caption">Vad vi gjort tillsammans</h2>
     {cases.map((entry) => <CaseRow entry={entry} year hideClient />)}
-    {!cases.length && <p class="mt-6 text-body">Tyvärr finns det inget case ännu för denna kund.</p>}
+    {!cases.length && <p class="mt-6 rounded-xl bg-blue-accent p-4 text-center">Tyvärr finns det inget case ännu för denna kund.</p>}
   </section>
   <Contact />
 </Layout>

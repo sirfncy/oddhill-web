@@ -8,5 +8,5 @@ const { image, alt } = Astro.props;
 {/* Bildcollage till vänster om text. I mobilen kommer texten först. */}
 <section class="flex flex-col gap-part px-gutter pt-section md:flex-row-reverse md:pl-frame">
   <div class="reveal text-body md:w-1/2"><slot /></div>
-  <Image src={image} alt={alt} width={640} class="reveal h-auto w-full self-start md:w-1/2" />
+  <Image src={image} alt={alt} width={640} class="reveal h-auto w-full self-start md:w-1/2 md:shrink-0" />
 </section>

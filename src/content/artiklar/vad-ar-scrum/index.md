@@ -36,7 +36,7 @@ Utgångspunkten i Scrum är att kravställningen (önskemålen om funktioner) ko
 
 I scrum sker således utvecklingen i iterationer (upprepade steg) där man börjar med den viktigaste och mest grundläggande funktionaliteten (dvs den som produktägaren prioriterar högst) och sedan bygger på med fler funktioner. Detta görs i så kallade ”sprintar” ‒ fasta leveranscykler på en till fyra veckor.
 
-När en sprint är avslutad samlar man ihop det som gjorts till en delleverans (ett inkrementent) som testas och utvärderas av projektets intressenter. Testresultatet visar hur produkten kan förbättras och utvecklas vidare. Vilka förbättringar och vilken utveckling som ska göras i kommande sprint, planeras under den pågående, utifrån den prioritering som produktägaren gjort.
+När en sprint är avslutad samlar man ihop det som gjorts till en delleverans (ett inkrement) som testas och utvärderas av projektets intressenter. Testresultatet visar hur produkten kan förbättras och utvecklas vidare. Vilka förbättringar och vilken utveckling som ska göras i kommande sprint, planeras under den pågående, utifrån den prioritering som produktägaren gjort.
 
 Det finns flera fördelar med detta:
 
@@ -91,7 +91,7 @@ Inkrement kan sägas vara ett av flera steg mot en färdig produkt, en version a
 
 ### Nackdelar
 
--   Hiearki av beslutstagare.
+-   Hierarki av beslutstagare.
 -   Kräver att kunden engagerar sig löpande.
 -   Mycket hänger på att estimaten och det är en utmaning att sätta tillförlitliga estimat.
 -   Kan leda till så kallad ”scope creep”, det vill säga att projektet växer genom icke auktoriserade tillägg, saker man inte kommit överens om.
@@ -99,7 +99,7 @@ Inkrement kan sägas vara ett av flera steg mot en färdig produkt, en version a
 -   Projektets slutliga deadline har en risk att hamna i skymundan, när teamet fokuserar på att nå individuella deadlines och att slutföra sprintar. Detta kan skapa förseningar.
 -   Svårt att applicera på stora team.
 -   Fungerar ofta sämre i projekt som kräver tydlig plan och högre grad av förutsägbarhet.
--   Sårbart om en medlem lämnar teamet ellert blir sjuk under en pågående sprint.
+-   Sårbart om en medlem lämnar teamet eller blir sjuk under en pågående sprint.
 
 ## Avslutningsvis
 

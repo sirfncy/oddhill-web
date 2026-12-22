@@ -36,7 +36,7 @@ Malmö Stadsteaters vision är att vara en angelägenhet för hela Skånes invå
 
 <figure>
 
-<video src="/video/konsten-att-forsta-publiken-e5581f.mp4" aria-label="Malmö Stadsteaters startsida med föreställningar i färgade rutor" muted loop playsinline controls preload="metadata"></video>
+<video src="/video/konsten-att-forsta-publiken-e5581f.mp4" width="1280" height="694" aria-label="Malmö Stadsteaters startsida med föreställningar i färgade rutor" muted loop playsinline controls preload="metadata"></video>
 
 </figure>
 
@@ -66,7 +66,7 @@ Med en trygg grund från insikterna från förstudien påbörjade Odd Hill desig
 
 <figure>
 
-<video src="/video/konsten-att-forsta-publiken-b1d55c.mp4" aria-label="Föreställningslistan med Romeo och Julia i ett rutnät av bilder och citat" muted loop playsinline controls preload="metadata"></video>
+<video src="/video/konsten-att-forsta-publiken-b1d55c.mp4" width="1278" height="710" aria-label="Föreställningslistan med Romeo och Julia i ett rutnät av bilder och citat" muted loop playsinline controls preload="metadata"></video>
 
 </figure>
 

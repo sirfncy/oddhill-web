@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import ArrowLink from '../components/ArrowLink.astro';
-import CaseTile from '../components/CaseTile.astro';
+import CaseTiles from '../components/CaseTiles.astro';
 import Contact from '../components/Contact.astro';
 import LogoMarquee from '../components/LogoMarquee.astro';
 import Lottie from '../components/Lottie.astro';
@@ -21,32 +21,32 @@ import stadsteater from '../assets/cases/malmo-stadsteater.webp';
 import visitSkane from '../assets/cases/visit-skane.webp';
 import forskoleforum from '../assets/cases/forskoleforum.webp';
 import dansteater from '../assets/cases/skanes-dansteater.webp';
-import { company } from '../data/site';
+import { company, years } from '../data/site';
 
 const description =
   'Odd Hill är en webbyrå i Malmö för verksamheter med komplexa digitala behov. Vi bygger affärskritisk webb där design och teknik hänger ihop.';
 
 const caseColumns = [
   [
-    { title: 'Business Region Skåne', slug: 'business-region-skane', image: brs },
-    { title: 'Lån & Spar Bank', slug: 'lan-och-spar-bank', image: lsb },
-    { title: 'Nordiskt Samarbete', slug: 'nordiskt-samarbete', image: nordiskt },
+    { title: 'Business Region Skåne', href: '/kund/business-region-skane', image: brs },
+    { title: 'Lån & Spar Bank', href: '/kund/lan-och-spar-bank', image: lsb },
+    { title: 'Nordiskt Samarbete', href: '/kund/nordiskt-samarbete', image: nordiskt },
   ],
   [
-    { title: 'Paxly', slug: 'paxly', image: paxly },
-    { title: 'Malmö Stadsteater', slug: 'malmo-stadsteater', image: stadsteater },
-    { title: 'Visit Skåne', slug: 'visit-skane', image: visitSkane },
+    { title: 'Paxly', href: '/kund/paxly', image: paxly },
+    { title: 'Malmö Stadsteater', href: '/kund/malmo-stadsteater', image: stadsteater },
+    { title: 'Visit Skåne', href: '/kund/visit-skane', image: visitSkane },
   ],
   [
-    { title: 'Förskoleforum', slug: 'forskoleforum', image: forskoleforum },
-    { title: 'Skånes Dansteater', slug: 'skanes-dansteater', image: dansteater },
+    { title: 'Förskoleforum', href: '/kund/forskoleforum', image: forskoleforum },
+    { title: 'Skånes Dansteater', href: '/kund/skanes-dansteater', image: dansteater },
   ],
 ];
 
 const skills = [
   ['Webbanalys', 'webbanalys'], ['API-kopplingar', 'api-kopplingar'], ['Prestandaoptimering', 'prestandaoptimering'],
   ['Förvaltning', 'forvaltning'], ['Säkerhet', 'sakerhet'], ['Tillgänglighet', 'tillganglighet'], ['SEO', 'seo'],
-  ['UX/UI-design', 'ui-ux-design'], ['Användertester', 'anvandartester'], ['AI-strategi', 'ai-strategi'],
+  ['UX/UI-design', 'ui-ux-design'], ['Användartester', 'anvandartester'], ['AI-strategi', 'ai-strategi'],
   ['Konverteringsoptimering', 'konverteringsoptimering'],
 ];
 ---
@@ -56,40 +56,46 @@ const skills = [
   description={description}
   jsonLd={{
     '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: company.name,
-    url: Astro.site,
-    logo: new URL('/apple-touch-icon.png', Astro.site),
-    description,
-    email: company.email,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: company.street,
-      postalCode: company.postalCode,
-      addressLocality: company.city,
-      addressCountry: 'SE',
-    },
-    sameAs: [company.linkedin, company.instagram, company.facebook],
+    '@graph': [
+      // Namnet som Google visar i sökresultaten.
+      { '@type': 'WebSite', name: company.name, url: Astro.site },
+      {
+        '@type': 'Organization',
+        name: company.name,
+        url: Astro.site,
+        logo: new URL('/apple-touch-icon.png', Astro.site),
+        description,
+        email: company.email,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: company.street,
+          postalCode: company.postalCode,
+          addressLocality: company.city,
+          addressCountry: 'SE',
+        },
+        sameAs: [company.linkedin, company.instagram, company.facebook],
+      },
+    ],
   }}
 >
-  <section class="relative flex min-h-[calc(100svh-var(--spacing-header))] flex-col items-center justify-center px-gutter py-part text-center">
+  <section class="relative flex flex-col items-center justify-center px-gutter pt-section pb-part text-center md:min-h-[calc(100svh-var(--spacing-header))] md:pt-part">
     <Flower aria-hidden="true" class="absolute top-1/2 left-1/2 -z-1 h-auto w-[min(80vw,36rem)] -translate-1/2 text-blue-accent opacity-36" />
     <p class="mb-4 text-lead">Affärskritisk webb &amp; digital innovation</p>
     <h1 class="text-display font-bold tracking-tight">Svårt <br />behöver inte <br />vara krångligt</h1>
     <p class="mt-6 max-w-5xl text-lead">
       Odd Hill är en webbyrå i Malmö för verksamheter med komplexa digitala behov. Vi bygger lösningar där design och teknik måste hänga ihop. Det är inte alltid enkelt. Men vägen dit ska vara rak och samarbetet okomplicerat.
     </p>
-    <a href="#tjanster" class="mt-part grid size-16 place-items-center rounded-full bg-paper" aria-label="Gå till nästa sektion">
+    <a href="#tjanster" class="mt-part hidden size-16 place-items-center rounded-full bg-paper md:grid" aria-label="Gå till nästa sektion">
       <svg aria-hidden="true" viewBox="0 0 24 24" class="size-8 motion-safe:animate-[bounce_1s_4]" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16m-6-6 6 6 6-6"></path></svg>
     </a>
   </section>
 
   <section id="tjanster" class="grid items-center gap-part px-gutter md:grid-cols-2">
     <div class="reveal">
-      <h2 class="text-heading font-medium text-balance">Från idé till färdig upplevelse</h2>
+      <h2 class="text-3xl font-medium text-balance md:text-heading">Från idé till färdig upplevelse</h2>
       <ArrowLink href="/tjanster">Utforska vad vi gör</ArrowLink>
     </div>
-    <Lottie src={servicesAnimation} class="aspect-square w-full" />
+    <Lottie src={servicesAnimation} class="aspect-square w-full max-md:order-first" />
   </section>
 
   <div class="relative">
@@ -102,29 +108,21 @@ const skills = [
     />
 
     <section class="px-gutter pt-section">
-      <h2 class="text-large">Okrångliga samarbeten</h2>
-      <div class="mt-6 grid gap-4 md:grid-cols-3">
-        {
-          caseColumns.map((column, i) => (
-            <ul class:list={['grid content-start gap-4', i === 1 && 'md:drift md:pt-section']}>
-              {column.map(({ slug, ...tile }) => <li class="reveal"><CaseTile href={`/kund/${slug}`} {...tile} /></li>)}
-            </ul>
-          ))
-        }
-      </div>
+      <h2 class="mb-6 text-large">Okrångliga samarbeten</h2>
+      <CaseTiles columns={caseColumns} />
     </section>
   </div>
 
   <LogoMarquee />
 
-  <Story side="right" title="Först behöver man förstå vad som faktiskt behövs" image={oliver} name="Oliver Nilsson" role="Utvecklare">
+  <Story side="right" portraitFirst title="Först behöver man förstå vad som faktiskt behövs" image={oliver} name="Oliver Nilsson" role="Utvecklare">
     Jag gillar att sätta mig in i nya sammanhang. Det kan vara att integrera ett biljettsystem för Malmö Stadsteater eller CRM för Förskoleforum. I grunden handlar det om samma sak, att förstå behoven ordentligt, så att lösningen faktiskt passar dem som ska använda den.
   </Story>
 
   <section class="px-gutter pt-section">
     <div class="reveal">
       <p class="text-large">Bredd &amp; kompetens</p>
-      <h2 class="text-title font-medium">17 år av problemlösning</h2>
+      <h2 class="text-title font-medium">{years} år av problemlösning</h2>
     </div>
     <div class="reveal mt-6 grid gap-x-part gap-y-6 text-lead md:grid-cols-2">
       <p>Erfarenheten gör inte varje uppgift enkel. Men den hjälper oss att veta var vi ska börja. Sedan 2009 har vi byggt allt från webbapplikationer och e-handel till integrationer och komplexa system. Det har gett oss en bred teknisk erfarenhet och en bra känsla för vad som faktiskt håller över tid.</p>

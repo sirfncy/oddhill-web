@@ -38,7 +38,7 @@ Utifrån detta kunde vi bland annat identifiera att webbplatsen:
 - Sidorna för Nordiska ministerrådet och Nordiska rådet var inte tillräckligt framhävda och användare missade ofta viktig information om dessa organisationer.
 - Väsentlig information dolde sig bakom flikar som inte var uppenbart klickbara för besökarna.
 
-> Samarbejdet med Odd Hill har givet redaktørerne en lang række nye fleksible muligheder på norden.org, så sitet nu fremstår moderne og mere overskueligt. Processen har være lærerig, sjov og givende, og vi er superglade for at kunne give brugerne en bedre oplevelse, når de besøger sitet.
+> <span lang="da">Samarbejdet med Odd Hill har givet redaktørerne en lang række nye fleksible muligheder på norden.org, så sitet nu fremstår moderne og mere overskueligt. Processen har være lærerig, sjov og givende, og vi er superglade for at kunne give brugerne en bedre oplevelse, når de besøger sitet.</span>
 >
 > Ole Nørskov, Kommunikasjonsavdelingen (KOMM), Nordiskt Samarbete
 

@@ -23,6 +23,12 @@ export const company = {
   facebook: 'https://www.facebook.com/oddhill/',
 };
 
+/** Så många år har Odd Hill funnits. Räknas ut när sajten byggs. */
+export const years = new Date().getFullYear() - 2009;
+
+/** Visar Google Search Console att sajten är er. */
+export const searchConsole = 'xzjfs73p3W7hZUKGhGHwAp2KFYBBnaWpkTxdmS8KBdI';
+
 /** Mätning. Laddas bara på den riktiga sajten, och bara om besökaren har sagt ja. */
 export const tracking = { host: 'oddhill.se', google: 'G-FNRLXKCGW0', linkedin: '9815722' };
 

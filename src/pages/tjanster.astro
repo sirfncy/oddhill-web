@@ -46,7 +46,7 @@ const tools = ['Drupal', 'React', 'WordPress', 'Node', 'Symfony', 'Sanity', 'AI'
       services.map(({ title, text, image }) => (
         <li class="reveal text-center md:text-left">
           <Image src={image} alt="" width={400} class="mx-auto aspect-square w-1/2 rounded-3xl md:w-full" />
-          <h2 class="mt-4 text-lead font-normal">{title}</h2>
+          <h2 class="mt-4 text-large font-normal md:text-lead">{title}</h2>
           <p class="text-lg">{text}</p>
         </li>
       ))

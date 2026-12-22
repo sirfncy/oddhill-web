@@ -33,7 +33,7 @@ Kvällens sista talare var **Rickard Hansson** med sin presentation ”Building 
 
 </figure>
 
-> When an agent keeps drifting, the fix is almost never a better prompt.
+> <span lang="en">When an agent keeps drifting, the fix is almost never a better prompt.</span>
 >
 > Richard Hansson
 
@@ -48,6 +48,8 @@ En tydlig röd tråd genom kvällen var vikten av struktur och kontext. Flera ta
 I grund och botten handlar det om hur man skapar så bra förutsättningar som möjligt för AI:n att kunna hjälpa till effektivt. Även om dagens modeller är imponerande skickliga så har de fortfarande svårt för sammanhang och långsiktig kontext. Utan tydliga riktlinjer riskerar man att få olika svar på samma problem från en session till en annan, som Pelle Wessman var inne på. 
 
 Det var intressant att se hur MCP kan fungera som ett slags API mellan projektet och agenten, där AI:n får tillgång till rätt kontext, dokumentation och verktyg. Man kan i princip styra vilka verktyg, ramverk och arbetssätt som gäller för ett specifikt projekt. Vi pratade också om att även om verktyg som Copilot får mycket kontext via VS Code så behöver man fortfarande ofta hänvisa till specifika filer och manuellt förklara sammanhang, vilket lätt leder till mycket promptande och frustration. Så finns det sätt att underlätta för agenten att sätta sig in i kontexten utan att behöva peka manuellt, är vi nyfikna på att utforska hur det kan fungera för oss.
+
+<!-- cta -->
 
 ### Code health – framtidssäkra din kod
 

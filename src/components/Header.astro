@@ -6,11 +6,11 @@ import Socials from './Socials.astro';
 import { nav, secondaryNav } from '../data/site';
 
 const path = `/${Astro.url.pathname.slice(import.meta.env.BASE_URL.length)}`.replace(/\/{2,}/g, '/').replace(/\.html$/, '');
-const current = (href: string) => (path === href || path.startsWith(`${href}/`) ? 'page' : undefined);
+const current = (href: string) => (path === href ? 'page' : path.startsWith(`${href}/`) ? 'true' : undefined);
 ---
 
 <header
-  class="grain fixed inset-x-0 top-0 z-40 h-header border-b border-ink/60 bg-[radial-gradient(circle_farthest-corner,var(--bar-light,var(--tone-light)),var(--bar,var(--tone)))]"
+  class="grain fixed inset-x-0 top-0 print:absolute z-40 h-header border-b border-ink/60 bg-[radial-gradient(circle_farthest-corner,var(--bar-light,var(--tone-light)),var(--bar,var(--tone)))]"
 >
   <a href="/" class="absolute -top-2 left-0 block w-28 md:w-36 xl:w-50">
     <Image src={logo} alt="Odd Hill, till startsidan" width={208} loading="eager" class="h-auto w-full" />
@@ -19,7 +19,7 @@ const current = (href: string) => (path === href || path.startsWith(`${href}/`) 
     type="button"
     id="meny-oppna"
     aria-haspopup="dialog"
-    class="absolute inset-y-0 right-gutter flex cursor-pointer items-center gap-2 text-body"
+    class="absolute inset-y-0 right-gutter flex cursor-pointer items-center gap-2 text-body md:right-[5vw]"
   >
     Meny
     <span aria-hidden="true" class="grid gap-2"><i class="h-0.5 w-10 bg-ink"></i><i class="h-0.5 w-6 bg-ink"></i></span>
@@ -31,7 +31,7 @@ const current = (href: string) => (path === href || path.startsWith(`${href}/`) 
   aria-label="Meny"
   class="m-0 h-dvh max-h-none w-screen max-w-none bg-[radial-gradient(circle_farthest-corner,var(--color-yellow-light),var(--color-yellow))]"
 >
-  <div class="flex h-header justify-end border-ink/60 px-gutter md:border-b">
+  <div class="flex h-header justify-end border-ink/60 px-gutter md:border-b md:px-[5vw]">
     <button type="button" id="meny-stang" class="flex cursor-pointer items-center gap-2 text-body">
       Stäng
       <span aria-hidden="true" class="grid gap-2"><i class="h-0.5 w-10 bg-ink"></i><i class="h-0.5 w-6 bg-ink"></i></span>
@@ -62,10 +62,8 @@ const current = (href: string) => (path === href || path.startsWith(`${href}/`) 
 
 <script>
   const dialog = document.querySelector<HTMLDialogElement>('#meny')!;
-  document.querySelector('#meny-oppna')!.addEventListener('click', () => {
-    dialog.showModal();
-    document.documentElement.style.overflow = 'hidden';
-  });
+  document.querySelector('#meny-oppna')!.addEventListener('click', () => dialog.showModal());
   document.querySelector('#meny-stang')!.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => (document.documentElement.style.overflow = ''));
+  // Annars är menyn fortfarande öppen när besökaren går tillbaka till sidan.
+  addEventListener('pagehide', () => dialog.close());
 </script>

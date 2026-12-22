@@ -27,7 +27,7 @@ Lottie är ett filformat som kan användas för att lägga in animationer på en
 
 <figure>
 
-<video src="/video/kampanjsajt-med-animationer-33768f.mp4" aria-label="Kampanjsajtens första vy med rubriken Som det borde funka och animerade teckningar" muted loop playsinline controls preload="metadata"></video>
+<video src="/video/kampanjsajt-med-animationer-33768f.mp4" width="1280" height="710" aria-label="Kampanjsajtens första vy med rubriken Som det borde funka och animerade teckningar" muted loop playsinline controls preload="metadata"></video>
 
 <figcaption>"Nedräknaren" är det första som möter en när man öppnar upp kampanjsidan. Den bygger på annonskampanjens kreativa idé – att visa problemen med en överbelastad växel på ett humoristiskt sätt.</figcaption>
 
@@ -35,7 +35,7 @@ Lottie är ett filformat som kan användas för att lägga in animationer på en
 
 <figure>
 
-<video src="/video/kampanjsajt-med-animationer-20baa3.mp4" aria-label="Avsnittet En växel bland molnen med pennritade moln som tecknas fram" muted loop playsinline controls preload="metadata"></video>
+<video src="/video/kampanjsajt-med-animationer-20baa3.mp4" width="1278" height="710" aria-label="Avsnittet En växel bland molnen med pennritade moln som tecknas fram" muted loop playsinline controls preload="metadata"></video>
 
 <figcaption>Sajten innehåller flera "pennritade" animationer som ska ringa in och lyfta fram fördelarna med Telavox molnbaserade växellösning.</figcaption>
 
@@ -43,7 +43,7 @@ Lottie är ett filformat som kan användas för att lägga in animationer på en
 
 <figure>
 
-<video src="/video/kampanjsajt-med-animationer-1edd7a.mp4" aria-label="Animerad knappsats med rubriken Main number" muted loop playsinline controls preload="metadata"></video>
+<video src="/video/kampanjsajt-med-animationer-1edd7a.mp4" width="1264" height="720" aria-label="Animerad knappsats med rubriken Main number" muted loop playsinline controls preload="metadata"></video>
 
 </figure>
 

@@ -38,7 +38,7 @@ const { Content } = await render(entry);
       <Person person={author} size="large" class="mt-part" />
     </PageHero>
     <div class="px-gutter pt-part">
-      <Image src={hero} alt={heroAlt} width={1216} loading="eager" fetchpriority="high" class="aspect-video w-full rounded-3xl object-cover" />
+      <Image src={hero} alt={heroAlt} width={1024} loading="eager" fetchpriority="high" class="mx-auto aspect-video w-full max-w-5xl rounded-3xl object-cover" />
     </div>
     <div class="labelled px-gutter"><Content /></div>
     {cta && <Cta {...cta} />}

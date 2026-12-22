@@ -99,7 +99,7 @@ Det uppstår alltid situationer då man måste göra en felanmälan. Kanske bero
 
 ### Vidareutveckling
 
-Vi har hela vägen i denna artikel nämnt projekt, vilket egentligen är en felaktig term för en webblösning. Man ska aldrig se en webblösning som ett projekt. Det har förvisso en start men bör aldrig ha ett slut. Sfären webb är så otroligt snabbrörlig och våra användare ställer högre och högre krav på oss som företag och på våra tjänster och/eller produkter. I takt med att våra målgruppers behov förändras måste vi också vara snabbrörliga och anpassa oss för att inte mista marknadsandelar till en konkurrent. Därför ska alla webblösningar alltid ha en avsatt budget för löpande vidareutveckling. Hur stor budget man bör avsätta i vidareutveckling beror på många faktorer bland annat bransch, företag, målgrupp, tjänst eller produk. Din leverantör kan hjälpa dig med vad som är rimligt för just er.
+Vi har hela vägen i denna artikel nämnt projekt, vilket egentligen är en felaktig term för en webblösning. Man ska aldrig se en webblösning som ett projekt. Det har förvisso en start men bör aldrig ha ett slut. Sfären webb är så otroligt snabbrörlig och våra användare ställer högre och högre krav på oss som företag och på våra tjänster och/eller produkter. I takt med att våra målgruppers behov förändras måste vi också vara snabbrörliga och anpassa oss för att inte mista marknadsandelar till en konkurrent. Därför ska alla webblösningar alltid ha en avsatt budget för löpande vidareutveckling. Hur stor budget man bör avsätta i vidareutveckling beror på många faktorer bland annat bransch, företag, målgrupp, tjänst eller produkt. Din leverantör kan hjälpa dig med vad som är rimligt för just er.
 
 ## Avslutningsvis
 

@@ -45,7 +45,7 @@ Det finns även flera bra digitala verktyg att använda om man vill göra bredar
 -   **Heatmaps**  
     Värmekartor som visar var användarna klickar på sidan. Delar av sidan som fått många klickar kommer att markeras med gult till rött, där rött betyder många klick. Man kan också få värmekartor som visar hur sidan scannats av med användarnas muspekare.
 
-## Usability best practise
+## Usability best practice
 
 All gränssnittsdesign börjar med en undersökningsdel där man tittar på användarna, deras förutsättningar, vilka problem som behöver lösas och så vidare.
 
@@ -67,6 +67,6 @@ Usability är en vetenskap som hjälper oss att ta fram produkter som är lätta
 
 ## Behöver ni hjälp?
 
-Vi hjälper er gärna undersöka hur användbarheten kan förbättras. Låt oss göra en [UX-granskning](/artiklar/ux-granskning-ux-audit) av er hemsida, e-handel, applikakation, intranät eller vad det nu kan vara. Då kikar vi samtidigt även på UX, användarupplevelsen.
+Vi hjälper er gärna undersöka hur användbarheten kan förbättras. Låt oss göra en [UX-granskning](/artiklar/ux-granskning-ux-audit) av er hemsida, e-handel, applikation, intranät eller vad det nu kan vara. Då kikar vi samtidigt även på UX, användarupplevelsen.
 
 > Usability är en vetenskap som hjälper oss att ta fram produkter som är lätta och intuitiva att använda. Produkter med god usability är på sikt mer lönsamma och framgångsrika.

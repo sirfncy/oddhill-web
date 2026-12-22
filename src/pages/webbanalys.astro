@@ -1,0 +1,48 @@
+---
+import Campaign from '../layouts/Campaign.astro';
+import Field from '../components/Field.astro';
+import Form from '../components/Form.astro';
+
+const included = [
+  [
+    ['Säkerhetsrisker', 'Vi går igenom sajtens tekniska säkerhet och identifierar eventuella risker och sårbarheter.'],
+    ['Teknik & plattform', 'Vi tittar på hur er nuvarande lösning mår och vad som börjar bli gammalt eller begränsande.'],
+  ],
+  [
+    ['UX & konvertering', 'Vi ser över var användarna riskerar att fastna, tveka eller försvinna.'],
+    ['Nästa steg', 'Ni får konkreta rekommendationer om vad som är viktigast att ta tag i först.'],
+  ],
+];
+---
+
+<Campaign
+  title="Har webben blivit svårare än den borde vara?"
+  description="Säkerhet, gamla system, nya behov eller en sajt som inte längre hänger med verksamheten. Det är inte alltid självklart var problemet ligger eller vad som är viktigast att ta tag i först."
+  eyebrow="Kostnadsfri analys"
+  lede="Säkerhetsrisker, gamla system, nya behov eller en sajt som inte längre hänger med verksamheten. Det är inte alltid självklart var problemet ligger eller vad som är viktigast att ta tag i först. Låt Odd Hill gå igenom er webb, reda ut vad som skaver och hjälpa er se vad som behöver göras nu, senare eller kanske inte alls. För det kan vara svårt att veta vad som behöver göras. Det ska inte vara krångligt att ta reda på det."
+>
+  <Fragment slot="form">
+    <h2 class="mb-6 text-large font-medium"><strong class="font-bold">Krångla inte till det.</strong> Få koll på nuläget, riskerna och vad som borde vara ert nästa steg.</h2>
+    <Form name="Webbanalys" button="Låt oss börja!" thanks="Tack! Nu tar vi det härifrån.">
+      <Field id="analys-epost" name="epost" label="E-post" type="email" autocomplete="email" missing="Skriv din e-postadress, så att vi kan svara." />
+      <Field id="analys-webbplats" name="webbplats" label="Webbsida" autocomplete="url" missing="Skriv adressen till er webbsida." />
+      <label class="mb-6 flex gap-4 text-base">
+        <input type="checkbox" name="analys" value="Ja" class="size-6 shrink-0 accent-ink" />
+        Ja, jag vill att Odd Hill gör en analys av min sajt, och att jag därefter får en rapport som vi går igenom under ett kort möte.
+      </label>
+    </Form>
+  </Fragment>
+
+  <section class="px-gutter pt-section">
+    <h2 class="text-heading font-medium">Vad ingår?</h2>
+    <div class="mt-6 grid gap-part text-body md:grid-cols-2">
+      {
+        included.map((column) => (
+          <ul class="reveal list-disc space-y-4 border-l-3 border-blue-deep pl-8">
+            {column.map(([title, text]) => <li><strong class="font-medium">{title}</strong><br />{text}</li>)}
+          </ul>
+        ))
+      }
+    </div>
+  </section>
+</Campaign>

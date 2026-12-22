@@ -23,10 +23,10 @@ const [{ id: clientId, data: { name } }, person] = [await getEntry(client), awai
   ]}
 >
   {year && <p class="text-2xl font-medium text-navy">{entry.data.year}</p>}
-  <Image src={teaser} alt="" width={560} class="aspect-4/3 w-full rounded-3xl object-cover" />
+  <Image src={teaser} alt="" width={560} class="aspect-4/3 w-full rounded-3xl object-cover max-md:max-w-70" />
   <div>
     {!hideClient && <p><a href={`/kund/${clientId}`} class="relative z-1 underline-offset-4 hover:underline">{name}</a></p>}
-    <Heading class="text-large font-medium">
+    <Heading class="text-3xl font-medium md:text-large">
       <a href={`/case/${entry.id}`} class="group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4 after:absolute after:inset-0">{title}</a>
     </Heading>
     <p class="mt-2 max-w-3xl text-lg text-ink/70">{description}</p>

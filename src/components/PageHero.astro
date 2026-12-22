@@ -39,6 +39,6 @@ const breadcrumbs = crumbs && {
   }
   {eyebrow && <p class="text-lead">{eyebrow}</p>}
   <h1 class:list={['max-w-4xl font-bold text-balance', sizes[size]]}>{title}</h1>
-  {lede && <p class="mt-4 max-w-2xl text-lead text-ink/70">{lede}</p>}
+  {lede && <p class="mt-4 max-w-2xl text-large text-ink/70 md:text-lead">{lede}</p>}
   <slot />
 </header>

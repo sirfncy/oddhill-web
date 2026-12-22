@@ -7,7 +7,6 @@ year: 2024
 order: 7
 hero: "./15-1-1x-3709a9.webp"
 heroAlt: "Målning av ett stenbrott med huggna stenblock längs en sandig väg"
-teaser: "./sfmk-konst-61c34d.webp"
 skills: ["hosting-drift"]
 results: ["Uppgradering av plattformen från Drupal 7 till en stabil och långsiktig Drupal 9-lösning.","Implementering av flexibla innehållsblock för att ge redaktörerna större kreativ frihet.","Nytt, sammanhållet visuellt uttryck som lyfter stiftelsens budskap.","Integration med Mailchimp för smidigare kommunikation med medlemmar och intressenter.","Genomfört som ett pro bono-projekt där praktikanter arbetade i ett skarpt kundcase.","Mentorledd designprocess med fokus på både kundnytta och utbildning.","En lanserad och levande webbplats som är enkel för en ideell organisation att förvalta."]
 cta: {"title":"Behöver ni en modern och flexibel webbplats i Drupal?","text":["Vi hjälper er att strukturera komplext innehåll, skapa sömlösa användarupplevelser och bygga en skräddarsydd Drupal-lösning som är enkel att förvalta och växa i över tid."],"label":"Vill ni också förnya er digitala närvaro med Drupal? Hör av er så berättar vi mer.","href":"/kontakta-oss"}
@@ -15,7 +14,7 @@ cta: {"title":"Behöver ni en modern och flexibel webbplats i Drupal?","text":["
 
 ## Min ingång
 
-I det här pro bono-projektet ville vi hjälpa Stiftelsen för Malmö Konstmuseum att komma ur sin gamla tekniska kostym. Deras befintliga sajt i Drupal 7 var svårarbetad och började nå slutet av sin livslängd, vilket begränsade deras möjligheter att kommunicera sitt ideella arbete. Som UX-designer var mitt mål att skapa något som kändes inspirerande och levande, men som samtidigt var extremt resurseffektivt att förvalta för en organisation som drivs av engagemang snarare än stora webbbudgetar.
+I det här pro bono-projektet ville vi hjälpa Stiftelsen för Malmö Konstmuseum att komma ur sin gamla tekniska kostym. Deras befintliga sajt i Drupal 7 var svårarbetad och började nå slutet av sin livslängd, vilket begränsade deras möjligheter att kommunicera sitt ideella arbete. Som UX-designer var mitt mål att skapa något som kändes inspirerande och levande, men som samtidigt var extremt resurseffektivt att förvalta för en organisation som drivs av engagemang snarare än stora webbudgetar.
 
 ## Så löste jag det
 

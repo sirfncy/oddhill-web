@@ -15,13 +15,13 @@ const portrait = { blue, yellow, green, white: green }[Astro.props.tone ?? 'blue
 <section id="kontakt" class="grid gap-part px-gutter pt-section md:grid-cols-5 md:pl-frame">
   <figure class="reveal [--reveal-x:-6rem] [--reveal-y:0] md:col-span-2">
     <Image src={portrait} alt="" width={600} class="h-auto w-full" />
-    <figcaption class="mt-4 flex items-center gap-2 text-sm before:h-px before:shrink-0 before:w-12 before:bg-ink md:text-lg">
+    <figcaption class="signature mt-4">
       {contact.name}, {contact.title}, Odd Hill
     </figcaption>
   </figure>
   <div class="reveal md:col-span-3">
     <p class="text-large">Kontakt</p>
-    <h2 class="text-hero font-semibold tracking-tight">Prata med {contact.firstName}</h2>
+    <h2 class="text-title font-semibold tracking-tight md:text-hero">Prata med {contact.firstName}</h2>
     <p class="mt-4 mb-6 text-lead">
       Har ni något ni vill bygga, förbättra eller bara bolla en idé? Hör av er, så återkommer vi snabbt och hjälper er att hitta nästa steg.
     </p>

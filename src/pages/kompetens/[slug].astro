@@ -34,7 +34,7 @@ const [skills, clients] = [await getSkills(), await getClients()];
   <section class="px-gutter pt-section">
     <h2 class="caption">Case inom området</h2>
     {cases.map((entry) => <CaseRow entry={entry} year />)}
-    {!cases.length && <p class="mt-6 text-body">Tyvärr finns det inga case inom detta område ännu.</p>}
+    {!cases.length && <p class="mt-6 rounded-xl bg-blue-accent p-4 text-center">Tyvärr finns det inga case inom detta område ännu.</p>}
   </section>
   <Cta
     white
@@ -47,13 +47,13 @@ const [skills, clients] = [await getSkills(), await getClients()];
     <h2 class="caption">Bläddra vidare</h2>
     <div class="mt-6 grid gap-part md:grid-cols-2">
       <div>
-        <h3 class="text-large font-medium">Efter kompetens</h3>
+        <h3 class="text-heading font-medium md:text-large">Efter kompetens</h3>
         <ul class="mt-4 flex flex-wrap gap-2">
           {skills.map(({ id, data }) => <li><a href={`/kompetens/${id}`} aria-current={id === skill.id ? 'page' : undefined} class="tag">{data.title}</a></li>)}
         </ul>
       </div>
       <div>
-        <h3 class="text-large font-medium">Efter kund</h3>
+        <h3 class="text-heading font-medium md:text-large">Efter kund</h3>
         <ul class="mt-4 flex flex-wrap gap-2">
           {clients.map(({ id, data }) => <li><a href={`/kund/${id}`} class="tag">{data.name}</a></li>)}
         </ul>
