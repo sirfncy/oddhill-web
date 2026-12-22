@@ -1,5 +1,6 @@
 ---
 client: "Mer Sweden"
+clientPage: "mer-sweden"
 title: "Lättrörlig digitalisering i en snabbt växande ny marknad"
 description: "De senaste åren har marknaden för elbilar exploderat, liksom efterfrågan på platser och lösningar för att ladda dem. För Mer Sweden (tidigare Bee), har detta inneburit stora omvälvningar och flera nya affärsområden. Framgångsreceptet har varit automatisering och ett ekosystem av digitala lösningar som erbjuder kunderna sömlös laddning."
 year: 2020

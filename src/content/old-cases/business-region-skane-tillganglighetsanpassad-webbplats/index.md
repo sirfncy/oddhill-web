@@ -1,5 +1,6 @@
 ---
 client: "Business Region Skåne"
+clientPage: "business-region-skane"
 title: "Tillgänglighetsanpassad webbplats"
 description: "Att ha en tillgänglighetsanpassad webbplats har fram tills nu varit något som de flesta företag prioriterat ned. Man har motiverat det med att målgruppen i behov av en tillgänglig webbplats är så pass liten i jämförelse med resten i stort att det inte spelat någon roll. Men detta ska komma till att ändras nu!"
 year: 2020

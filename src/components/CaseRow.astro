@@ -4,7 +4,7 @@ import { Image } from 'astro:assets';
 import Person from './Person.astro';
 import SkillTags from './SkillTags.astro';
 interface Props {
-  entry: CollectionEntry<'case'>;
+  entry: CollectionEntry<'case'> | CollectionEntry<'old-cases'>;
   heading?: 'h2' | 'h3';
   /** Visar årtalet i en egen kolumn. */
   year?: boolean;
@@ -12,8 +12,10 @@ interface Props {
   hideClient?: boolean;
 }
 const { entry, heading: Heading = 'h3', year, hideClient } = Astro.props;
-const { title, description, client, author, skills, hero, teaser = hero } = entry.data;
-const [{ id: clientId, data: { name } }, person] = [await getEntry(client), await getEntry(author)];
+const { title, description, hero } = entry.data;
+// De äldre casen har ingen berättare, inga kompetenser och ingen egen listbild.
+const full = entry.collection === 'case' ? entry.data : undefined;
+const [client, person] = full ? [await getEntry(full.client), await getEntry(full.author)] : [];
 ---
 
 <article
@@ -23,14 +25,14 @@ const [{ id: clientId, data: { name } }, person] = [await getEntry(client), awai
   ]}
 >
   {year && <p class="text-2xl font-medium text-navy">{entry.data.year}</p>}
-  <Image src={teaser} alt="" width={560} class="aspect-4/3 w-full rounded-3xl object-cover max-md:max-w-70" />
+  <Image src={full?.teaser ?? hero} alt="" width={560} class="aspect-4/3 w-full rounded-3xl object-cover max-md:max-w-70" />
   <div>
-    {!hideClient && <p><a href={`/kund/${clientId}`} class="relative z-1 underline-offset-4 hover:underline">{name}</a></p>}
+    {client && !hideClient && <p><a href={`/kund/${client.id}`} class="relative z-1 underline-offset-4 hover:underline">{client.data.name}</a></p>}
     <Heading class="text-3xl font-medium md:text-large">
-      <a href={`/case/${entry.id}`} class="group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4 after:absolute after:inset-0">{title}</a>
+      <a href={`/${entry.collection}/${entry.id}`} class="group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4 after:absolute after:inset-0">{title}</a>
     </Heading>
     <p class="mt-2 max-w-3xl text-lg text-ink/70">{description}</p>
-    {skills.length > 0 && <SkillTags skills={skills} class="relative z-1 mt-4 w-fit" />}
-    <Person person={person} class="mt-6" />
+    {full && full.skills.length > 0 && <SkillTags skills={full.skills} class="relative z-1 mt-4 w-fit" />}
+    {person && <Person person={person} class="mt-6" />}
   </div>
 </article>

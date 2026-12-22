@@ -1,5 +1,6 @@
 ---
 client: "Greenworks"
+clientPage: "globe-technologies"
 title: "En användarvänlig kundtjänst för besökare och redaktörer"
 description: "Globe Technologies tillverkar och säljer batteridrivna elverktyg under tre olika varumärken. Greenworks är det största och säljs idag i butiker över hela världen. Utöver försäljning i butik expanderar samtidigt Greenworks genom e-handel. Introduktionen av e-handel och en årligt ökande omsättning har medfört ett växande behov av kundsupport. Tillsammans med Globe Technologies har vi drivit ett projekt vars målsättning har varit att reducera antalet ärenden till deras kundsupport."
 year: 2023

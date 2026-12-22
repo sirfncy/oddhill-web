@@ -1,5 +1,6 @@
 ---
 client: "Malmö Stadsteater"
+clientPage: "malmo-stadsteater"
 title: "Konsten att förstå publiken: Malmö Stadsteaters digitala förvandling"
 description: "Malmö Stadsteater är en av Sveriges ledande inom dramatisk teater. I samband med nyinvigningen av den anrika teatern Hippodromen fick Odd Hill det spännande uppdraget att skapa en ny webbplats som matchar teaterns nya visuella identitet."
 year: 2026

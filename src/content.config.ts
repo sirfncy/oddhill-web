@@ -1,6 +1,7 @@
 import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import clients from './content/kunder.json';
 import { categories, type Category } from './data/categories';
 
 // strictObject gör att ett felstavat fält stoppar bygget.
@@ -85,7 +86,16 @@ const cases = defineCollection({
 const oldCases = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/old-cases' }),
   schema: ({ image }) =>
-    z.strictObject({ title: z.string(), client: z.string(), description: z.string(), year: z.number(), hero: image(), heroAlt }),
+    z.strictObject({
+      title: z.string(),
+      client: z.string(),
+      /** Id i kunder.json. Caset visas på den kundens sida. */
+      clientPage: z.enum(clients.map(({ id }) => id)).optional(),
+      description: z.string(),
+      year: z.number(),
+      hero: image(),
+      heroAlt,
+    }),
 });
 
 const tjanster = defineCollection({

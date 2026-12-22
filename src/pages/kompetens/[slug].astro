@@ -31,11 +31,14 @@ const [skills, clients] = [await getSkills(), await getClients()];
   <div class="px-gutter pt-part">
     <div class="prose mx-0"><Content /></div>
   </div>
-  <section class="px-gutter pt-section">
-    <h2 class="caption">Case inom området</h2>
-    {cases.map((entry) => <CaseRow entry={entry} year />)}
-    {!cases.length && <p class="mt-6 rounded-xl bg-blue-accent p-4 text-center">Tyvärr finns det inga case inom detta område ännu.</p>}
-  </section>
+  {
+    cases.length > 0 && (
+      <section class="px-gutter pt-section">
+        <h2 class="caption">Case inom området</h2>
+        {cases.map((entry) => <CaseRow entry={entry} year />)}
+      </section>
+    )
+  }
   <Cta
     white
     title="Behöver ni hjälp inom det här området?"

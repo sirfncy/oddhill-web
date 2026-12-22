@@ -1,5 +1,6 @@
 ---
 client: "Telavox"
+clientPage: "telavox"
 title: "Kampanjsajt med animationer"
 description: "Telavox är ett mjukvaruföretag inom telekombranschen med verksamhet i nio länder. Företaget var tidigt ute med tjänster som molnbaserad växel och IP-telefoni. Våren 2023 körde man en uppmärksammad kampanj för att sprida kännedom om sin populära molnbaserade växeltjänst. Odd Hill byggde kampanjsajten."
 year: 2023

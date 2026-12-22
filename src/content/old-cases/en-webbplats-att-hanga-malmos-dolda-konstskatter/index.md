@@ -1,5 +1,6 @@
 ---
 client: "SFMK"
+clientPage: "stiftelsen-for-malmo-konstmuseum"
 title: "En webbplats att hänga för Malmös dolda konstskatter"
 description: "En stor del av Malmö museums konstsamling är idag magasinerad och otillgänglig för allmänheten. Det vill Stiftelsen för Malmö Konstmuseum (SFMK) ändra på. Organisationen verkar ideellt för att Malmö berikas med ett nytt stort konstmuseum. Det bidrar vi på Odd Hill gärna till. Därför har vi byggt deras nya sajt pro bono."
 year: 2023

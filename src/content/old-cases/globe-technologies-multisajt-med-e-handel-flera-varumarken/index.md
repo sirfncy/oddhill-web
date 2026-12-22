@@ -1,5 +1,6 @@
 ---
 client: "Globe Technologies"
+clientPage: "globe-technologies"
 title: "Multisajt med e-handel för flera varumärken"
 description: "Globe Technologies tillverkar och säljer batteridrivna elverktyg. Strategin är att expandera och etablera sina varumärken världen över. Odd Hill har tagit fram en smart och resurseffektiv multisajt med e-handel till koncernens europeiska dotterbolag Globe Technologies. Plattformen gör det möjligt att bygga individuella webbplatser för olika varumärken utan att ge avkall på den egna brandingen."
 year: 2022

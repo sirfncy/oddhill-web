@@ -1,5 +1,6 @@
 ---
 client: "ESS"
+clientPage: "ess"
 title: "European Spallation Source"
 description: "Odd Hill fick möjligheten att jobba tight tillsammans med kommunikations- och IT-cheferna på en av Europas största tvärvetenskapliga forskningsanläggningar. Uppdraget var att förbättra deras digitala närvaro. Detta har varit det mest omfattande projektet på kortast tid i Odd Hills historia."
 year: 2017

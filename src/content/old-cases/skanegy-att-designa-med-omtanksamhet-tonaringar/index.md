@@ -1,5 +1,6 @@
 ---
 client: "Skånegy"
+clientPage: "skanegy"
 title: "Att designa med omtänksamhet för tonåringar"
 description: "skanegy.se - är den publika webben där elever i Skåne får information om vilka gymnasieutbildningar de har att välja mellan, hur de söker in på dessa och allt de bör tänka på inför valet. Webbplatsen var i behov av en ordentlig uppdatering både funktionellt och visuellt, och vårt uppdrag blev att uppgradera systemet från Drupal 7 till Drupal 8 och uppdatera UX & visuell design - med elever i årskurs 8 och 9, som den primära målgruppen."
 year: 2019

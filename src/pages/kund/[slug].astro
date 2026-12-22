@@ -3,13 +3,19 @@ import Layout from '../../layouts/Layout.astro';
 import CaseRow from '../../components/CaseRow.astro';
 import Contact from '../../components/Contact.astro';
 import PageHero from '../../components/PageHero.astro';
-import { getCases, getClients } from '../../data/content';
+import { getCases, getClients, getOldCases } from '../../data/content';
 
 export async function getStaticPaths() {
-  const cases = await getCases();
+  const [cases, older] = [await getCases(), await getOldCases()];
   return (await getClients()).map((client) => ({
     params: { slug: client.id },
-    props: { client, cases: cases.filter(({ data }) => data.client.id === client.id) },
+    props: {
+      client,
+      cases: [
+        ...cases.filter(({ data }) => data.client.id === client.id),
+        ...older.filter(({ data }) => data.clientPage === client.id),
+      ].sort((a, b) => b.data.year - a.data.year),
+    },
   }));
 }
 
@@ -28,10 +34,13 @@ const facts = [['Bransch', industry], ['Samarbete sedan', since]].filter(([, val
       )
     }
   </PageHero>
-  <section class="px-gutter pt-section">
-    <h2 class="caption">Vad vi gjort tillsammans</h2>
-    {cases.map((entry) => <CaseRow entry={entry} year hideClient />)}
-    {!cases.length && <p class="mt-6 rounded-xl bg-blue-accent p-4 text-center">Tyvärr finns det inget case ännu för denna kund.</p>}
-  </section>
+  {
+    cases.length > 0 && (
+      <section class="px-gutter pt-section">
+        <h2 class="caption">Vad vi gjort tillsammans</h2>
+        {cases.map((entry) => <CaseRow entry={entry} year hideClient />)}
+      </section>
+    )
+  }
   <Contact />
 </Layout>

@@ -1,10 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Card from '../components/Card.astro';
 import CaseRow from '../components/CaseRow.astro';
 import Contact from '../components/Contact.astro';
 import Cta from '../components/Cta.astro';
 import PageHero from '../components/PageHero.astro';
-import { getCases } from '../data/content';
+import { getCases, getOldCases } from '../data/content';
 
 const lede = 'Bakom varje case finns en verksamhet med sina behov, en uppgift att lösa och människor som gjort det tillsammans. Här berättar våra medarbetare om några av dem.';
 ---
@@ -13,6 +14,12 @@ const lede = 'Bakom varje case finns en verksamhet med sina behov, en uppgift at
   <PageHero eyebrow="Några okrångliga samarbeten" title="Cases" size="display" lede={lede} />
   <section class="px-gutter">
     {(await getCases()).map((entry) => <CaseRow entry={entry} heading="h2" />)}
+  </section>
+  <section class="px-gutter pt-section">
+    <h2 class="text-subheading font-medium">Tidigare arbeten</h2>
+    <ul class="mt-6 grid gap-part sm:grid-cols-2 lg:grid-cols-3">
+      {(await getOldCases()).map(({ id, data }) => <li class="reveal"><Card href={`/old-cases/${id}`} title={data.title} meta={`${data.client}, ${data.year}`} image={data.hero} /></li>)}
+    </ul>
   </section>
   <Cta
     title="Känner ni igen er i något av det här?"

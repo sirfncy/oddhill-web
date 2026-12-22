@@ -1,5 +1,6 @@
 ---
 client: "Malmö Stadsteater"
+clientPage: "malmo-stadsteater"
 title: "Kejsarens nya kläder"
 description: "Malmö Stadsteater är en av Sveriges ledande stadsteatrar och har existerat i sin nuvarande form sedan 1993. Repertoaren speglar Malmö och håller de klassiska mästerverken levande på de tre huvudscenerna: Hipp, Intiman och Studion."
 year: 2018

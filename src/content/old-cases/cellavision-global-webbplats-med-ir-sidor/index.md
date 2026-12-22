@@ -1,5 +1,6 @@
 ---
 client: "CellaVision"
+clientPage: "cellavision"
 title: "Global webbplats med IR-sidor"
 description: "CellaVision är världsledande leverantör av digitala lösningar för blodmikroskopi. Deras koncept för automatiserade arbetsflöden revolutionerar insamling och analys av blodprover världen över. Med sin nya webbplats vill CellaVision stärka sitt varumärke och ta en självklar position som kunskapsledande inom sitt område. Odd Hill fick i uppdrag att bygga den."
 year: 2022

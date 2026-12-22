@@ -1,5 +1,6 @@
 ---
 client: "Nordiskt Samarbete"
+clientPage: "nordiskt-samarbete"
 title: "Från komplexitet till klarhet"
 description: "Norden.org är den gemensamma webbplatsen för Nordiska ministerrådet och Nordiska rådet - det nordiska samarbetet. Samarbetet omfattar Danmark, Finland, Island, Norge och Sverige samt Färöarna, Grönland och Åland. Det nordiska samarbetet är politiskt, ekonomiskt och kulturellt förankrat, med en vision att Norden ska bli världens mest hållbara och integrerade region år 2030."
 year: 2025

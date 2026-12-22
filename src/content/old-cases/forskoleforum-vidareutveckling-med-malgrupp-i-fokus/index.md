@@ -1,5 +1,6 @@
 ---
 client: "Förskoleforum"
+clientPage: "forskoleforum"
 title: "Vidareutveckling med målgrupp i fokus"
 description: "Med syftet att underlätta för användarna förbättrades sökfunktionen och navigeringen för informationstjänsten Förskoleforum."
 year: 2020

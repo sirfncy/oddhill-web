@@ -1,5 +1,6 @@
 ---
 client: "Visit Skåne"
+clientPage: "visit-skane"
 title: "Prisvinnande med atmosfär och känsla"
 description: "Tourism in Skånes officiella destinationssajt visitskane.com tilldelades publishingprisets Grand prix i – webb och pris i kategorin Sajter som marknadsför destinationer. Motiveringen för Grand Prix-utmärkelsen lyder: För en ambitiös sajt med passande färgskala och ett skickligt urval av användargenererade bilder som andas atmosfär och känsla."
 year: 2019
