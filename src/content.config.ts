@@ -91,6 +91,8 @@ const oldCases = defineCollection({
       client: z.string(),
       /** Id i kunder.json. Caset visas på den kundens sida. */
       clientPage: z.enum(clients.map(({ id }) => id)).optional(),
+      /** Visas under ”Tidigare arbeten” på /cases och under ”Relaterade case”. */
+      listed: z.boolean().default(true),
       description: z.string(),
       year: z.number(),
       hero: image(),

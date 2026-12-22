@@ -18,7 +18,7 @@ const lede = 'Bakom varje case finns en verksamhet med sina behov, en uppgift at
   <section class="px-gutter pt-section">
     <h2 class="text-subheading font-medium">Tidigare arbeten</h2>
     <ul class="mt-6 grid gap-part sm:grid-cols-2 lg:grid-cols-3">
-      {(await getOldCases()).map(({ id, data }) => <li class="reveal"><Card href={`/old-cases/${id}`} title={data.title} meta={`${data.client}, ${data.year}`} image={data.hero} /></li>)}
+      {(await getOldCases()).filter(({ data }) => data.listed).map(({ id, data }) => <li class="reveal"><Card href={`/old-cases/${id}`} title={data.title} meta={`${data.client}, ${data.year}`} image={data.hero} /></li>)}
     </ul>
   </section>
   <Cta

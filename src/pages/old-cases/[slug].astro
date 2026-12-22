@@ -8,7 +8,8 @@ import { getOldCases, nextThree } from '../../data/content';
 
 export async function getStaticPaths() {
   const cases = await getOldCases();
-  return cases.map((entry) => ({ params: { slug: entry.id }, props: { entry, related: nextThree(cases, entry) } }));
+  const listed = cases.filter(({ data }) => data.listed);
+  return cases.map((entry) => ({ params: { slug: entry.id }, props: { entry, related: nextThree(listed, entry) } }));
 }
 
 const { entry, related } = Astro.props;

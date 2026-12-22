@@ -8,7 +8,7 @@ export const getServices = async () => (await getCollection('tjanster')).sort((a
 export const getTeam = async () => (await getCollection('team')).sort((a, b) => a.data.order - b.data.order);
 export const getSkills = async () => (await getCollection('kompetens')).sort((a, b) => a.id.localeCompare(b.id));
 
-/** De tre följande i listan, från början igen när listan tar slut. */
+/** De tre följande i listan, från början igen när listan tar slut. De tre första om den aktuella inte finns med. */
 export const nextThree = <T extends { id: string }>(list: T[], current: T) => {
   const i = list.findIndex(({ id }) => id === current.id);
   return [...list, ...list].slice(i + 1, i + 4);

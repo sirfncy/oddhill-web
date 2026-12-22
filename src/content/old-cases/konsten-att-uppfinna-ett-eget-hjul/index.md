@@ -1,5 +1,6 @@
 ---
 client: "Ditt Projekt?"
+listed: false
 title: "Konsten att uppfinna ett eget hjul?"
 description: "Här vill vi berätta om det speciella arbete vi gör för några av våra kunder. Som digital byrå får vi ofta uppdraget att bygga unika affärskritiska system och lösningar. Av olika anledningar kan vi inte lägga upp dem på hemsidan eller prata om dem i stort. Inget konstigt med det. Av sekretess- eller konkurrensskäl vill våra kunder inte visa upp dem utanför den egna organisationen eller kundkretsen."
 year: 2022
