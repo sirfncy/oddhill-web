@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import linkedin from '../assets/brand/linkedin.png';
+import instagram from '../assets/brand/instagram.png';
+import facebook from '../assets/brand/facebook.png';
+import { company } from '../data/site';
+
+const { class: className } = Astro.props;
+const links = [
+  { label: 'LinkedIn', href: company.linkedin, icon: linkedin },
+  { label: 'Instagram', href: company.instagram, icon: instagram },
+  { label: 'Facebook', href: company.facebook, icon: facebook },
+];
+---
+
+<ul class:list={['flex gap-3', className]}>
+  {
+    links.map(({ label, href, icon }) => (
+      <li>
+        <a href={href} class="block transition-transform hover:-translate-y-0.5">
+          <Image src={icon} alt={`Odd Hill på ${label}`} width={64} class="size-16" />
+        </a>
+      </li>
+    ))
+  }
+</ul>

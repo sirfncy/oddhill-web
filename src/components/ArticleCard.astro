@@ -1,0 +1,20 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { Image } from 'astro:assets';
+interface Props { article: CollectionEntry<'artiklar'>; heading?: 'h2' | 'h3' }
+const { article, heading: Heading = 'h2' } = Astro.props;
+const { title, description, excerpt = description, teaser, hero } = article.data;
+const image = teaser ?? hero;
+---
+
+<a href={`/artiklar/${article.id}`} class="group block">
+  {
+    image && (
+      <div class="aspect-video overflow-hidden rounded-xl">
+        <Image src={image} alt="" width={620} class="size-full object-cover transition-transform duration-500 group-hover:scale-103" />
+      </div>
+    )
+  }
+  <Heading class="mt-4 text-2xl leading-snug font-medium group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">{title}</Heading>
+  {excerpt && <p class="mt-2 line-clamp-5 text-lg leading-normal">{excerpt}</p>}
+</a>

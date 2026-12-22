@@ -1,0 +1,54 @@
+---
+import '../styles/global.css';
+import { Font, getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import defaultShareImage from '../assets/brand/delning.webp';
+
+interface Props {
+  title: string;
+  description?: string;
+  tone?: 'blue' | 'yellow' | 'green' | 'white';
+  image?: ImageMetadata;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  /** Strukturerad data (schema.org). */
+  jsonLd?: Record<string, unknown>;
+}
+
+const { title, description, tone = 'blue', image, type = 'website', jsonLd } = Astro.props;
+// Förhandsvisningen på GitHub Pages ska inte konkurrera med oddhill.se i sökresultaten.
+const noindex = Astro.props.noindex || import.meta.env.PUBLIC_PREVIEW === 'true';
+const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/(index)?$/, '') || '/', Astro.site);
+const share = await getImage({ src: image ?? defaultShareImage, width: 1200, format: 'jpg' });
+const shareUrl = new URL(share.src, Astro.site);
+---
+
+<!doctype html>
+<html lang="sv" data-tone={tone}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:image" content={shareUrl} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="sv_SE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <Font cssVariable="--font-bricolage" preload />
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
+  </head>
+  <body>
+    <a href="#innehall" class="sr-only z-50 bg-paper p-4 focus:not-sr-only focus:fixed focus:top-2 focus:right-2">Hoppa till innehållet</a>
+    <Header />
+    <main id="innehall" class="pt-header"><slot /></main>
+    <Footer />
+  </body>
+</html>

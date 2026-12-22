@@ -1,0 +1,35 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+
+const names: Record<string, string> = {
+  ess: 'European Spallation Source', 'lunds-universitet': 'Lunds universitet', 'malmo-stadsteater': 'Malmö Stadsteater',
+  'hub-park': 'Hub Park', skanetrafiken: 'Skånetrafiken', afriso: 'Afriso', 'media-evolution': 'Media Evolution',
+  golfstore: 'Golfstore', 'film-i-skane': 'Film i Skåne', studentlitteratur: 'Studentlitteratur', mer: 'Mer',
+  'nordiskt-samarbete': 'Nordiskt samarbete', 'spotlight-group': 'Spotlight Group', 'lan-och-spar-bank': 'Lån & Spar Bank',
+  cellavision: 'CellaVision', 'region-skane': 'Region Skåne', 'skanes-dansteater': 'Skånes Dansteater', troax: 'Troax',
+  'tetra-pak': 'Tetra Pak', teoriappar: 'Teoriappar', axis: 'Axis Communications',
+};
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/logos/*.png', { eager: true });
+const logos = Object.entries(names).map(([slug, name]) => ({ name, src: files[`../assets/logos/${slug}.png`].default }));
+---
+
+<div class="group overflow-hidden motion-reduce:overflow-x-auto md:mx-frame">
+  <div class="flex">
+    {
+      [false, true].map((copy) => (
+        <ul
+          aria-hidden={copy ? 'true' : undefined}
+          class:list={[
+            'flex shrink-0 animate-marquee group-hover:[animation-play-state:paused] motion-reduce:animate-none',
+            copy && 'motion-reduce:hidden',
+          ]}
+        >
+          {logos.map(({ name, src }) => (
+            <li><Image src={src} alt={copy ? '' : name} width={400} class="size-[clamp(9.375rem,27.8vw,25rem)] max-w-none" /></li>
+          ))}
+        </ul>
+      ))
+    }
+  </div>
+</div>

@@ -1,0 +1,31 @@
+---
+interface Props { src: string; class?: string }
+const { src, class: className } = Astro.props;
+---
+
+<div data-lottie={src} aria-hidden="true" class={className}></div>
+
+<script>
+  // Spelaren laddas först när animationen närmar sig fönstret.
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const { isIntersecting, target } of entries) {
+        if (!isIntersecting) continue;
+        observer.unobserve(target);
+        import('lottie-web/build/player/lottie_light').then(({ default: lottie }) => {
+          const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          const animation = lottie.loadAnimation({
+            container: target,
+            path: (target as HTMLElement).dataset.lottie,
+            renderer: 'svg',
+            loop: !still,
+            autoplay: !still,
+          });
+          if (still) animation.addEventListener('DOMLoaded', () => animation.goToAndStop(animation.totalFrames / 2, true));
+        });
+      }
+    },
+    { rootMargin: '300px' },
+  );
+  document.querySelectorAll('[data-lottie]').forEach((el) => observer.observe(el));
+</script>

@@ -1,0 +1,73 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/logo.webp';
+import menuImage from '../assets/brand/meny.webp';
+import Socials from './Socials.astro';
+import { nav, secondaryNav } from '../data/site';
+
+const path = `/${Astro.url.pathname.slice(import.meta.env.BASE_URL.length)}`.replace(/\/{2,}/g, '/').replace(/\.html$/, '');
+const current = (href: string) => (path === href || path.startsWith(`${href}/`) ? 'page' : undefined);
+---
+
+<header
+  class="grain fixed inset-x-0 top-0 z-40 h-header border-b border-ink/60 bg-[radial-gradient(circle_farthest-corner,var(--tone-light),var(--tone))]"
+>
+  <a href="/" class="absolute -top-2 left-0 block w-28 md:-top-3 md:w-[clamp(9rem,13.9vw,13rem)]">
+    <Image src={logo} alt="Odd Hill, till startsidan" width={208} loading="eager" class="h-auto w-full" />
+  </a>
+  <button
+    type="button"
+    id="meny-oppna"
+    aria-haspopup="dialog"
+    class="absolute inset-y-0 right-5 flex cursor-pointer items-center gap-3 text-xl md:right-[4.8vw]"
+  >
+    Meny
+    <span aria-hidden="true" class="grid gap-2"><i class="h-px w-10 bg-ink"></i><i class="h-px w-6 bg-ink"></i></span>
+  </button>
+</header>
+
+<dialog
+  id="meny"
+  aria-label="Meny"
+  class="m-0 h-dvh max-h-none w-screen max-w-none bg-[radial-gradient(circle_farthest-corner,var(--color-yellow-light),var(--color-yellow))]"
+>
+  <button
+    type="button"
+    id="meny-stang"
+    class="absolute top-0 right-5 flex h-header cursor-pointer items-center gap-3 text-xl md:right-[4.8vw]"
+  >
+    Stäng
+    <span aria-hidden="true" class="grid gap-2"><i class="h-px w-10 bg-ink"></i><i class="h-px w-6 bg-ink"></i></span>
+  </button>
+  <div class="grid min-h-full items-center gap-8 px-8 py-20 md:grid-cols-2 md:px-[5.8vw]">
+    <nav aria-label="Huvudmeny" class="mx-auto">
+      <ul>
+        {
+          nav.map(({ label, href }, i) => (
+            <li>
+              <a href={href} aria-current={current(href)} class="group flex items-center gap-4 py-2 aria-[current]:font-medium">
+                <span aria-hidden="true" class="text-xl">0{i + 1}</span>
+                <span class="text-heading underline-offset-8 group-hover:underline group-hover:decoration-1">{label}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <ul class="mt-8 flex flex-wrap gap-x-8 gap-y-2 text-2xl">
+        {secondaryNav.map(({ label, href }) => <li><a href={href} class="underline-offset-4 hover:underline">{label}</a></li>)}
+      </ul>
+      <Socials class="mt-6" />
+    </nav>
+    <Image src={menuImage} alt="" width={560} class="mx-auto hidden h-auto w-3/4 md:block" />
+  </div>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#meny')!;
+  document.querySelector('#meny-oppna')!.addEventListener('click', () => {
+    dialog.showModal();
+    document.documentElement.style.overflow = 'hidden';
+  });
+  document.querySelector('#meny-stang')!.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => (document.documentElement.style.overflow = ''));
+</script>
