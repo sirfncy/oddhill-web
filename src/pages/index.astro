@@ -85,12 +85,13 @@ const skills = [
     <p class="mt-6 max-w-5xl text-lead">
       Odd Hill är en webbyrå i Malmö för verksamheter med komplexa digitala behov. Vi bygger lösningar där design och teknik måste hänga ihop. Det är inte alltid enkelt. Men vägen dit ska vara rak och samarbetet okomplicerat.
     </p>
-    <a href="#tjanster" class="mt-part hidden size-16 place-items-center rounded-full bg-paper md:grid" aria-label="Gå till nästa sektion">
-      <svg aria-hidden="true" viewBox="0 0 24 24" class="size-8 motion-safe:animate-[bounce_1s_4]" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16m-6-6 6 6 6-6"></path></svg>
-    </a>
+    <div class="mt-part flex w-full flex-col justify-center gap-4 text-lead md:flex-row">
+      <a href="/kontakta-oss" class="button-dark md:px-12">Prata med oss</a>
+      <a href="/cases" class="button md:px-12">Se våra case</a>
+    </div>
   </section>
 
-  <section id="tjanster" class="grid items-center gap-part px-gutter md:grid-cols-2">
+  <section class="grid items-center gap-part px-gutter md:grid-cols-2">
     <div class="reveal">
       <h2 class="text-3xl font-medium text-balance md:text-heading">Från idé till färdig upplevelse</h2>
       <ArrowLink href="/tjanster">Utforska vad vi gör</ArrowLink>
