@@ -1,6 +1,7 @@
 ---
 title: "Tillgänglighet som inte är en slutkontroll"
 name: "Tillgänglighet"
+order: 3
 description: "Det mesta som gör en webbplats tillgänglig gör den tydligare för alla andra också. Kontrasten som hjälper någon med nedsatt syn hjälper också den som sitter i solen på en buss. Därför behandlar vi inte tillgänglighet som ett krav vid sidan av."
 cta: {"title":"Vill ni veta var ni står?","text":["Vi går igenom er webbplats och ger en prioriterad lista på vad som bör åtgärdas först."],"label":"Prata med oss","href":"/kontakta-oss"}
 articles: ["tillganglighet-en-mansklig-rattighet","krav-pa-tillganglighet-for-privata-aktorer-fran-2025","att-skriva-tillgangliga-texter","har-du-koll-pa-hur-tillganglig-er-webbplats-ar","vad-innebar-en-tillganglighetsgranskning"]

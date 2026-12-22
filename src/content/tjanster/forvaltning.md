@@ -1,6 +1,7 @@
 ---
 title: "En webbplats är aldrig färdig"
 name: "Förvaltning"
+order: 6
 description: "Lanseringen är inte målet. Det är den punkt där webbplatsen börjar möta verkligheten — nya kampanjer, ny personal, nya krav, innehåll som byts ut fyra gånger om året."
 cta: {"title":"Har ni en webbplats som ingen riktigt äger?","text":["Vi tittar gärna på den och säger vad vi ser."],"label":"Prata med oss","href":"/kontakta-oss"}
 articles: ["dags-att-uppgradera-till-drupal-10","fast-pris-eller-agilt-arbetssatt","cybersakerhet-7-saker-att-gora","sa-kommer-du-igang-med-matning-pa-webbplatsen"]

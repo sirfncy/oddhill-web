@@ -3,7 +3,9 @@ import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import Contact from '../components/Contact.astro';
 import Intro from '../components/Intro.astro';
+import LinkCard from '../components/LinkCard.astro';
 import Story from '../components/Story.astro';
+import { getServices } from '../data/content';
 import webb from '../assets/tjanster/affarsdrivande-webb.jpg';
 import handel from '../assets/tjanster/e-handel.jpg';
 import innovation from '../assets/tjanster/digital-innovation.jpg';
@@ -52,6 +54,13 @@ const tools = ['Drupal', 'React', 'WordPress', 'Node', 'Symfony', 'Sanity', 'AI'
       ))
     }
   </ul>
+
+  <section class="px-gutter pt-section">
+    <h2 class="text-title font-medium">Läs mer om det vi gör</h2>
+    <ul class="mt-part grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {(await getServices()).map(({ id, data }) => <li class="reveal"><LinkCard href={`/tjanster/${id}`} title={data.name} text={data.title} /></li>)}
+    </ul>
+  </section>
 
   <section class="px-gutter pt-section">
     <div class="reveal">

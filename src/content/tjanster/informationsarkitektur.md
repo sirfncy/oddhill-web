@@ -1,6 +1,7 @@
 ---
 title: "När allt viktigt slåss om samma plats"
 name: "Informationsarkitektur"
+order: 2
 description: "Det är lätt att tro att lösningen alltid är att ta bort. Men ibland är problemet inte att det finns för mycket innehåll. Ibland är problemet att innehållet inte fått rätt väg in."
 cta: {"title":"Känner ni igen er?","text":["Vi sorterar, prioriterar och bygger flöden som människor faktiskt kan följa — utan att göra upplevelsen platt."],"label":"Prata med oss","href":"/kontakta-oss"}
 articles: ["vad-ar-usability"]

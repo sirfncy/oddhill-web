@@ -102,8 +102,10 @@ const tjanster = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/tjanster' }),
   schema: z.strictObject({
     title: z.string(),
-    /** Kort namn i brödsmulor och sidtitel. */
+    /** Kort namn i brödsmulor, i sidtiteln och på kortet på /tjanster. */
     name: z.string(),
+    /** Plats bland korten på /tjanster. Lägst visas först. */
+    order: z.number(),
     description: z.string(),
     cta,
     articles: z.array(reference('artiklar')).default([]),

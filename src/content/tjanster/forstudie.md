@@ -1,6 +1,7 @@
 ---
 title: "Ta reda på vad som ska byggas, innan något byggs"
 name: "Förstudie"
+order: 1
 description: "Vi gör inte förstudier för att producera en tjock PDF och känna oss duktiga. Vi gör dem för att sluta gissa."
 cta: {"title":"Står ni inför ett större webbprojekt?","text":["En förstudie kostar mindre än att bygga fel sak. Vi berättar gärna hur vi skulle lägga upp den."],"label":"Prata med oss","href":"/kontakta-oss"}
 ---

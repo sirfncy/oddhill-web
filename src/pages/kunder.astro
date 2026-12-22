@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Contact from '../components/Contact.astro';
+import LinkCard from '../components/LinkCard.astro';
 import PageHero from '../components/PageHero.astro';
 import { getClients } from '../data/content';
 
@@ -10,19 +11,7 @@ const lede = 'Verksamheter vi jobbar med och har jobbat med, från kulturinstitu
 <Layout title="Kunder | Odd Hill" description={lede}>
   <PageHero title="Kunder" size="display" lede={lede} />
   <ul class="grid gap-6 px-gutter pt-part sm:grid-cols-2 lg:grid-cols-3">
-    {
-      (await getClients()).map(({ id, data }) => (
-        <li class="reveal">
-          <div class="group relative flex h-full flex-col rounded-3xl border border-transparent bg-paper p-6 transition-colors hover:border-blue-accent hover:bg-white/60">
-            <h2 class="text-2xl font-semibold"><a href={`/kund/${id}`} class="covering after:rounded-3xl">{data.name}</a></h2>
-            {data.description && <p class="mt-2 text-ink/70">{data.description}</p>}
-            <div aria-hidden="true" class="pointer-events-none mt-auto pt-6">
-              <p class="flex justify-between border-t border-ink/10 pt-4 text-sm">Läs mer <span class="transition-transform group-hover:translate-x-1">→</span></p>
-            </div>
-          </div>
-        </li>
-      ))
-    }
+    {(await getClients()).map(({ id, data }) => <li class="reveal"><LinkCard href={`/kund/${id}`} title={data.name} text={data.description} heading="h2" /></li>)}
   </ul>
   <Contact />
 </Layout>

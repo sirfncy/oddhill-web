@@ -1,6 +1,7 @@
 ---
 title: "Drupal när innehållet är komplicerat"
 name: "Drupal"
+order: 5
 description: "Vi har jobbat med Drupal sedan 2009. Inte för att det är det enda vi kan, utan för att det löser en särskild sorts problem riktigt bra: när en verksamhet har mycket innehåll, många redaktörer och krav som inte får kompromissas bort."
 cta: {"title":"Har ni ett Drupal-projekt på gång — eller ett ni ärvt?","text":["Berätta hur det ser ut, så säger vi vad vi tror. Även om svaret är att någon annan passar bättre."],"label":"Prata med oss","href":"/kontakta-oss"}
 ---

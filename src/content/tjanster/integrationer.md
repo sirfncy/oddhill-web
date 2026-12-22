@@ -1,6 +1,7 @@
 ---
 title: "När webbplatsen ska prata med resten av verksamheten"
 name: "Integrationer"
+order: 4
 description: "En integration är sällan svår för att tekniken är svår. Den är svår för att två system har olika uppfattning om verkligheten, och någon måste bestämma vems som gäller."
 cta: {"title":"Har ni system som borde prata med varandra men inte gör det?","text":["Berätta hur det ser ut, så säger vi vad som är rimligt."],"label":"Prata med oss","href":"/kontakta-oss"}
 ---

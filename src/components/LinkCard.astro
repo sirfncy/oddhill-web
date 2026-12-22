@@ -1,0 +1,13 @@
+---
+/** Vitt kort med rubrik, kort text och ”Läs mer”. Hela kortet är en länk. */
+interface Props { href: string; title: string; text?: string; heading?: 'h2' | 'h3' }
+const { href, title, text, heading: Heading = 'h3' } = Astro.props;
+---
+
+<div class="group relative flex h-full flex-col rounded-3xl border border-transparent bg-paper p-6 transition-colors hover:border-blue-accent hover:bg-white/60">
+  <Heading class="text-2xl font-semibold"><a href={href} class="covering after:rounded-3xl">{title}</a></Heading>
+  {text && <p class="mt-2 text-ink/70">{text}</p>}
+  <div aria-hidden="true" class="pointer-events-none mt-auto pt-6">
+    <p class="flex justify-between border-t border-ink/10 pt-4 text-sm">Läs mer <span class="transition-transform group-hover:translate-x-1">→</span></p>
+  </div>
+</div>
