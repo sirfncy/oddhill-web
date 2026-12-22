@@ -18,7 +18,7 @@ const left = side === 'left';
 {/* Porträttet går ända ut till ramlinjen. I mobilen går det ut till fönsterkanten. */}
 <section class:list={['flex gap-part pt-section md:items-center', left || portraitFirst ? 'flex-col-reverse' : 'flex-col', left ? 'md:flex-row-reverse md:pr-gutter' : 'md:flex-row md:pr-frame md:pl-gutter']}>
   <div class:list={['reveal max-md:px-gutter md:flex-1', !left && 'md:pl-gutter']}>
-    <h2 class="max-w-xl text-subheading font-medium text-balance">{title}</h2>
+    <h2 class="max-w-xl text-subheading font-medium">{title}</h2>
     <p class="line-above mt-6 max-w-2xl text-lead italic"><slot /></p>
   </div>
   <figure class:list={['reveal w-4/5 [--reveal-y:0] md:w-2/5', left ? '[--reveal-x:-6rem]' : '[--reveal-x:6rem] max-md:ml-auto']}>

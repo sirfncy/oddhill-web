@@ -7,6 +7,8 @@ const { title, eyebrow } = Astro.props;
 <header class="px-gutter pt-section text-center">
   <slot name="before" />
   {eyebrow && <p class="mb-2 text-large">{eyebrow}</p>}
-  <h1 class="mx-auto max-w-5xl text-hero font-semibold tracking-tight text-balance whitespace-pre-line">{title}</h1>
+  <h1 class="mx-auto max-w-5xl text-hero font-semibold tracking-tight">
+    {title.split('\n').map((line) => <span class="block">{line} </span>)}
+  </h1>
   <div class="mx-auto mt-4 max-w-3xl text-lead text-pretty md:text-balance"><slot /></div>
 </header>

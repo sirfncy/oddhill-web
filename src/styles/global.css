@@ -71,7 +71,7 @@
 
   /* Ord från 17 tecken avstavas i mobil och surfplatta. Safari räknar tecken före och efter bindestrecket i stället. */
   h1, h2, h3 {
-    @apply break-words max-lg:hyphens-auto;
+    @apply text-balance break-words max-lg:hyphens-auto;
     hyphenate-limit-chars: 17;
     -webkit-hyphenate-limit-before: 8;
     -webkit-hyphenate-limit-after: 7;
