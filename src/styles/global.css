@@ -178,6 +178,11 @@
   @apply flex cursor-pointer items-center justify-center gap-2 rounded-3xl border border-blue-accent bg-paper p-6 transition-colors hover:bg-white/60;
 }
 
+/* Det viktigaste valet på sidan: samma knapp, men mörk. */
+@utility button-dark {
+  @apply button border-ink bg-ink text-paper hover:bg-ink/80;
+}
+
 /* Stor etikett: kompetenser på startsidan och tekniker under tjänster. */
 @utility pill {
   @apply block rounded-3xl bg-blue-accent px-4 py-2 text-lead wrap-anywhere md:px-8 md:py-4;
